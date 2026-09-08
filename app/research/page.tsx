@@ -282,25 +282,25 @@ export default function ResearchPage() {
         <ForestParticles atmosphere="morning" intensity={25} />
 
         {/* HERO HEADER BANNER */}
-        <section className="relative overflow-hidden border-b border-border/40 py-16 lg:py-24 text-center">
-          <div className="mx-auto max-w-4xl px-5 relative z-10">
+        <section className="relative overflow-hidden border-b border-border/40 py-14 sm:py-16 lg:py-20 text-center">
+          <div className="mx-auto max-w-5xl px-4 sm:px-6 relative z-10 flex flex-col items-center text-center">
             <Reveal>
-              <div className="inline-flex items-center gap-2 rounded-full border border-primary/50 bg-primary/10 px-4 py-1.5 text-xs text-primary backdrop-blur-md shadow-[0_0_20px_rgba(234,179,8,0.25)] mb-4">
+              <div className="inline-flex items-center gap-2 rounded-full border border-primary/50 bg-primary/10 px-4 py-1.5 text-xs text-primary backdrop-blur-md shadow-[0_0_20px_rgba(234,179,8,0.25)] mb-3 sm:mb-4">
                 <Search className="size-3.5 text-primary animate-pulse" />
                 <span className={deva}>{t(ui.researchPage.kicker)}</span>
               </div>
             </Reveal>
 
-            <Reveal delay={0.1}>
-              <h1 className={`text-4xl font-extrabold tracking-tight sm:text-6xl text-foreground ${titleFont}`}>
-                <span className="text-transparent bg-clip-text bg-gradient-to-b from-amber-200 via-amber-400 to-amber-600 drop-shadow-[0_4px_20px_rgba(234,179,8,0.35)]">
+            <Reveal delay={0.1} className="w-full flex justify-center text-center">
+              <h1 className={`mx-auto max-w-4xl text-center text-3xl sm:text-5xl lg:text-6xl font-black ${lang === 'en' ? 'tracking-tight' : 'tracking-normal'} text-foreground ${titleFont} pt-2 pb-2 leading-[1.2] sm:leading-[1.25]`}>
+                <span className="inline-block text-transparent bg-clip-text bg-gradient-to-b from-amber-200 via-amber-400 to-amber-600 filter drop-shadow-[0_4px_20px_rgba(234,179,8,0.35)]">
                   {t(ui.researchPage.heading)}
                 </span>
               </h1>
             </Reveal>
 
-            <Reveal delay={0.2}>
-              <p className={`mx-auto mt-5 max-w-3xl text-base sm:text-lg text-foreground/85 leading-relaxed ${deva}`}>
+            <Reveal delay={0.2} className="w-full flex justify-center text-center">
+              <p className={`mx-auto mt-3 sm:mt-4 max-w-3xl px-2 text-center text-sm sm:text-base md:text-lg font-medium text-foreground/85 leading-relaxed ${deva}`}>
                 {t(ui.researchPage.subtitle)}
               </p>
             </Reveal>

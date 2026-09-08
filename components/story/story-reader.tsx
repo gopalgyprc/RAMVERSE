@@ -81,14 +81,14 @@ export function StoryReader() {
   const currentStep = storySteps[activeIndex] || storySteps[0]
   const currentLesson = DHARMIC_LESSONS[currentStep.id]
 
-  const currentAtmosphere =
+  const currentAtmosphere: import('@/components/journey/forest-particles').EnvironmentAtmosphere =
     activeIndex === 0 || activeIndex === 15
       ? 'dawn'
       : activeIndex === 1 || activeIndex === 7
       ? 'night'
       : activeIndex === 6 || activeIndex === 14
       ? 'sunset'
-      : 'day'
+      : 'morning'
 
   const goToNext = useCallback(() => {
     if (activeIndex < storySteps.length - 1) {

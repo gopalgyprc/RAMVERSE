@@ -4,6 +4,8 @@ import { HeroSection } from '@/components/home/hero-section'
 import { ScaleSection } from '@/components/home/scale-section'
 import { OverviewSection } from '@/components/home/overview-section'
 import { PhasesSection } from '@/components/home/phases-section'
+import { SacredTirthasShowcase } from '@/components/home/sacred-tirthas-showcase'
+import { RamSetu3DMapSection } from '@/components/home/ram-setu-3d-map'
 import { QuoteSection } from '@/components/home/quote-section'
 import { GallerySection } from '@/components/home/gallery-section'
 import { CtaSection } from '@/components/home/cta-section'
@@ -22,6 +24,8 @@ export default function HomePage() {
           <ScaleSection />
           <OverviewSection />
           <PhasesSection />
+          <SacredTirthasShowcase />
+          <RamSetu3DMapSection />
           <QuoteSection quote={ui.quote1.text} image="/images/quote-cliff.png" />
           <GallerySection />
           <CtaSection />

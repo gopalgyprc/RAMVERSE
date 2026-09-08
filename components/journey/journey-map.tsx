@@ -161,8 +161,8 @@ export function JourneyMap() {
           </Reveal>
 
           <Reveal delay={0.1}>
-            <h2 className={`text-3xl font-extrabold sm:text-5xl text-foreground ${titleFont}`}>
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-amber-400 to-amber-500 drop-shadow-[0_2px_12px_rgba(234,179,8,0.3)]">
+            <h2 className={`text-3xl font-extrabold sm:text-5xl text-foreground ${titleFont} pt-1 pb-2 leading-[1.25] sm:leading-[1.2]`}>
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-yellow-300 to-amber-500 drop-shadow-[0_2px_12px_rgba(234,179,8,0.3)] inline-block">
                 {lang === 'en'
                   ? 'The Sacred Path from Ayodhya to Lanka'
                   : 'अयोध्या से लंका तक — पावन वन गमन पथ'}
@@ -171,7 +171,7 @@ export function JourneyMap() {
           </Reveal>
 
           <Reveal delay={0.2}>
-            <p className={`mt-3 text-base text-muted-foreground ${deva}`}>
+            <p className={`mt-2 text-base text-muted-foreground leading-relaxed ${deva}`}>
               {lang === 'en'
                 ? 'Watch the living laser trail trace Shri Ram’s 14-year subcontinental journey or click any waypoint.'
                 : 'अयोध्या से लंका तक गतिमान दिव्य ऊर्जा-रेखा एवं तीर्थों के पावन प्रसंग देखें।'}

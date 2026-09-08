@@ -20,7 +20,7 @@ export const JOURNEY_SCENES: JourneySceneData[] = [
     ),
     location: T('अयोध्या धाम, सरयू एवं तमसा नदी', 'Ayodhya Dham, Sarayu & Tamasa Banks', 'अयोध्याधाम, सरयू-तमसातटः'),
     atmosphere: 'dawn',
-    image: '/images/story/ayodhya-palace.jpg',
+    image: '/images/journey/scene-01-ayodhya.jpg',
     shloka: {
       text: T(
         '“अञ्जलिं कुर्मि कैकेयि ! पादौ चापि स्पृशामि ते। रामस्य न गमो भूयाद् वनं पापविमोचनम्॥”',
@@ -90,7 +90,7 @@ export const JOURNEY_SCENES: JourneySceneData[] = [
     ),
     location: T('शृंगवेरपुर, गंगा तट (रामचौरा घाट)', 'Shringverpur, Ganga Banks (Ramchaura Ghat)', 'शृङ्गवेरपुरम्, गङ्गातटः'),
     atmosphere: 'morning',
-    image: '/images/boat-river.png',
+    image: '/images/journey/scene-02-shringverpur.jpg',
     shloka: {
       text: T(
         '“मांगि नाव न केवटु आना। कहइ तुम्हार मरमु मैं जाना॥\nचरन कमल रज कहुं सबु कहई। मानुषी करनी मूरि कछु अहई॥”',
@@ -150,7 +150,7 @@ export const JOURNEY_SCENES: JourneySceneData[] = [
     ),
     location: T('प्रयागराज, त्रिवेणी संगम, भारद्वाज आश्रम', 'Prayagraj, Triveni Sangam, Bharadwaj Ashram', 'प्रयागराजः, भारद्वाजाश्रमः'),
     atmosphere: 'morning',
-    image: '/images/chitrakoot.png',
+    image: '/images/journey/scene-03-prayagraj.jpg',
     shloka: {
       text: T(
         '“प्रयागं सर्वतीर्थानां राजा चेति निगद्यते।\nयत्र गङ्गा च यमुना तत्र सन्निहिता सदा॥”',
@@ -205,7 +205,7 @@ export const JOURNEY_SCENES: JourneySceneData[] = [
     ),
     location: T('चित्रकूट, कामदगिरि, मंदाकिनी (रामघाट)', 'Chitrakoot, Kamadgiri, Mandakini (Ramghat)', 'चित्रकूटम्, मन्दाकिनी, कामदगिरिः'),
     atmosphere: 'deep-forest',
-    image: '/images/chitrakoot.png',
+    image: '/images/journey/scene-04-chitrakoot.jpg',
     shloka: {
       text: T(
         '“चित्रकूट के घाट पर, भई संतन की भीर।\nतुलसीदास चंदन घिसें, तिलक देत रघुबीर॥”',
@@ -265,7 +265,7 @@ export const JOURNEY_SCENES: JourneySceneData[] = [
     ),
     location: T('दण्डकारण्य, शरभंग, सुतीक्ष्ण एवं अगस्त्य आश्रम', 'Dandakaranya, Sarbhanga & Agastya Ashrams', 'दण्डकारण्यम्, अगस्त्याश्रमः'),
     atmosphere: 'deep-forest',
-    image: '/images/misty-forest.png',
+    image: '/images/journey/scene-05-dandakaranya.jpg',
     shloka: {
       text: T(
         '“निसिचर हीन करउँ महि, भुज उठाइ पन कीन्ह।\nसकल मुनिन्ह के आsrcन्हि, सुख दीन्ह॥”',
@@ -320,7 +320,7 @@ export const JOURNEY_SCENES: JourneySceneData[] = [
     ),
     location: T('पंचवटी (नासिक), गोदावरी तट', 'Panchavati (Nasik), Godavari River', 'पञ्चवटी (नासिक), गोदावरीतटः'),
     atmosphere: 'sunset',
-    image: '/images/overview-ram.png',
+    image: '/images/journey/scene-06-panchavati.jpg',
     shloka: {
       text: T(
         '“गीधराजु निज परहित हेतु। तज्यो देह सुरपति सम केतु॥\nसोइ गति दई जो जाचत जोगा। जेहि न पावत मुनि अति रोगा॥”',
@@ -375,7 +375,7 @@ export const JOURNEY_SCENES: JourneySceneData[] = [
     ),
     location: T('किष्किन्धा (हम्पी), पंपा सरोवर, ऋष्यमूक पर्वत', 'Kishkindha (Hampi), Pampa Lake, Rishyamukha', 'किष्किन्धा, पम्पासरोवरम्, ऋष्यमूकः'),
     atmosphere: 'sunset',
-    image: '/images/kishkindha.png',
+    image: '/images/journey/scene-07-kishkindha.jpg',
     shloka: {
       text: T(
         '“कह रघुपति सुनु भामिनि बाता। मानउँ एक भगति कर नाता॥\nजाति पांति कुल धर्म बड़ाई। धन बल परिजन गुन चतुराई॥\nभगति हीन नर सोहइ कैसा। बिनु जल बारिद देखिअ जैसा॥”',
@@ -435,7 +435,7 @@ export const JOURNEY_SCENES: JourneySceneData[] = [
     ),
     location: T('रामेश्वरम, धनुषकोटि, रामसेतु (मन्नार की खाड़ी)', 'Rameshwaram, Dhanushkodi, Ram Setu', 'रामेश्वरम्, धनुष्कोटिः, सेतुबन्धः'),
     atmosphere: 'night',
-    image: '/images/rameshwaram.png',
+    image: '/images/journey/scene-08-rameshwaram.jpg',
     shloka: {
       text: T(
         '“करिहहिं जे सेतु बंधु तुम्हारा। तिन कहँ त्रिभुवन यश अपारा॥\nलिंग थापि विधिवत करि पूजा। शिव समान प्रिय मोहि न दूजा॥”',
@@ -490,7 +490,7 @@ export const JOURNEY_SCENES: JourneySceneData[] = [
     ),
     location: T('लङ्का, अशोक वाटिका एवं अयोध्या धाम', 'Lanka, Ashoka Vatika & Ayodhya Dham', 'लङ्का, अशोकवाटिका, अयोध्याधाम'),
     atmosphere: 'divine-dawn',
-    image: '/images/ella.png',
+    image: '/images/journey/scene-09-ayodhya-return.jpg',
     shloka: {
       text: T(
         '“दैहिक दैविक भौतिक तापा। राम राज नहिं काहुहि ब्यापा॥\nसब नर करहिं परस्पर प्रीती। चलहिं स्वधर्म निरत श्रुति नीती॥”',

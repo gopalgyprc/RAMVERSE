@@ -17,10 +17,12 @@ import {
   Lightbulb,
   X,
   RefreshCw,
+  Image as ImageIcon,
 } from 'lucide-react'
 import { SiteNav } from '@/components/site-nav'
 import { SiteFooter } from '@/components/site-footer'
 import { useLang, type LangText } from '@/components/language-provider'
+import { ShlokaGeneratorModal } from '@/components/ui/shloka-generator-modal'
 import { ui } from '@/lib/i18n'
 import { Reveal, Stagger, StaggerItem } from '@/components/reveal'
 import { ForestParticles } from '@/components/journey/forest-particles'
@@ -409,6 +411,7 @@ export default function ValuesPage() {
   const [activeTab, setActiveTab] = useState<'virtues' | 'equality' | 'reflection'>('virtues')
   const [selectedVirtue, setSelectedVirtue] = useState<VirtueData | null>(null)
   const [randomVirtueIdx, setRandomVirtueIdx] = useState(0)
+  const [isGeneratorOpen, setIsGeneratorOpen] = useState(false)
 
   const getRandomVirtue = () => {
     let newIdx = Math.floor(Math.random() * VIRTUES.length)
@@ -428,38 +431,48 @@ export default function ValuesPage() {
         <ForestParticles atmosphere="dawn" intensity={25} />
 
         {/* HERO BANNER SECTION */}
-        <section className="relative overflow-hidden border-b border-border/40 py-16 lg:py-24 text-center">
-          <div className="mx-auto max-w-4xl px-5 relative z-10">
+        <section className="relative overflow-hidden border-b border-border/40 py-14 sm:py-16 lg:py-20 text-center">
+          <div className="mx-auto max-w-5xl px-4 sm:px-6 relative z-10 flex flex-col items-center text-center">
             <Reveal>
-              <div className="inline-flex items-center gap-2 rounded-full border border-primary/50 bg-primary/10 px-4 py-1.5 text-xs text-primary backdrop-blur-md shadow-[0_0_20px_rgba(234,179,8,0.25)] mb-4">
+              <div className="inline-flex items-center gap-2 rounded-full border border-primary/50 bg-primary/10 px-4 py-1.5 text-xs text-primary backdrop-blur-md shadow-[0_0_20px_rgba(234,179,8,0.25)] mb-3 sm:mb-4">
                 <Sparkles className="size-3.5 text-primary animate-pulse" />
                 <span className={deva}>{t(ui.valuesPage.kicker)}</span>
               </div>
             </Reveal>
 
-            <Reveal delay={0.1}>
-              <h1 className={`text-4xl font-extrabold tracking-tight sm:text-6xl text-foreground ${titleFont}`}>
-                <span className="text-transparent bg-clip-text bg-gradient-to-b from-amber-200 via-amber-400 to-amber-600 drop-shadow-[0_4px_20px_rgba(234,179,8,0.35)]">
+            <Reveal delay={0.1} className="w-full flex justify-center text-center">
+              <h1 className={`mx-auto max-w-4xl text-center text-3xl sm:text-5xl lg:text-6xl font-black ${lang === 'en' ? 'tracking-tight' : 'tracking-normal'} text-foreground ${titleFont} pt-2 pb-2 leading-[1.2] sm:leading-[1.25]`}>
+                <span className="inline-block text-transparent bg-clip-text bg-gradient-to-b from-amber-200 via-amber-400 to-amber-600 filter drop-shadow-[0_4px_20px_rgba(234,179,8,0.35)]">
                   {t(ui.valuesPage.heading)}
                 </span>
               </h1>
             </Reveal>
 
-            <Reveal delay={0.2}>
-              <p className={`mx-auto mt-5 max-w-3xl text-base sm:text-lg text-foreground/85 leading-relaxed ${deva}`}>
+            <Reveal delay={0.2} className="w-full flex justify-center text-center">
+              <p className={`mx-auto mt-3 sm:mt-4 max-w-3xl px-2 text-center text-sm sm:text-base md:text-lg font-medium text-foreground/85 leading-relaxed ${deva}`}>
                 {t(ui.valuesPage.subtitle)}
               </p>
             </Reveal>
 
-            {/* Sacred Shloka Banner */}
+            {/* Sacred Shloka Banner with Wallpaper Studio Button */}
             <Reveal delay={0.3}>
-              <div className="mx-auto mt-8 max-w-3xl rounded-2xl border border-primary/40 bg-card/75 p-5 backdrop-blur-xl shadow-xl">
+              <div className="mx-auto mt-8 max-w-3xl rounded-2xl border border-primary/40 bg-card/75 p-5 backdrop-blur-xl shadow-xl relative group">
                 <p className="font-deva text-base sm:text-lg font-bold text-primary leading-relaxed">
                   “धृतिः क्षमा दमोऽस्तेयं शौचमिन्द्रियनिग्रहः। धीर्विद्या सत्यमक्रोधो दशकं धर्मलक्षणम्॥”
                 </p>
-                <p className={`mt-2 text-xs text-muted-foreground ${deva}`}>
-                  — मनुस्मृति / वाल्मीकि रामायण आलोक (परिचय ग्रन्थ)
-                </p>
+                <div className="mt-3 flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-border/40">
+                  <p className={`text-xs text-muted-foreground ${deva}`}>
+                    — मनुस्मृति / वाल्मीकि रामायण आलोक (परिचय ग्रन्थ)
+                  </p>
+                  <button
+                    type="button"
+                    onClick={() => setIsGeneratorOpen(true)}
+                    className="inline-flex items-center gap-1.5 rounded-full border border-primary/40 bg-primary/10 px-3 py-1 text-xs font-semibold text-primary transition-all hover:bg-primary hover:text-primary-foreground shadow-sm"
+                  >
+                    <ImageIcon className="size-3.5" />
+                    <span>{lang === 'en' ? 'Create Shloka Wallpaper' : 'श्लोक वॉलपेपर बनाएं'}</span>
+                  </button>
+                </div>
               </div>
             </Reveal>
 
@@ -786,6 +799,19 @@ export default function ValuesPage() {
             </motion.div>
           )}
         </AnimatePresence>
+
+        {/* Shloka Generator Studio Modal */}
+        <ShlokaGeneratorModal
+          isOpen={isGeneratorOpen}
+          onClose={() => setIsGeneratorOpen(false)}
+          initialShloka={{
+            shloka: 'धृतिः क्षमा दमोऽस्तेयं शौचमिन्द्रियनिग्रहः।\nधीर्विद्या सत्यमक्रोधो दशकं धर्मलक्षणम्॥',
+            translation:
+              'Fortitude, forgiveness, self-restraint, non-covetousness, purity, sense-control, discernment, wisdom, truth, and freedom from anger — these are the ten characteristics of Dharma.',
+            source: 'मनुस्मृति / वाल्मीकि रामायण आलोक',
+            tag: 'दशधर्मलक्षणानि',
+          }}
+        />
       </main>
       <SiteFooter />
     </>

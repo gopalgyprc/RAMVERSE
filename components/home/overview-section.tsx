@@ -146,8 +146,78 @@ export function OverviewSection() {
             </Reveal>
           </div>
 
-          {/* Right Empty Spacer / Illustration Framing (5 Cols) */}
-          <div className="hidden lg:block lg:col-span-5" />
+          {/* Right Column: 3D Devotional Artwork Card Showcase (5 Cols) */}
+          <div className="lg:col-span-5">
+            <Reveal delay={0.25}>
+              <div className="group relative overflow-hidden rounded-3xl border-2 border-primary/40 bg-gradient-to-br from-card via-[#15100a] to-card/90 p-4 sm:p-5 shadow-2xl shadow-black/80 backdrop-blur-2xl transition-all duration-500 hover:border-primary/80 hover:shadow-[0_20px_60px_rgba(234,179,8,0.25)]">
+                {/* Main Devotional Painting */}
+                <div className="relative h-72 sm:h-96 w-full overflow-hidden rounded-2xl border border-primary/30">
+                  <Image
+                    src="/images/ram-sita-laxman-vanvas.jpg"
+                    alt="Lord Shri Ram, Mata Sita, and Lakshman walking through the sacred forest"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 40vw"
+                    className="object-cover object-[center_25%] brightness-[0.92] contrast-[1.05] saturate-[1.1] transition-transform duration-700 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/30" />
+
+                  {/* Top Sacred Shloka Pill */}
+                  <div className="absolute top-3 inset-x-3 z-10 flex justify-center">
+                    <div className="rounded-full bg-black/65 px-4 py-1 border border-amber-400/40 backdrop-blur-md shadow-lg text-center">
+                      <p className="font-deva text-[11px] sm:text-xs font-bold text-amber-200">
+                        रघुकुल रीति सदा चलि आई • प्रान जाहुं बरु बचनु न जाई
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Bottom Sacred Title Badge */}
+                  <div className="absolute bottom-3 inset-x-3 z-10 flex items-center justify-between gap-2 rounded-xl bg-black/70 p-2.5 backdrop-blur-md border border-white/10">
+                    <div className="flex items-center gap-2">
+                      <div className="flex size-7 items-center justify-center rounded-lg bg-amber-500/20 text-amber-300">
+                        <Sparkles className="size-3.5 animate-pulse" />
+                      </div>
+                      <div>
+                        <p className={`text-xs font-bold text-amber-100 ${deva}`}>
+                          {lang === 'en' ? 'Sacred Vanvas Trail' : 'पावन वन गमन महापथ'}
+                        </p>
+                        <p className="text-[10px] text-muted-foreground font-mono">
+                          10,000+ km • 290+ Tirthas
+                        </p>
+                      </div>
+                    </div>
+                    <Link
+                      href="/journey"
+                      className="rounded-full bg-primary/20 px-3 py-1 text-[11px] font-semibold text-primary hover:bg-primary hover:text-black transition-colors"
+                    >
+                      {lang === 'en' ? 'View 3D' : 'दर्शन करें'}
+                    </Link>
+                  </div>
+                </div>
+
+                {/* 3 Quick Sacred Feature Highlights */}
+                <div className="mt-4 grid grid-cols-3 gap-2 text-center">
+                  <div className="rounded-xl border border-primary/20 bg-black/40 p-2">
+                    <p className="font-serif text-base font-black text-amber-300">14</p>
+                    <p className={`text-[10px] text-muted-foreground ${deva}`}>
+                      {lang === 'en' ? 'Years Exile' : 'वर्ष वनवास'}
+                    </p>
+                  </div>
+                  <div className="rounded-xl border border-primary/20 bg-black/40 p-2">
+                    <p className="font-serif text-base font-black text-amber-300">48</p>
+                    <p className={`text-[10px] text-muted-foreground ${deva}`}>
+                      {lang === 'en' ? 'Days Research' : 'दिवसीय शोध'}
+                    </p>
+                  </div>
+                  <div className="rounded-xl border border-primary/20 bg-black/40 p-2">
+                    <p className="font-serif text-base font-black text-amber-300">290+</p>
+                    <p className={`text-[10px] text-muted-foreground ${deva}`}>
+                      {lang === 'en' ? 'Tirthas' : 'पावन तीर्थ'}
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </Reveal>
+          </div>
         </div>
       </div>
     </section>

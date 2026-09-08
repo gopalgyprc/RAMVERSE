@@ -102,6 +102,7 @@ const poppins = localFont({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://ramverse.app'),
   title: 'RAMVERSE — In the Footsteps of Shri Ram',
   description:
     'A cinematic journey through time, faith and living heritage — retracing the path of Shri Ram across India and Sri Lanka over 48 days and 10,000+ kilometres.',
