@@ -164,50 +164,56 @@ export function JourneyHero() {
           y: fgTranslateY,
           transformStyle: 'preserve-3d',
         }}
-        className="relative z-20 mx-auto flex max-w-5xl flex-col items-center justify-center px-5 py-24 text-center"
+        className="relative z-20 mx-auto flex w-full max-w-5xl flex-col items-center justify-center px-4 sm:px-6 pt-24 pb-12 sm:pt-28 sm:pb-14 md:py-20 lg:py-24 text-center"
       >
         {/* Sacred Kicker Badge */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 15 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          className="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/50 bg-background/80 px-4 py-1.5 shadow-[0_0_20px_rgba(234,179,8,0.25)] backdrop-blur-md"
+          transition={{ duration: 0.7 }}
+          className="mb-4 sm:mb-6 inline-flex items-center gap-2 rounded-full border border-primary/50 bg-background/80 px-3.5 sm:px-4 py-1 sm:py-1.5 shadow-[0_0_20px_rgba(234,179,8,0.25)] backdrop-blur-md"
         >
-          <Sparkles className="size-3.5 text-primary animate-pulse" />
-          <span className={`text-xs font-semibold uppercase tracking-widest text-primary ${deva}`}>
+          <Sparkles className="size-3 sm:size-3.5 text-primary animate-pulse" />
+          <span className={`text-[11px] sm:text-xs font-semibold uppercase tracking-widest text-primary ${deva}`}>
             {t(HERO_DATA.kicker)}
           </span>
         </motion.div>
 
         {/* Main Title Heading */}
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 25 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.9, delay: 0.2 }}
+          transition={{ duration: 0.85, delay: 0.15 }}
+          className="relative px-2 overflow-visible"
         >
-          <h1 className={`text-5xl font-extrabold tracking-tight sm:text-7xl lg:text-8xl ${titleFont}`}>
-            <span className="block text-transparent bg-clip-text bg-gradient-to-b from-amber-200 via-amber-400 to-amber-600 drop-shadow-[0_4px_24px_rgba(234,179,8,0.4)]">
+          <h1 className={`text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-black ${lang === 'en' ? 'tracking-tight' : 'tracking-normal'} ${titleFont} overflow-visible`}>
+            <span className="inline-block pt-3 pb-2 sm:pt-4 sm:pb-3 px-2 leading-[1.2] sm:leading-[1.22] text-transparent bg-clip-text bg-gradient-to-b from-amber-100 via-amber-400 to-amber-600 filter drop-shadow-[0_4px_24px_rgba(234,179,8,0.4)]">
               {lang === 'en' ? HERO_DATA.titleEn : lang === 'sa' ? HERO_DATA.titleSa : HERO_DATA.titleHi}
             </span>
           </h1>
         </motion.div>
 
-        {/* Emotional Quote */}
-        <motion.p
+        {/* Emotional Quote - Single Line Across All Screen Sizes */}
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.4 }}
-          className={`mt-6 max-w-3xl text-xl sm:text-2xl font-medium leading-relaxed text-foreground/95 ${deva} drop-shadow-md`}
+          transition={{ duration: 0.8, delay: 0.35 }}
+          className="mt-4 sm:mt-6 w-full max-w-5xl px-2 flex justify-center"
         >
-          {t(HERO_DATA.quote)}
-        </motion.p>
+          <p
+            className={`whitespace-nowrap overflow-hidden text-ellipsis sm:overflow-visible text-[clamp(11px,1.9vw,22px)] font-medium leading-normal text-foreground/95 ${deva} drop-shadow-md text-center`}
+            title={t(HERO_DATA.quote)}
+          >
+            {t(HERO_DATA.quote)}
+          </p>
+        </motion.div>
 
         {/* Story Intro Subtext */}
         <motion.p
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 15 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.55 }}
-          className={`mt-4 max-w-2xl text-sm leading-relaxed text-muted-foreground ${deva}`}
+          transition={{ duration: 0.8, delay: 0.5 }}
+          className={`mt-3 sm:mt-4 max-w-2xl px-2 text-xs sm:text-sm md:text-base leading-relaxed text-muted-foreground ${deva}`}
         >
           {t(HERO_DATA.subtext)}
         </motion.p>
@@ -216,8 +222,8 @@ export function JourneyHero() {
         <motion.div
           initial={{ opacity: 0, scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.8, delay: 0.7 }}
-          className="mt-8 flex flex-wrap items-center justify-center gap-3"
+          transition={{ duration: 0.8, delay: 0.65 }}
+          className="mt-6 sm:mt-8 flex flex-wrap items-center justify-center gap-2 sm:gap-3"
         >
           {HERO_CHARACTERS.map((char, i) => (
             <CharacterBadge key={i} character={char} />
@@ -226,15 +232,15 @@ export function JourneyHero() {
 
         {/* Animated Enter the Forest Button */}
         <motion.div
-          initial={{ opacity: 0, y: 25 }}
+          initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.85 }}
-          className="mt-12"
+          transition={{ duration: 0.8, delay: 0.8 }}
+          className="mt-8 sm:mt-10 md:mt-12"
         >
           <button
             type="button"
             onClick={scrollToFirstScene}
-            className={`group relative inline-flex items-center gap-3 rounded-full bg-primary px-8 py-4 text-sm font-bold text-primary-foreground shadow-[0_0_30px_rgba(234,179,8,0.5)] transition-all hover:scale-105 hover:shadow-[0_0_45px_rgba(234,179,8,0.7)] ${deva}`}
+            className={`group relative inline-flex items-center gap-2.5 sm:gap-3 rounded-full bg-primary px-6 sm:px-8 py-3 sm:py-3.5 text-xs sm:text-sm font-bold text-primary-foreground shadow-[0_0_30px_rgba(234,179,8,0.5)] transition-all hover:scale-105 hover:shadow-[0_0_45px_rgba(234,179,8,0.7)] ${deva}`}
           >
             <Compass className="size-4 animate-spin [animation-duration:8s]" />
             <span>{t(HERO_DATA.scrollButton)}</span>

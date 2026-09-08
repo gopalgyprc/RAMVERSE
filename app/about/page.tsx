@@ -707,7 +707,7 @@ export default function AboutPage() {
 
                 <div className="relative aspect-video w-full overflow-hidden rounded-2xl bg-black">
                   <iframe
-                    src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?autoplay=1"
+                    src="https://www.youtube-nocookie.com/embed/3vytH1BSoIc?autoplay=1&rel=0"
                     title="RAMVERSE Documentary Teaser"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                     allowFullScreen
