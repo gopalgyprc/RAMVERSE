@@ -88,7 +88,7 @@ export function SiteFooter() {
           <p className={`text-xs text-muted-foreground ${deva}`}>
             {t(ui.footer.rights)}
           </p>
-          <p className="font-deva text-sm text-primary">|| श्री राम ||</p>
+          <p className="font-deva text-sm text-primary">|| श्रीराम ||</p>
         </div>
       </div>
     </footer>

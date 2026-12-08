@@ -67,12 +67,12 @@ export const phases: Phase[] = [
     cover: '/images/phase1-north.png',
     hero: '/images/phase1-north.png',
     summary: T(
-      'वाराणसी से किष्किन्धा तक, श्री राम के आरम्भिक मार्ग का अनुसरण।',
+      'वाराणसी से किष्किन्धा तक, श्रीराम के आरम्भिक मार्ग का अनुसरण।',
       'From Varanasi to Kishkindha, following the early path of Shri Ram.',
       'वाराणसीतः किष्किन्धापर्यन्तम्, श्रीरामस्य आदिमार्गस्य अनुसरणम्।',
     ),
     about: T(
-      'यात्रा का प्रथम चरण 16 फरवरी 2022 को हमारे गाँव से आरम्भ हुआ, जो वाराणसी, अयोध्या, शृंगवेरपुर, प्रयागराज, चित्रकूट, पंचवटी और किष्किन्धा तक फैला। हम उन्हीं मार्गों पर चले जिन पर श्री राम, सीता और लक्ष्मण ने अपने वनवास के समय पदार्पण किया था — उन स्थानों पर रुके जहाँ वे ठहरे, स्थानीय परम्पराओं को सुना, और इन पवित्र स्थलों की जीवंत विरासत का अनुभव किया।',
+      'यात्रा का प्रथम चरण 16 फरवरी 2022 को हमारे गाँव से आरम्भ हुआ, जो वाराणसी, अयोध्या, शृंगवेरपुर, प्रयागराज, चित्रकूट, पंचवटी और किष्किन्धा तक फैला। हम उन्हीं मार्गों पर चले जिन पर श्रीराम, सीता और लक्ष्मण ने अपने वनवास के समय पदार्पण किया था — उन स्थानों पर रुके जहाँ वे ठहरे, स्थानीय परम्पराओं को सुना, और इन पवित्र स्थलों की जीवंत विरासत का अनुभव किया।',
       'The first phase of the journey began on 16 February 2022 from our village, covering Varanasi, Ayodhya, Shringverpur, Prayagraj, Chitrakoot, Panchvati and Kishkindha. We followed the very paths on which Shri Ram, Sita and Lakshman walked during their vanvas — stepping at places where they stayed, listening to local traditions, and experiencing the living heritage of these sacred sites.',
       'यात्रायाः प्रथमं चरणं १६ फरवरी २०२२ दिने अस्माकं ग्रामात् आरब्धम्, यत् वाराणसी अयोध्या शृङ्गवेरपुरं प्रयागराजं चित्रकूटं पञ्चवटी किष्किन्धा च व्याप्नोत्। श्रीरामः सीता लक्ष्मणः च वनवासकाले येषु मार्गेषु अचरन् तेषु एव वयम् अचराम।',
     ),
@@ -108,7 +108,7 @@ export const phases: Phase[] = [
     ],
     gallery: ['/images/boat-river.png', '/images/ayodhya.png', '/images/phase1-north.png', '/images/kishkindha.png', '/images/chitrakoot.png'],
     reflection: T(
-      '“ये स्थान मात्र स्थल नहीं, ये श्री राम की यात्रा की जीवंत स्मृतियाँ हैं।”',
+      '“ये स्थान मात्र स्थल नहीं, ये श्रीराम की यात्रा की जीवंत स्मृतियाँ हैं।”',
       "“These places are not just locations, they are living memories of Shri Ram's journey.”",
       '“एतानि स्थानानि न केवलं स्थलानि, श्रीरामयात्रायाः जीवन्तस्मृतयः सन्ति।”',
     ),
@@ -134,7 +134,7 @@ export const phases: Phase[] = [
       'बेङ्गलूरुतः चेन्नैपर्यन्तम्, दक्षिणस्य पवित्रनगरैः।',
     ),
     about: T(
-      'द्वितीय चरण 24 दिसंबर 2022 को बेंगलुरु से आरम्भ हुआ और श्रवणबेलगोला, मैसूर, ऊटी, तिरुचिरापल्ली, तंजावुर, रामेश्वरम, कोडियक्करई, वेलंकन्नी, चिदंबरम, पुदुचेरी, महाबलिपुरम और कांचीपुरम से होते हुए 9 जनवरी 2023 को चेन्नई में सम्पन्न हुआ। इस चरण ने दक्षिण भारत में श्री राम की यात्रा के गहन सांस्कृतिक और आध्यात्मिक सम्बन्धों को उजागर किया।',
+      'द्वितीय चरण 24 दिसंबर 2022 को बेंगलुरु से आरम्भ हुआ और श्रवणबेलगोला, मैसूर, ऊटी, तिरुचिरापल्ली, तंजावुर, रामेश्वरम, कोडियक्करई, वेलंकन्नी, चिदंबरम, पुदुचेरी, महाबलिपुरम और कांचीपुरम से होते हुए 9 जनवरी 2023 को चेन्नई में सम्पन्न हुआ। इस चरण ने दक्षिण भारत में श्रीराम की यात्रा के गहन सांस्कृतिक और आध्यात्मिक सम्बन्धों को उजागर किया।',
       "The second phase began on 24 December 2022 from Bengaluru and took us through Shravanabelagola, Mysore, Ooty, Tiruchirappalli, Thanjavur, Rameshwaram, Kodiyakarai, Velankanni, Chidambaram, Puducherry, Mahabalipuram and Kanchipuram, ending at Chennai on 9 January 2023. This phase revealed the deep cultural and spiritual connections of Shri Ram's journey across South India.",
       'द्वितीयं चरणं २४ दिसम्बर २०२२ दिने बेङ्गलूरुतः आरब्धम्, बहूनि पवित्रनगराणि गत्वा ९ जनवरी २०२३ दिने चेन्नैनगरे समाप्तम्।',
     ),
@@ -203,7 +203,7 @@ export const phases: Phase[] = [
       'लङ्काभूमौ अन्तिमाध्यायस्य अन्वेषणम्।',
     ),
     about: T(
-      'तृतीय चरण 21 से 30 अगस्त 2024 तक हुआ, जब हमने सड़क मार्ग से श्रीलंका की यात्रा की, श्री राम से जुड़े स्थानों का दर्शन किया। कोलंबो से गॉल तक, इस यात्रा ने लंका के इतिहास, संस्कृति और रामायण से इसके स्थायी सम्बन्ध की गहन अंतर्दृष्टि प्रदान की।',
+      'तृतीय चरण 21 से 30 अगस्त 2024 तक हुआ, जब हमने सड़क मार्ग से श्रीलंका की यात्रा की, श्रीराम से जुड़े स्थानों का दर्शन किया। कोलंबो से गॉल तक, इस यात्रा ने लंका के इतिहास, संस्कृति और रामायण से इसके स्थायी सम्बन्ध की गहन अंतर्दृष्टि प्रदान की।',
       "The third phase took place from 21 to 30 August 2024, as we travelled across Sri Lanka by road, visiting places associated with Shri Ram. From Colombo to Galle, this journey offered profound insights into Lanka's history, culture and its enduring connection to the Ramayana.",
       'तृतीयं चरणं २१ तः ३० अगस्त २०२४ पर्यन्तम् अभवत्, यदा वयं मार्गेण श्रीलङ्कां गत्वा श्रीरामसम्बद्धानि स्थानानि अपश्याम।',
     ),

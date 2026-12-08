@@ -31,7 +31,7 @@ export const JOURNEY_SCENES: JourneySceneData[] = [
     },
     characters: [
       {
-        name: T('श्री राम', 'Shri Ram', 'श्रीरामः'),
+        name: T('श्रीराम', 'Shri Ram', 'श्रीरामः'),
         epithet: T('मर्यादा पुरुषोत्तम', 'Embodiment of Righteousness', 'मर्यादापुरुषोत्तमः'),
         description: T('हर्ष-शोक से परे, शांत चित्त से वन गमन करने वाले भगवान्।', 'Calm and equanimous, willingly embracing exile.', 'सत्यप्रतिज्ञः श्रीरामः।'),
       },
@@ -52,13 +52,13 @@ export const JOURNEY_SCENES: JourneySceneData[] = [
       },
     ],
     summary: T(
-      'महाराज दशरथ के दिए दो वचनों की लाज रखने हेतु श्री राम ने बिना किसी क्षोभ के 14 वर्ष के वनवास को स्वीकार किया। माता सीता और भ्राता लक्ष्मण के साथ उन्होंने राजसी वस्त्र त्यागकर मुनियों के वेश में अयोध्या से प्रस्थान किया। रोती-बिलखती अयोध्या की प्रजा तमसा नदी के तट तक पीछे चली आई।',
+      'महाराज दशरथ के दिए दो वचनों की लाज रखने हेतु श्रीराम ने बिना किसी क्षोभ के 14 वर्ष के वनवास को स्वीकार किया। माता सीता और भ्राता लक्ष्मण के साथ उन्होंने राजसी वस्त्र त्यागकर मुनियों के वेश में अयोध्या से प्रस्थान किया। रोती-बिलखती अयोध्या की प्रजा तमसा नदी के तट तक पीछे चली आई।',
       'To honor the sacred pledges made by King Dasharath, Shri Ram accepted fourteen years of forest exile with serene grace. Clad in ascetic bark garments alongside Mata Sita and Lakshman, he departed Ayodhya as grieving subjects followed him to the banks of the Tamasa river.',
       'महाराजदशरथस्य सत्यपालनार्थं श्रीरामः चतुर्दशवर्षाणां वनवासं स्वीकृतवान्। सीतया लक्ष्मणेन च सह वल्कलवस्त्रं धृत्वा तमसातटं प्रति अगमत्।',
     ),
     details: [
       T(
-        'प्रजा को निद्रा में छोड़कर रात्रि के अंधकार में श्री राम ने सुमन्त्र को रथ आगे बढ़ाने का आदेश दिया ताकि अयोध्यावासी कष्ट न पाएं।',
+        'प्रजा को निद्रा में छोड़कर रात्रि के अंधकार में श्रीराम ने सुमन्त्र को रथ आगे बढ़ाने का आदेश दिया ताकि अयोध्यावासी कष्ट न पाएं।',
         'In the quiet of the night while the weary citizens slept, Shri Ram quietly commanded Sumantra to move ahead to spare the people further grief.',
         'अयोध्यावासिषु सुप्तेषु सत्सु श्रीरामः सुमन्त्रम् अग्रे रथं चालयितुम् आज्ञापितवान्।',
       ),
@@ -102,8 +102,8 @@ export const JOURNEY_SCENES: JourneySceneData[] = [
     characters: [
       {
         name: T('निषादराज गुह', 'Nishadraj Guha', 'निषादराजगुहः'),
-        epithet: T('श्री राम के प्रिय सखा', 'Beloved Tribal King & Brother', 'श्रीरामस्य सखा'),
-        description: T('श्री राम को अपने राज्य का सर्वस्व अर्पित करने वाले भीलराज।', 'Welcomed Shri Ram with unconditional love and kingdom.', 'भक्तिमान् निषादराजः।'),
+        epithet: T('श्रीराम के प्रिय सखा', 'Beloved Tribal King & Brother', 'श्रीरामस्य सखा'),
+        description: T('श्रीराम को अपने राज्य का सर्वस्व अर्पित करने वाले भीलराज।', 'Welcomed Shri Ram with unconditional love and kingdom.', 'भक्तिमान् निषादराजः।'),
       },
       {
         name: T('केवट', 'Kewat', 'केवटः'),
@@ -112,18 +112,18 @@ export const JOURNEY_SCENES: JourneySceneData[] = [
       },
     ],
     summary: T(
-      'शृंगवेरपुर में श्री राम का आगमन होते ही निषादराज गुह दौड़कर आए और प्रभु को गले से लगा लिया। श्री राम ने उन्हें सहोदर भ्राता के समान सम्मान दिया। इसके उपरांत पावन गंगा पार करने हेतु केवट ने प्रभु के चरण धोकर चरणामृत लिया और भवसागर तारने वाले प्रभु को गंगा पार कराया।',
+      'शृंगवेरपुर में श्रीराम का आगमन होते ही निषादराज गुह दौड़कर आए और प्रभु को गले से लगा लिया। श्रीराम ने उन्हें सहोदर भ्राता के समान सम्मान दिया। इसके उपरांत पावन गंगा पार करने हेतु केवट ने प्रभु के चरण धोकर चरणामृत लिया और भवसागर तारने वाले प्रभु को गंगा पार कराया।',
       'Upon reaching Shringverpur, tribal chieftain Nishadraj Guha rushed to greet Shri Ram and was embraced as an equal brother. To cross the Holy Ganga, the humble boatman Kewat washed the lotus feet of the Lord to redeem his ancestors before ferrying them across.',
       'शृङ्गवेरपुरे निषादराजः गुहः श्रीरामं सहोदरवत् आलिङ्गितवान्। केवटेन च श्रीरामस्य पादौ प्रक्षाल्य गङ्गापारं नीतम्।',
     ),
     details: [
       T(
-        'श्री राम ने माता सीता की मणि-मुद्रिका केवट को उतराई में देनी चाही, किन्तु केवट ने हाथ जोड़कर कहा— “हे नाथ! आज मैंने आपको गंगा पार कराया है, जब मेरा अंत समय आए तो मुझे भवसागर पार करा देना।”',
+        'श्रीराम ने माता सीता की मणि-मुद्रिका केवट को उतराई में देनी चाही, किन्तु केवट ने हाथ जोड़कर कहा— “हे नाथ! आज मैंने आपको गंगा पार कराया है, जब मेरा अंत समय आए तो मुझे भवसागर पार करा देना।”',
         'When Shri Ram offered Sita’s jeweled ring as fare, Kewat folded his hands: “O Lord, today I ferried you across the Ganga; when my time comes, ferry me across the ocean of worldly existence.”',
         'केवटः उतराईरूपेण मुद्रिकां न स्वीकृत्य भवसागरतारणं प्रार्थितवान्।',
       ),
       T(
-        'श्री राम ने सुमन्त्र को रथ सहित विदा कर अयोध्या भेजा और वट-क्षीर से अपनी जटाएं बनाकर पूर्ण संन्यासी वेष धारण किया।',
+        'श्रीराम ने सुमन्त्र को रथ सहित विदा कर अयोध्या भेजा और वट-क्षीर से अपनी जटाएं बनाकर पूर्ण संन्यासी वेष धारण किया।',
         'Here Shri Ram applied banyan milk to his locks, assuming the ascetic Jata-crown, and sent Sumantra back to Ayodhya.',
         'वटक्षीरेण जटाबन्धनं कृत्वा श्रीरामः मुनिवेषं पूर्णतया धृतवान्।',
       ),
@@ -163,11 +163,11 @@ export const JOURNEY_SCENES: JourneySceneData[] = [
       {
         name: T('महर्षि भारद्वाज', 'Maharshi Bharadwaj', 'महर्षिभारद्वाजः'),
         epithet: T('वेदांत एवं आयुर्वेद मर्मज्ञ', 'Master of Vedic Sciences', 'महर्षिः'),
-        description: T('प्रयाग में विशाल गुरुकुल के कुलपति, जिन्होंने श्री राम को चित्रकूट का मार्ग सुझाया।', 'Great master sage who guided Shri Ram to Chitrakoot.', 'प्रयागस्य कुलगुरुः।'),
+        description: T('प्रयाग में विशाल गुरुकुल के कुलपति, जिन्होंने श्रीराम को चित्रकूट का मार्ग सुझाया।', 'Great master sage who guided Shri Ram to Chitrakoot.', 'प्रयागस्य कुलगुरुः।'),
       },
     ],
     summary: T(
-      'गंगा पार कर श्री राम, सीता और लक्ष्मण तीर्थराज प्रयाग पहुंचे। त्रिवेणी संगम पर स्नान कर वे महर्षि भारद्वाज के विशाल आश्रम में गए। महर्षि ने श्री राम का दिव्य आतिथ्य सत्कार किया और उन्हें वनवास के शांत व फल-फूल से समृद्ध चित्रकूट पर्वत पर निवास करने का सुझाव दिया।',
+      'गंगा पार कर श्रीराम, सीता और लक्ष्मण तीर्थराज प्रयाग पहुंचे। त्रिवेणी संगम पर स्नान कर वे महर्षि भारद्वाज के विशाल आश्रम में गए। महर्षि ने श्रीराम का दिव्य आतिथ्य सत्कार किया और उन्हें वनवास के शांत व फल-फूल से समृद्ध चित्रकूट पर्वत पर निवास करने का सुझाव दिया।',
       'Crossing the Ganga, the exiles reached Prayagraj, the King of Tirthas. After sanctifying themselves at the Triveni Sangam, they visited the hermitage of Sage Bharadwaj, who received them with supreme reverence and recommended the tranquil peaks of Chitrakoot for their exile.',
       'प्रयागराजे त्रिवेणीसङ्गमे स्नात्वा श्रीरामः भारद्वाजाश्रमं गतः, मुनिना च चित्रकूटनिवासः उपदिष्टः।',
     ),
@@ -223,17 +223,17 @@ export const JOURNEY_SCENES: JourneySceneData[] = [
       {
         name: T('महर्षि वाल्मीकि', 'Maharshi Valmiki', 'महर्षिवाल्मीकिः'),
         epithet: T('आदिकवि', 'The First Poet & Seer', 'आदिकविः'),
-        description: T('जिन्होंने श्री राम को मानव हृदय के 14 पवित्र निवास स्थानों का मर्म बताया।', 'Revealed the fourteen holy abodes in human hearts.', 'रामायणरचयिता।'),
+        description: T('जिन्होंने श्रीराम को मानव हृदय के 14 पवित्र निवास स्थानों का मर्म बताया।', 'Revealed the fourteen holy abodes in human hearts.', 'रामायणरचयिता।'),
       },
     ],
     summary: T(
-      'चित्रकूट के पावन कामदगिरि पर्वत और मंदाकिनी नदी के तट पर लक्ष्मण जी ने सुंदर पर्णकुटी बनाई। यहाँ श्री राम, सीता और लक्ष्मण ने मुनियों के संग आनंदपूर्वक समय बिताया। यहीं भरत जी अयोध्या की समस्त प्रजा और माताओं के साथ आए। अश्रुपूर्ण मिलन के उपरांत श्री राम ने अपनी चरण पादुकाएं भरत को सौंपी।',
+      'चित्रकूट के पावन कामदगिरि पर्वत और मंदाकिनी नदी के तट पर लक्ष्मण जी ने सुंदर पर्णकुटी बनाई। यहाँ श्रीराम, सीता और लक्ष्मण ने मुनियों के संग आनंदपूर्वक समय बिताया। यहीं भरत जी अयोध्या की समस्त प्रजा और माताओं के साथ आए। अश्रुपूर्ण मिलन के उपरांत श्रीराम ने अपनी चरण पादुकाएं भरत को सौंपी।',
       'On the holy slopes of Kamadgiri beside the Mandakini river, Lakshman built an exquisite thatched cottage. Here the exiles lived peacefully among ascetics. When Bharat arrived with the citizens to plead for Ram’s return, Ram bestowed his sacred wooden sandals (Padukas) for Bharat to rule in his name.',
       'चित्रकूटे मन्दाकिनीतटे लक्ष्मणेन पर्णकुटी निर्मिता। यत्र भरतः आगत्य श्रीरामस्य पादौ गृहीतवान्, श्रीरामेण च पादुके समर्पिते।',
     ),
     details: [
       T(
-        'भरत जी ने नंदीग्राम में कुटी बनाकर चौदह वर्षों तक तपस्वी वेष में श्री राम की पादुकाओं को राजसिंहासन पर प्रतिष्ठित कर राज्य का संचालन किया।',
+        'भरत जी ने नंदीग्राम में कुटी बनाकर चौदह वर्षों तक तपस्वी वेष में श्रीराम की पादुकाओं को राजसिंहासन पर प्रतिष्ठित कर राज्य का संचालन किया।',
         'Bharat retreated to Nandigram, ruling the kingdom as a humble trustee of the holy Padukas while living as a tapasvi for 14 years.',
         'भरतः नन्दिग्रामे स्थित्वा श्रीरामस्य पादुके पूजयित्वा राज्यं पालितवान्।',
       ),
@@ -268,9 +268,9 @@ export const JOURNEY_SCENES: JourneySceneData[] = [
     image: '/images/journey/scene-05-dandakaranya.jpg',
     shloka: {
       text: T(
-        '“निसिचर हीन करउँ महि, भुज उठाइ पन कीन्ह।\nसकल मुनिन्ह के आsrcन्हि, सुख दीन्ह॥”',
+        '“निसचर हीन करउँ महि भुज उठाइ पन कीन्ह।\nसकल मुनिन्ह के आश्रमन्हि जाइ जाइ सुख दीन्ह॥”',
         '“Raising his mighty arm, Shri Ram pledged: I shall rid the earth of demonic oppressors and restore peace to the hermits!”',
-        '“निसिचर हीन करउँ महि भुज उठाइ पन कीन्ह।”',
+        '“निसचर हीन करउँ महि भुज उठाइ पन कीन्ह।”',
       ),
       source: T('रामचरितमानस, अरण्यकाण्ड ९', 'Ramcharitmanas, Aranya Kanda 9', 'रामचरितमानस'),
     },
@@ -278,22 +278,22 @@ export const JOURNEY_SCENES: JourneySceneData[] = [
       {
         name: T('महर्षि अगस्त्य', 'Maharshi Agastya', 'महर्षिअगस्त्यः'),
         epithet: T('विंध्य-विजेता एवं दिव्य दृष्टा', 'Venerable Seer of the South', 'अगस्त्यमुनिः'),
-        description: T('जिन्होंने श्री राम को भगवान् विष्णु का दिव्य धनुष, ब्रह्मास्त्र और अक्षय तूणीर प्रदान किए।', 'Bestowed the Vishnu bow, golden arrows, and Brahma weapon.', 'दिव्यास्त्रप्रदाता मुनिः।'),
+        description: T('जिन्होंने श्रीराम को भगवान् विष्णु का दिव्य धनुष, ब्रह्मास्त्र और अक्षय तूणीर प्रदान किए।', 'Bestowed the Vishnu bow, golden arrows, and Brahma weapon.', 'दिव्यास्त्रप्रदाता मुनिः।'),
       },
       {
         name: T('ऋषि शरभंग व सुतीक्ष्ण', 'Sages Sarbhanga & Sutikshna', 'शरभङ्ग-सुतीक्ष्णऋषी'),
         epithet: T('तपस्वी मुनिवृन्द', 'Hermit Masters of Dandakaranya', 'तपोधनाः'),
-        description: T('जिन्होंने श्री राम के दर्शन कर अपने नश्वर शरीरों का योग द्वारा विसर्जन किया।', 'Attained spiritual liberation upon seeing Shri Ram.', 'परमभक्ताः ऋषयः।'),
+        description: T('जिन्होंने श्रीराम के दर्शन कर अपने नश्वर शरीरों का योग द्वारा विसर्जन किया।', 'Attained spiritual liberation upon seeing Shri Ram.', 'परमभक्ताः ऋषयः।'),
       },
     ],
     summary: T(
-      'दण्डकारण्य के दुर्गम घने वनों में श्री राम ने लगभग दस वर्ष व्यतीत किए। जब उन्होंने ऋषियों के वध के बाद बची अस्थियों के ढेर देखे, तो भुजा उठाकर पृथ्वी को दानव-विहीन करने की पावन प्रतिज्ञा ली। महर्षि अगस्त्य ने प्रसन्न होकर श्री राम को विश्वकर्मा द्वारा निर्मित दिव्य वैष्णव धनुष और अक्षय तरकस भेंट किए।',
+      'चित्रकूट में श्रीराम ने लगभग 11 वर्ष व्यतीत किए। जब उन्होंने ऋषियों के वध के बाद बची अस्थियों के ढेर देखे, तो भुजा उठाकर पृथ्वी को असुर-विहीन करने की पावन प्रतिज्ञा ली। महर्षि अगस्त्य ने प्रसन्न होकर श्रीराम को विश्वकर्मा द्वारा निर्मित दिव्य वैष्णव धनुष और अक्षय तरकस भेंट किए।',
       'In the dense primeval expanse of Dandakaranya, Shri Ram spent ten years visiting hermitages. Witnessing the bones of slaughtered sages, he raised his arm in solemn vow to protect the innocent from demonic tyrants. Sage Agastya gifted him the divine bow of Vishnu, impenetrable armor, and inexhaustible quivers.',
       'दण्डकारण्ये दश वर्षाणि यावत् श्रीरामः न्यवसत्। ऋषीणाम् अस्थिसमूहं दृष्ट्वा राक्षसान् हन्तुं प्रतिज्ञां चकार। अगस्त्यमुनिः तस्मै वैष्णवधनुः अक्षयतूणीरौ च दत्तवान्।',
     ),
     details: [
       T(
-        'महर्षि अगस्त्य ने ही श्री राम को दक्षिण में गोदावरी के तट पर पंचवटी में पर्णकुटी बनाकर रहने का निर्देश दिया।',
+        'महर्षि अगस्त्य ने ही श्रीराम को दक्षिण में गोदावरी के तट पर पंचवटी में पर्णकुटी बनाकर रहने का निर्देश दिया।',
         'Sage Agastya guided Shri Ram to establish his subsequent forest base at Panchavati along the tranquil Godavari river.',
         'अगस्त्येन श्रीरामः पञ्चवट्यां गोदावरीतटे वासार्थम् आदिष्टः।',
       ),
@@ -338,17 +338,17 @@ export const JOURNEY_SCENES: JourneySceneData[] = [
       {
         name: T('मारीच (स्वर्णमृग)', 'Maricha', 'मारीचः'),
         epithet: T('मायावी दानव', 'Illusionist Demon', 'मायावी मारीचः'),
-        description: T('कंचन मृग का रूप धरकर श्री राम को दूर ले जाने वाला छल-रूपी दानव।', 'Lured Ram away by taking the form of a golden deer.', 'स्वर्णमृगरूपधारी।'),
+        description: T('कंचन मृग का रूप धरकर श्रीराम को दूर ले जाने वाला छल-रूपी दानव।', 'Lured Ram away by taking the form of a golden deer.', 'स्वर्णमृगरूपधारी।'),
       },
     ],
     summary: T(
-      'पंचवटी में शूर्पणखा के दुस्साहस और खर-दूषण के 14,000 राक्षसों के विनाश के बाद, रावण ने मारीच को स्वर्णमृग बनाकर भेजा। छलपूर्वक माता सीता का हरण करते समय वृद्ध पक्षीराज जटायु ने आकाश में रावण से भीषण संग्राम किया। श्री राम ने मरणासन्न जटायु को अपनी गोद में रखकर पिता के समान उनका अंतिम संस्कार किया और परम मोक्ष प्रदान किया।',
+      'पंचवटी में शूर्पणखा के दुस्साहस और खर-दूषण के 14,000 राक्षसों के विनाश के बाद, रावण ने मारीच को स्वर्णमृग बनाकर भेजा। छलपूर्वक माता सीता का हरण करते समय वृद्ध पक्षीराज जटायु ने आकाश में रावण से भीषण संग्राम किया। श्रीराम ने मरणासन्न जटायु को अपनी गोद में रखकर पिता के समान उनका अंतिम संस्कार किया और परम मोक्ष प्रदान किया।',
       'At Panchavati, after the defeat of Khara-Dushana’s armies, Ravana employed Maricha in the guise of a golden deer to lure Ram and Lakshman away. As Ravana abducted Mata Sita, the aging king of vultures, Jatayu, waged an epic mid-air battle. Shri Ram cradled the dying hero, performing his last rites as a son and granting him supreme Moksha.',
       'पञ्चवट्यां मारीचच्छलेन रावणः सीताम् अहन्। जटायुः आकाशे युद्धं कृत्वा प्राणान् अत्यजत्। श्रीरामेण तस्य पितृवत् अन्त्येष्टिक्रिया कृता मोक्षः च दत्तः।',
     ),
     details: [
       T(
-        'जटायु ने ही अंतिम सांस लेते हुए श्री राम को बताया कि लंकापति रावण माता सीता को दक्षिण दिशा की ओर ले गया है।',
+        'जटायु ने ही अंतिम सांस लेते हुए श्रीराम को बताया कि लंकापति रावण माता सीता को दक्षिण दिशा की ओर ले गया है।',
         'With his dying breath, Jatayu informed Shri Ram that Ravana, King of Lanka, had fled toward the southern horizon with Sita.',
         'जटायुः एव श्रीरामं रावणस्य दक्षिणदिशि गमनम् असूचयत्।',
       ),
@@ -393,16 +393,16 @@ export const JOURNEY_SCENES: JourneySceneData[] = [
       {
         name: T('हनुमान जी', 'Lord Hanuman', 'हनुमान्'),
         epithet: T('रुद्रावतार एवं परम सेवक', 'Embodiment of Devotion & Power', 'रामदूतः हनुमान्'),
-        description: T('विप्र वेष में श्री राम के दर्शन कर सर्वस्व चरणों में समर्पित करने वाले।', 'Disguised as a Brahmin, recognized his eternal Lord.', 'महाबलवान् पवनपुत्रः।'),
+        description: T('विप्र वेष में श्रीराम के दर्शन कर सर्वस्व चरणों में समर्पित करने वाले।', 'Disguised as a Brahmin, recognized his eternal Lord.', 'महाबलवान् पवनपुत्रः।'),
       },
       {
         name: T('सुग्रीव', 'King Sugriva', 'सुग्रीवः'),
         epithet: T('वानरराज', 'King of the Vanaras', 'वानरराजः सुग्रीवः'),
-        description: T('अग्नि के समक्ष श्री राम से मित्रता कर वानर सेना को सीता की खोज में लगाने वाले।', 'Formed a sacred pact before the holy fire.', 'मित्रधर्मपालकः।'),
+        description: T('अग्नि के समक्ष श्रीराम से मित्रता कर वानर सेना को सीता की खोज में लगाने वाले।', 'Formed a sacred pact before the holy fire.', 'मित्रधर्मपालकः।'),
       },
     ],
     summary: T(
-      'माता सीता की खोज में भटकते हुए श्री राम मतंग आश्रम पहुंचे जहाँ वृद्ध तपस्विनी शबरी ने प्रेम से चख-चख कर मीठे बेर खिलाए। शबरी के निर्देश पर ऋष्यमूक पर्वत पहुंचने पर हनुमान जी ने विप्र वेष में श्री राम को पहचाना और अपने कंधों पर बैठाकर सुग्रीव से मिलाया। अग्नि को साक्षी मानकर राम और सुग्रीव के मध्य मित्रता हुई।',
+      'माता सीता की खोज में भटकते हुए श्रीराम मतंग आश्रम पहुंचे जहाँ वृद्ध तपस्विनी शबरी ने प्रेम से चख-चख कर मीठे बेर खिलाए। शबरी के निर्देश पर ऋष्यमूक पर्वत पहुंचने पर हनुमान जी ने विप्र वेष में श्रीराम को पहचाना और अपने कंधों पर बैठाकर सुग्रीव से मिलाया। अग्नि को साक्षी मानकर राम और सुग्रीव के मध्य मित्रता हुई।',
       'Wandering in search of Sita, Shri Ram reached Pampa Lake where the aged ascetic Shabari served him sweet forest berries with boundless love. She directed him to Rishyamukha Hill, where Lord Hanuman met Ram disguised as a Brahmin. Recognizing his master, Hanuman united Ram with Sugriva before the sacred fire.',
       'पम्पासरोवरे शबर्याः भक्तानि फलानि भुक्त्वा श्रीरामः ऋष्यमूकं गतः। तत्र हनुमता सह मिलनं सुग्रीवेण सह च अग्निसाक्षिकमैत्री अभवत्।',
     ),
@@ -457,13 +457,13 @@ export const JOURNEY_SCENES: JourneySceneData[] = [
       },
     ],
     summary: T(
-      'दक्षिण के छोर पर पहुंचकर श्री राम ने बालू से पार्थिव शिव ज्योतिर्लिंग की स्थापना कर भगवान् शिव की पूजा की। इसके उपरांत जब समुद्र ने प्रार्थना के बाद मार्ग सुझाया, तो वानर शिल्पी नल और नील ने विशाल पर्वत शिलाओं पर ‘राम’ नाम लिखकर समुद्र में डाला। वे सभी शिलाएं जल पर तैरने लगीं और पांच दिनों में 100 योजन लंबा भव्य रामसेतु बनकर तैयार हो गया।',
+      'दक्षिण के छोर पर पहुंचकर श्रीराम ने बालू से पार्थिव शिव ज्योतिर्लिंग की स्थापना कर भगवान् शिव की पूजा की। इसके उपरांत जब समुद्र ने प्रार्थना के बाद मार्ग सुझाया, तो वानर शिल्पी नल और नील ने विशाल पर्वत शिलाओं पर ‘राम’ नाम लिखकर समुद्र में डाला। वे सभी शिलाएं जल पर तैरने लगीं और पांच दिनों में 100 योजन लंबा भव्य रामसेतु बनकर तैयार हो गया।',
       'Reaching the southern ocean shore, Shri Ram consecrated the Shiva Jyotirlinga with ocean sands. Guided by the ocean deity, divine architects Nala and Neela inscribed the holy name of RAM on massive boulders, causing them to float. In five miraculous days, a 100-yojana floating bridge bridged India to Lanka.',
       'दक्षिणसमुद्रतीरे श्रीरामेण शिवलिङ्गं प्रतिष्ठापितम्। नलनीलाभ्यां रामनामोल्लिखिताः पाषाणाः सागरे प्लविताः, पञ्चसु दिनेषु सेतुः निर्मितः।',
     ),
     details: [
       T(
-        'विभीषण ने रावण का त्याग कर समुद्र तट पर श्री राम की शरण ली, जिन्हें प्रभु ने तुरंत लंका का भावी राजा घोषित कर अभयदान दिया।',
+        'विभीषण ने रावण का त्याग कर समुद्र तट पर श्रीराम की शरण ली, जिन्हें प्रभु ने तुरंत लंका का भावी राजा घोषित कर अभयदान दिया।',
         'Vibhishana abandoned Ravana and surrendered at Ram’s feet, where he was immediately granted refuge and declared the future King of Lanka.',
         'विभीषणाय श्रीरामेण अभयदानं दत्तं लङ्काराज्यं च प्रतिज्ञातम्।',
       ),
@@ -493,9 +493,9 @@ export const JOURNEY_SCENES: JourneySceneData[] = [
     image: '/images/journey/scene-09-ayodhya-return.jpg',
     shloka: {
       text: T(
-        '“दैहिक दैविक भौतिक तापा। राम राज नहिं काहुहि ब्यापा॥\nसब नर करहिं परस्पर प्रीती। चलहिं स्वधर्म निरत श्रुति नीती॥”',
+        '“दैहिक दैविक भौतिक तापा। राम राज काहुहि नहिं ब्यापा॥\nसब नर करहिं परस्पर प्रीती। चलहिं स्वधर्म निरत श्रुति नीती॥”',
         '“In the reign of Ram, neither physical, spiritual, nor cosmic afflictions troubled any being; all lived in mutual harmony, righteousness, and eternal peace.”',
-        '“राम राज नहिं काहुहि ब्यापा।”',
+        '“राम राज काहुहि नहिं ब्यापा।”',
       ),
       source: T('रामचरितमानस, उत्तरकाण्ड २०', 'Ramcharitmanas, Uttara Kanda 20', 'रामचरितमानस'),
     },
@@ -503,27 +503,27 @@ export const JOURNEY_SCENES: JourneySceneData[] = [
       {
         name: T('विभीषण', 'Vibhishana', 'विभीषणः'),
         epithet: T('धर्मनिष्ठ लंकापति', 'Righteous King of Lanka', 'धर्मनिष्ठः विभीषणः'),
-        description: T('जिन्हें श्री राम ने लंका का नया न्यायप्रिय शासक बनाया।', 'Crowned the noble and just ruler of Lanka.', 'लङ्काधिपतिः।'),
+        description: T('जिन्हें श्रीराम ने लंका का नया न्यायप्रिय शासक बनाया।', 'Crowned the noble and just ruler of Lanka.', 'लङ्काधिपतिः।'),
       },
       {
         name: T('गुरु वशिष्ठ', 'Guru Vashishta', 'गुरुवसिष्ठः'),
         epithet: T('कुलगुरु', 'Supreme Royal Preceptor', 'कुलगुरुः'),
-        description: T('जिन्होंने अयोध्या में श्री राम और माता सीता का भव्य राज्याभिषेक किया।', 'Performed the divine coronation in Ayodhya.', 'राज्याभिषेककर्ता।'),
+        description: T('जिन्होंने अयोध्या में श्रीराम और माता सीता का भव्य राज्याभिषेक किया।', 'Performed the divine coronation in Ayodhya.', 'राज्याभिषेककर्ता।'),
       },
     ],
     summary: T(
-      'लंका के धर्म-युद्ध में श्री राम ने ब्रह्मास्त्र द्वारा रावण का वध कर धर्म की स्थापना की। विभीषण का राज्याभिषेक कर माता सीता को ससम्मान मुक्त कराया। चौदह वर्ष की अवधि पूर्ण होते ही श्री राम, सीता, लक्ष्मण, सुग्रीव और विभीषण सहित पुष्पक विमान पर सवार होकर उसी वनवास मार्ग से अयोध्या लौटे। अयोध्या में उनका भव्य स्वागत हुआ और राम राज्य का पावन युग आरम्भ हुआ।',
+      'लंका के धर्म-युद्ध में श्रीराम ने ब्रह्मास्त्र द्वारा रावण का वध कर धर्म की स्थापना की। विभीषण का राज्याभिषेक कर माता सीता को ससम्मान मुक्त कराया। चौदह वर्ष की अवधि पूर्ण होते ही श्रीराम, सीता, लक्ष्मण, सुग्रीव और विभीषण सहित पुष्पक विमान पर सवार होकर उसी वनवास मार्ग से अयोध्या लौटे। अयोध्या में उनका भव्य स्वागत हुआ और राम राज्य का पावन युग आरम्भ हुआ।',
       'In the historic Dharma Yuddha, Shri Ram eliminated Ravana with the Brahmastra, restoring universal righteousness. Crowning Vibhishana as King, he reunited with Mata Sita. Boarding the celestial Pushpaka Vimana, they retraced the fourteen-year forest route back to Ayodhya, where a joyous nation celebrated the dawn of Ram Rajya.',
       'लङ्कायुद्धे रावणं हत्वा श्रीरामेण धर्मस्य प्रतिष्ठा कृता। पुष्पकविमानेन अयोध्यां प्रत्यागत्य भव्यराज्याभिषेकोऽभवत् रामराज्यं च प्रवृत्तम्।',
     ),
     details: [
       T(
-        'पुष्पक विमान से लौटते हुए श्री राम ने आकाश से माता सीता को 14 वर्ष के वनवास के प्रत्येक पावन स्थल—सेतु, किष्किन्धा, पंचवटी, चित्रकूट, प्रयाग और शृंगवेरपुर के दर्शन कराए।',
+        'पुष्पक विमान से लौटते हुए श्रीराम ने आकाश से माता सीता को 14 वर्ष के वनवास के प्रत्येक पावन स्थल—सेतु, किष्किन्धा, पंचवटी, चित्रकूट, प्रयाग और शृंगवेरपुर के दर्शन कराए।',
         'Gliding aboard the Pushpaka Vimana, Shri Ram pointed out each sacred waypoint of their 14-year odyssey from the sky to Mata Sita.',
         'पुष्पकविमानात् श्रीरामेण सीतायै सर्वेषां वनवासस्थलानां दर्शनं कारितम्।',
       ),
       T(
-        'दीपावली के पावन पर्व पर अयोध्या में असंख्य दीप प्रज्वलित किए गए और गुरु वशिष्ठ द्वारा श्री राम का राज्याभिषेक हुआ।',
+        'दीपावली के पावन पर्व पर अयोध्या में असंख्य दीप प्रज्वलित किए गए और गुरु वशिष्ठ द्वारा श्रीराम का राज्याभिषेक हुआ।',
         'On the festival of Deepavali, Ayodhya illuminated with millions of oil lamps as Guru Vashishta crowned Shri Ram the rightful King of Ayodhya.',
         'अयोध्यायां दीपोत्सवे गुरुवसिष्ठेन श्रीरामस्य राज्याभिषेकः कृतः।',
       ),

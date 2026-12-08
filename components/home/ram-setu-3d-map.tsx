@@ -50,7 +50,7 @@ const RAM_SETU_WAYPOINTS: Waypoint[] = [
     xPercent: 12,
     yPercent: 48,
     description: T(
-      'पम्बन द्वीप के दक्षिण-पूर्वी सिरे पर स्थित अरिचल मुनाई, जहाँ श्री राम ने अपने धनुष की नोक से समुद्र-तट पर सेतु निर्माण का संकल्प किया था।',
+      'पम्बन द्वीप के दक्षिण-पूर्वी सिरे पर स्थित अरिचल मुनाई, जहाँ श्रीराम ने अपने धनुष की नोक से समुद्र-तट पर सेतु निर्माण का संकल्प किया था।',
       'The southeastern tip of Pamban Island where Shri Ram touched his sacred bow to the sea, initiating the 100-yojana floating stone bridge.',
       'यत्र श्रीरामेण धनुषः कोट्या सेतुसङ्कल्पः कृतः।',
     ),
@@ -134,7 +134,7 @@ const RAM_SETU_WAYPOINTS: Waypoint[] = [
     xPercent: 88,
     yPercent: 44,
     description: T(
-      'श्रीलंका के मन्नार द्वीप का उत्तरी सिरा जहाँ श्री राम की वानर सेना ने रामसेतु पार कर लंका की भूमि पर विजय-अभियान हेतु प्रथम चरण रखा।',
+      'श्रीलंका के मन्नार द्वीप का उत्तरी सिरा जहाँ श्रीराम की वानर सेना ने रामसेतु पार कर लंका की भूमि पर विजय-अभियान हेतु प्रथम चरण रखा।',
       'The northern sandspit of Mannar Island in Sri Lanka where the allied army completed the crossing and established the campaign beachhead.',
       'श्रीलङ्कायाः मन्नारद्वीपे श्रीरामसेनया पदस्थापनं कृतम्।',
     ),

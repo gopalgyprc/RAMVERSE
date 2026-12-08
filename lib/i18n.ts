@@ -4,7 +4,7 @@ const T = (hi: string, en: string, sa: string): LangText => ({ hi, en, sa })
 
 export const ui = {
   brandTagline: T(
-    'श्री राम के पदचिह्नों पर',
+    'श्रीराम के पदचिह्नों पर',
     'In the footsteps of Shri Ram',
     'श्रीरामस्य पदचिह्नेषु',
   ),
@@ -26,7 +26,7 @@ export const ui = {
   },
   hero: {
     kicker: T('यात्रा एवं कथा', 'The Journey & The Epic', 'यात्रा कथा च'),
-    titleLine1: T('श्री राम के', 'In the', 'श्रीरामस्य'),
+    titleLine1: T('श्रीराम के', 'In the', 'श्रीरामस्य'),
     titleLine2: T('पदचिह्नों', 'Footsteps', 'पदचिह्नेषु'),
     titleLine3: T('पर', 'of Shri Ram', 'विचरणम्'),
     subtitle: T(
@@ -35,7 +35,7 @@ export const ui = {
       'कालस्य श्रद्धायाः जीवन्तपरम्परायाः च अन्तरा एका यात्रा।',
     ),
     body: T(
-      'पवित्र नगरों से दूरस्थ वनों तक, नदियों से पर्वतों तक, भारत और श्रीलंका के पार — श्री राम द्वारा चले गए मार्ग को पुनः खोजने की एक वास्तविक यात्रा।',
+      'पवित्र नगरों से दूरस्थ वनों तक, नदियों से पर्वतों तक, भारत और श्रीलंका के पार — श्रीराम द्वारा चले गए मार्ग को पुनः खोजने की एक वास्तविक यात्रा।',
       'From sacred cities to remote forests, from rivers to mountains, across India and Sri Lanka — a real journey to rediscover the path once walked by Shri Ram.',
       'पवित्रनगरेभ्यः दूरवनपर्यन्तम्, नदीभ्यः पर्वतपर्यन्तम्, भारतश्रीलङ्कयोः अन्तरा — श्रीरामेण गतस्य मार्गस्य पुनराविष्कारः।',
     ),
@@ -49,7 +49,7 @@ export const ui = {
     heading: T('यात्रा का विस्तार', 'The Scale of the Journey', 'यात्रायाः विस्तारः'),
     days: T('दिन', 'Days', 'दिनानि'),
     daysNote: T(
-      'खोज के मार्ग पर अड़तालीस दिनों की यात्रा',
+      'शोध के मार्ग पर अड़तालीस दिनों की यात्रा',
       'A journey of forty eight days on the path of discovery',
       'अन्वेषणमार्गे अष्टचत्वारिंशत् दिनानाम् यात्रा',
     ),
@@ -68,7 +68,7 @@ export const ui = {
   },
   storyReader: {
     kicker: T('क्रमिक कथा अनुभव • ' + 'परिचय ग्रन्थ से', 'Sequential Story Experience • From Parichaya PDF', 'क्रमिककथानुभवः • परिचयग्रन्थात्'),
-    heading: T('श्री राम वनवास की सम्पूर्ण कथा', 'The Complete Ram Vanvas Story', 'श्रीरामवनवासस्य सम्पूर्णा कथा'),
+    heading: T('श्रीराम वनवास की सम्पूर्ण कथा', 'The Complete Ram Vanvas Story', 'श्रीरामवनवासस्य सम्पूर्णा कथा'),
     subtitle: T(
       'चरण-दर-चरण दृश्यों, चरित्रों, संवादों और दिव्य चित्रों के साथ पावन गाथा',
       'Step-by-step sequential narrative with scenes, characters, dialogues and sacred artwork',
@@ -91,7 +91,7 @@ export const ui = {
   },
   placesPage: {
     kicker: T('पावन तीर्थ एवं ऐतिहासिक स्थल', 'Sacred Places & Heritage Sites', 'पावनतीर्थानि ऐतिहासिकस्थलानि च'),
-    heading: T('श्री राम वन गमन के प्रमुख पावन स्थान', 'Sacred Destinations Along the Ram Vanvas Route', 'श्रीरामवनगमनस्य प्रमुखस्थानानि'),
+    heading: T('श्रीराम वन गमन के प्रमुख पावन स्थान', 'Sacred Destinations Along the Ram Vanvas Route', 'श्रीरामवनगमनस्य प्रमुखस्थानानि'),
     subtitle: T(
       'अयोध्या से रामेश्वरम और लंका तक — इतिहास, आस्था और रामायण कालीन साक्ष्यों से परिपूर्ण स्थल',
       'From Ayodhya to Rameshwaram and Sri Lanka — places steeped in history, faith, and living tradition',
@@ -105,7 +105,7 @@ export const ui = {
   },
   valuesPage: {
     kicker: T('धर्म, नीति एवं जीवन दर्शन', 'Dharmic Values & Life Philosophy', 'धर्मः नीतिः जीवनदर्शनं च'),
-    heading: T('श्री राम के दस धर्म-लक्षण एवं शाश्वत मूल्य', 'The Ten Dharmic Virtues & Eternal Values of Shri Ram', 'श्रीरामस्य दशधर्मलक्षणानि शाश्वतमूल्यानि च'),
+    heading: T('श्रीराम के दस धर्म-लक्षण एवं शाश्वत मूल्य', 'The Ten Dharmic Virtues & Eternal Values of Shri Ram', 'श्रीरामस्य दशधर्मलक्षणानि शाश्वतमूल्यानि च'),
     subtitle: T(
       '“धृतिः क्षमा दमोऽस्तेयं शौचमिन्द्रियनिग्रहः। धीर्विद्या सत्यमक्रोधो दशकं धर्मलक्षणम्॥” — परिचय ग्रन्थ के आलोक में',
       'Universal principles of fortitude, truth, social equality, and equanimity in the light of the Parichaya text',
@@ -118,14 +118,14 @@ export const ui = {
     ),
     socialEqualityTitle: T('सामाजिक समरसता का आदर्श', 'The Ideal of Social Equality', 'सामाजिकसमरसतायाः आदर्शः'),
     socialEqualityBody: T(
-      'श्री राम ने निषादराज गुह को भ्राता के रूप में गले लगाया, केवट के प्रेम को स्वीकार किया, शबरी के जूठे बेर खाए और वानर-रीछों को मित्र बनाकर उत्तर से दक्षिण तक भारत को एकात्मता के सूत्र में पिरोया।',
+      'श्रीराम ने निषादराज गुह को भ्राता के रूप में गले लगाया, केवट के प्रेम को स्वीकार किया, शबरी के जूठे बेर खाए और वानर-रीछों को मित्र बनाकर उत्तर से दक्षिण तक भारत को एकात्मता के सूत्र में पिरोया।',
       'Shri Ram embraced tribal chieftain Nishadraj as his beloved brother, honored Kewat’s innocent love, tasted Shabari’s forest berries, and united the subcontinent from North to South in unbreakable fraternity.',
       'श्रीरामेण निषादराजः भ्रातृवत् आलिङ्गितः, शबर्याः भक्तानि फलानि भुक्तानि, वानराः मित्राणि कृत्वा भारतभूमिः एकसूत्रेण बद्धा।',
     ),
   },
   researchPage: {
     kicker: T('ऐतिहासिक, भौगोलिक एवं पुरातात्विक साक्ष्य', 'Historical, Geographical & Archaeological Research', 'ऐतिहासिकाः भौगोलिकाः अनुसन्धानसाक्ष्याः च'),
-    heading: T('श्री राम वन गमन मार्ग का शोध एवं प्रामाणिकता', 'Research on the Ram Vangaman Marg & Heritage', 'श्रीरामवनगमनमार्गस्य अनुसन्धानं प्रामाणिकता च'),
+    heading: T('श्रीराम वन गमन मार्ग का शोध एवं प्रामाणिकता', 'Research on the Ram Vangaman Marg & Heritage', 'श्रीरामवनगमनमार्गस्य अनुसन्धानं प्रामाणिकता च'),
     subtitle: T(
       'वाल्मीकि रामायण, उपग्रह मानचित्रण, नदी प्रवाह और 2500+ वर्षों के शिलालेखों पर आधारित शोध',
       'Rigorous research based on Valmiki Ramayana, satellite GIS route mapping, river courses, and epigraphical records',
@@ -148,13 +148,13 @@ export const ui = {
     kicker: T('रामवर्स परियोजना का परिचय', 'About the RAMVERSE Initiative', 'रामवर्सपरियोजनायाः परिचयः'),
     heading: T('आस्था, इतिहास और सांस्कृतिक अन्वेषण की यात्रा', 'A Journey of Faith, History and Living Heritage', 'श्रद्धायाः इतिहासस्य सांस्कृतिकान्वेषणस्य च यात्रा'),
     subtitle: T(
-      'श्री राम के वन गमन मार्ग को 48 दिनों में 10,000+ किलोमीटर तय कर जीवंत करने का एक पावन प्रयास',
+      'श्रीराम के वन गमन मार्ग को 48 दिनों में 10,000+ किलोमीटर तय कर जीवंत करने का एक पावन प्रयास',
       'An authentic documentary endeavor retracing 10,000+ km across India and Sri Lanka over 48 days',
       'श्रीरामस्य वनगमनमार्गं १०,०००+ कि.मी. यावत् अष्टचत्वारिंशद्दिनेषु अन्विष्य जीवन्तकरणप्रयासः',
     ),
     missionTitle: T('हमारा उद्देश्य', 'Our Mission', 'अस्माकम् उद्देश्यम्'),
     missionBody: T(
-      'प्राचीन भारतीय धरोहर, रामायण के ऐतिहासिक साक्ष्यों और मर्यादा पुरुषोत्तम श्री राम के शाश्वत मूल्यों को आधुनिक डिजिटल व सिनेमैटिक माध्यम से जन-जन तक पहुँचाना।',
+      'प्राचीन भारतीय धरोहर, रामायण के ऐतिहासिक साक्ष्यों और मर्यादा पुरुषोत्तम श्रीराम के शाश्वत मूल्यों को आधुनिक डिजिटल व सिनेमैटिक माध्यम से जन-जन तक पहुँचाना।',
       'To bring ancient Bharatiya heritage, historical Ramayana evidence, and the timeless ideals of Shri Ram to global audiences through state-of-the-art interactive digital experiences.',
       'प्राचीनभारतीयधरोहरं श्रीरामस्य शाश्वतमूल्यानि च आधुनिकडिजिटलमाध्यमेन लोकेषु प्रसारयितुम्।',
     ),
@@ -163,7 +163,7 @@ export const ui = {
     kicker: T('यात्रा का सार', 'The Journey Overview', 'यात्रायाः सारः'),
     heading: T('मात्र एक यात्रा से अधिक', 'More Than a Journey', 'यात्रायाः अधिकम्'),
     body: T(
-      'यह केवल एक यात्रा-मार्ग नहीं, अपितु इतिहास, भक्ति, संस्कृति और जीवंत परम्पराओं में एक यात्रा है। श्री राम के मार्ग पर चलते हुए, हमने रामायण में वर्णित स्थानों का अन्वेषण किया, स्थानीय लोगों से मिले, उनकी कथाएँ अनुभव कीं, और देखा कि यह पवित्र विरासत आज भी किस प्रकार जीवित है।',
+      'यह केवल एक यात्रा-मार्ग नहीं, अपितु इतिहास, भक्ति, संस्कृति और जीवंत परम्पराओं में एक यात्रा है। श्रीराम के मार्ग पर चलते हुए, हमने रामायण में वर्णित स्थानों का अन्वेषण किया, स्थानीय लोगों से मिले, उनकी कथाएँ सुनीं और अपना अनुभव साझा किया। और देखा कि यह पवित्र विरासत आज भी किस प्रकार जीवित है।',
       'This is not just a travel route, but a journey into history, devotion, culture and living traditions. Following the path of Shri Ram, we explored places mentioned in the Ramayana, met local people, experienced their stories, and witnessed how this sacred heritage lives on even today.',
       'एषा न केवलं यात्रा, अपितु इतिहासे भक्तौ संस्कृतौ जीवन्तपरम्परासु च एका यात्रा। श्रीरामस्य मार्गम् अनुसृत्य रामायणे उक्तानि स्थानानि अन्विष्टानि, जनैः सह मिलितम्, तेषां कथाः अनुभूताः, अद्यापि च एषा पवित्रपरम्परा कथं जीवति इति दृष्टम्।',
     ),
@@ -195,7 +195,7 @@ export const ui = {
   cta: {
     heading: T('यात्रा जारी रखें', 'Continue the Journey', 'यात्रां अनुवर्तयतु'),
     body: T(
-      'श्री राम के स्थानों, कथाओं, मूल्यों और जीवंत विरासत का अन्वेषण करें।',
+      'श्रीराम के स्थानों, कथाओं, मूल्यों और जीवंत विरासत का अन्वेषण करें।',
       'Explore the places, stories, values and living heritage of Shri Ram.',
       'श्रीरामस्य स्थानानि कथाः मूल्यानि जीवन्तपरम्परां च अन्विष्यतु।',
     ),

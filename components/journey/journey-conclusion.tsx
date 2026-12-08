@@ -15,7 +15,7 @@ const CONCLUSION_DATA = {
     '“स्थानानि मानचित्रे स्युः, परन्तु सत्या यात्रा अन्तर्मनसि भवति।”',
   ),
   body: T(
-    'श्री राम का 14-वर्षीय वन गमन केवल एक भौगोलिक यात्रा नहीं था, अपितु भारतीय उपमहाद्वीप को एकात्मता, बंधुत्व, सत्य और मर्यादा के शाश्वत सूत्र में पिरोने का एक दिव्य महायज्ञ था।',
+    'श्रीराम का 14-वर्षीय वन गमन केवल एक भौगोलिक यात्रा नहीं था, अपितु भारतीय उपमहाद्वीप को एकात्मता, बंधुत्व, सत्य और मर्यादा के शाश्वत सूत्र में पिरोने का एक दिव्य महायज्ञ था।',
     'The 14-year exile of Shri Ram was not merely a physical passage through forests and mountains, but a divine synthesis uniting the subcontinent in truth, fraternity, and supreme nobility.',
     'श्रीरामस्य चतुर्दशवर्षीयं वनगमनं न केवलं भौगोलिकी यात्रा, अपितु सम्पूर्णभारतस्य एकात्मतायाः धर्मस्य च दिव्यमहायज्ञः आसीत्।',
   ),
@@ -87,7 +87,7 @@ export function JourneyConclusion() {
             <p className={`mt-2 text-xs text-muted-foreground ${deva}`}>
               {lang === 'en'
                 ? '“Shri Ram is the living embodiment of righteousness, goodness, and truth.”'
-                : '“श्री राम साक्षात् धर्म के मूर्त स्वरूप, सत्य-पराक्रमी एवं सज्जन-शिरोमणि हैं।”'}
+                : '“श्रीराम साक्षात् धर्म के मूर्त स्वरूप, सत्य-पराक्रमी एवं सज्जन-शिरोमणि हैं।”'}
             </p>
           </div>
         </Reveal>

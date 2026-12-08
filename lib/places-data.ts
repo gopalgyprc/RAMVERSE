@@ -47,7 +47,7 @@ export const SACRED_PLACES: SacredPlaceDetail[] = [
     id: 'ayodhya',
     slug: 'ayodhya',
     name: T('अयोध्या धाम', 'Ayodhya Dham', 'अयोध्याधाम'),
-    epithet: T('श्री राम की पावन जन्मभूमि', 'The Sacred Birthplace of Shri Ram', 'श्रीरामस्य पावनजन्मभूमिः'),
+    epithet: T('श्रीराम की पावन जन्मभूमि', 'The Sacred Birthplace of Shri Ram', 'श्रीरामस्य पावनजन्मभूमिः'),
     region: 'north',
     phaseSlug: 'northern',
     phaseNumber: '01',
@@ -56,7 +56,7 @@ export const SACRED_PLACES: SacredPlaceDetail[] = [
     coordinates: '26.7922° N, 82.1998° E',
     sceneId: 'scene-01',
     summary: T(
-      'सरयू नदी के पावन तट पर स्थित इक्ष्वाकु वंश की प्राचीन राजधानी, जहाँ श्री राम का प्राकट्य, बाल्यकाल, कनक भवन में निवास और 14-वर्षीय वनवास का आरम्भ हुआ।',
+      'सरयू नदी के पावन तट पर स्थित इक्ष्वाकु वंश की प्राचीन राजधानी, जहाँ श्रीराम का प्राकट्य, बाल्यकाल, कनक भवन में निवास और 14-वर्षीय वनवास का आरम्भ हुआ।',
       'The timeless capital of the Solar Ikshvaku Dynasty along the holy Sarayu river, where Shri Ram was born, spent his childhood, and from where his 14-year forest odyssey commenced.',
       'सरयूतटे इक्ष्वाकुवंशस्य राजधानी, यत्र श्रीरामस्य जन्म, बाल्यलीला, कनकभवनिवासः तथा च वनवासप्रारम्भः अभवत्।',
     ),
@@ -67,7 +67,7 @@ export const SACRED_PLACES: SacredPlaceDetail[] = [
         'अयोध्या मनुना निर्मिता द्वादशयोजनायामा त्रियोजनविस्तीर्णा च राजधानी आसीत्।',
       ),
       T(
-        'महाराज दशरथ के सत्य-वचन की रक्षा हेतु श्री राम ने माता सीता और लक्ष्मण के साथ राजसी वस्त्र त्यागकर वल्कल वस्त्र धारण किए और तमसा व सरयू के तट से वन-पथ की ओर प्रस्थान किया।',
+        'महाराज दशरथ के सत्य-वचन की रक्षा हेतु श्रीराम ने माता सीता और लक्ष्मण के साथ राजसी वस्त्र त्यागकर वल्कल वस्त्र धारण किए और तमसा व सरयू के तट से वन-पथ की ओर प्रस्थान किया।',
         'To uphold the sacred truth of King Dasharath, Shri Ram discarded royal garments for hermit bark robes, stepping into fourteen years of wilderness beside Mata Sita and Lakshman.',
         'पितुः सत्यपालनार्थं श्रीरामः वल्कलवस्त्रं धृत्वा सीतया लक्ष्मणेन च सह वनगमनं कृतवान्।',
       ),
@@ -87,8 +87,8 @@ export const SACRED_PLACES: SacredPlaceDetail[] = [
     },
     keyShrines: [
       {
-        name: T('श्री राम जन्मभूमि मन्दिर', 'Shri Ram Janmabhoomi Temple', 'श्रीरामजन्मभूमौ मन्दिरम्'),
-        description: T('भगवान् श्री राम का दिव्य नवनिर्मित भव्य मन्दिर जहाँ रामलला विराजमान हैं।', 'The grand sanctum dedicated to the birthplace of Bhagwan Shri Ram.', 'रामललाविराजितं भव्यमन्दिरम्।'),
+        name: T('श्रीराम जन्मभूमि मन्दिर', 'Shri Ram Janmabhoomi Temple', 'श्रीरामजन्मभूमौ मन्दिरम्'),
+        description: T('भगवान् श्रीराम का दिव्य नवनिर्मित भव्य मन्दिर जहाँ रामलला विराजमान हैं।', 'The grand sanctum dedicated to the birthplace of Bhagwan Shri Ram.', 'रामललाविराजितं भव्यमन्दिरम्।'),
         timings: '6:30 AM – 9:30 PM',
       },
       {
@@ -118,7 +118,7 @@ export const SACRED_PLACES: SacredPlaceDetail[] = [
       bestTimeToVisit: T('अक्टूबर से मार्च (दीपोत्सव, राम नवमी एवं शीत ऋतु)', 'October to March (Deepotsav, Ram Navami, Winter)', 'शीतऋतौ'),
     },
     significance: T('सरयू आरती, कनक भवन, हनुमान गढ़ी, राम जन्मभूमि', 'Sarayu Ghats, Kanak Bhavan, Hanuman Garhi, Ram Janmabhoomi', 'सरयूतटः, कनकभवनम्, हनुमद्गढ़ी'),
-    ramayanaEvent: T('श्री राम का प्राकट्य, बाल्यलीला एवं 14-वर्षीय वनवास प्रस्थान।', 'Appearance of Lord Ram and departure for the 14-year forest exile.', 'श्रीरामस्य जन्म वनवासप्रस्थानं च।'),
+    ramayanaEvent: T('श्रीराम का प्राकट्य, बाल्यलीला एवं 14-वर्षीय वनवास प्रस्थान।', 'Appearance of Lord Ram and departure for the 14-year forest exile.', 'श्रीरामस्य जन्म वनवासप्रस्थानं च।'),
   },
   {
     id: 'shringverpur',
@@ -133,18 +133,18 @@ export const SACRED_PLACES: SacredPlaceDetail[] = [
     coordinates: '25.5861° N, 81.6425° E',
     sceneId: 'scene-02',
     summary: T(
-      'पवित्र गंगा का वह पावन तट जहाँ श्री राम ने भीलराज निषादराज गुह को भ्रातावत गले लगाया और केवट ने प्रभु के चरण धोकर भवसागर तारने वाले को गंगा पार कराया।',
+      'पवित्र गंगा का वह पावन तट जहाँ श्रीराम ने भीलराज निषादराज गुह को भ्रातावत गले लगाया और केवट ने प्रभु के चरण धोकर भवसागर तारने वाले को गंगा पार कराया।',
       'The holy Ganga banks where Shri Ram embraced tribal chieftain Nishadraj Guha as a brother and the humble boatman Kewat washed the Lord’s feet to ferry him across.',
       'यत्र श्रीरामेण निषादराजः आलिङ्गितः केवटेन च पादौ प्रक्षाल्य गङ्गा पारं नीता।',
     ),
     historyAndScriptures: [
       T(
-        'शृंगवेरपुर प्राचीन काल में निषादराज गुह की राजधानी थी। यहाँ श्री राम, माता सीता और लक्ष्मण ने प्रथम बार वनवास की रात्रि में एक विशाल वटवृक्ष के नीचे विश्राम किया था।',
+        'शृंगवेरपुर प्राचीन काल में निषादराज गुह की राजधानी थी। यहाँ श्रीराम, माता सीता और लक्ष्मण ने प्रथम बार वनवास की रात्रि में एक विशाल वटवृक्ष के नीचे विश्राम किया था।',
         'Shringverpur was the ancient sovereign seat of Nishadraj Guha. Here, under a sprawling banyan tree on the northern bank of Ganga, the royal exiles spent their second night of exile.',
         'शृङ्गवेरपुरे वटवृक्षतले श्रीरामेण प्रथमा रात्रिः यापिता।',
       ),
       T(
-        'यहीं पर श्री राम ने सुमन्त्र को रथ सहित अयोध्या लौटाया और वट-क्षीर (बरगद के दूध) से अपनी तथा लक्ष्मण की जटाएं बनाकर पूर्ण संन्यासी-तपस्वी रूप धारण किया।',
+        'यहीं पर श्रीराम ने सुमन्त्र को रथ सहित अयोध्या लौटाया और वट-क्षीर (बरगद के दूध) से अपनी तथा लक्ष्मण की जटाएं बनाकर पूर्ण संन्यासी-तपस्वी रूप धारण किया।',
         'Here Shri Ram bade farewell to Sumantra, sending the chariot back to Ayodhya, and bound his locks with banyan milk to assume the ascetic tapsavi guise.',
         'वटक्षीरेण जटाबन्धनं कृत्वा मुनिवेषं पूर्णतया धृतवान्।',
       ),
@@ -156,7 +156,7 @@ export const SACRED_PLACES: SacredPlaceDetail[] = [
         '“माङ्गि नाव न केवटु आना। कहइ तुम्हार मरमु मैं जाना॥”',
       ),
       translation: T(
-        'जब श्री राम ने नाव मांगी तो केवट ने कहा— हे नाथ! मैं आपका मर्म जानता हूँ। आपके चरण-कमलों की रज में वह चमत्कार है जिसने पाषाण बनी अहिल्या को स्त्री बना दिया!',
+        'जब श्रीराम ने नाव मांगी तो केवट ने कहा— हे नाथ! मैं आपका मर्म जानता हूँ। आपके चरण-कमलों की रज में वह चमत्कार है जिसने पाषाण बनी अहिल्या को स्त्री बना दिया!',
         'When Shri Ram called for a ferry, Kewat said: "O Lord, I know your mystic power. The dust of your lotus feet turned stone into Ahilya; let me wash your feet first!"',
         'केवटेन श्रीरामस्य पादप्रक्षालनं कृत्वा गङ्गापारं नीतम्।',
       ),
@@ -165,7 +165,7 @@ export const SACRED_PLACES: SacredPlaceDetail[] = [
     keyShrines: [
       {
         name: T('रामचौरा घाट', 'Ramchaura Ghat', 'रामचौराघटः'),
-        description: T('वह पावन प्रस्तर घाट जहाँ श्री राम के चरण पखारे गए थे और जहाँ उनके चरण-चिह्न आज भी पूज्य हैं।', 'The stone platform where Shri Ram rested and where Kewat washed his feet.', 'पादप्रक्षालनस्थानम्।'),
+        description: T('वह पावन प्रस्तर घाट जहाँ श्रीराम के चरण पखारे गए थे और जहाँ उनके चरण-चिह्न आज भी पूज्य हैं।', 'The stone platform where Shri Ram rested and where Kewat washed his feet.', 'पादप्रक्षालनस्थानम्।'),
       },
       {
         name: T('निषादराज गुह दुर्ग एवं मन्दिर', 'Nishadraj Guha Fort & Temple', 'निषादराजदुर्गम्'),
@@ -202,13 +202,13 @@ export const SACRED_PLACES: SacredPlaceDetail[] = [
     coordinates: '25.4358° N, 81.8463° E',
     sceneId: 'scene-03',
     summary: T(
-      'गंगा, यमुना और अदृश्य सरस्वती का पावन संगम जहाँ महर्षि भारद्वाज के विशाल आश्रम में श्री राम को चित्रकूट में पर्णकुटी बनाकर निवास करने का मार्गदर्शन प्राप्त हुआ।',
+      'गंगा, यमुना और अदृश्य सरस्वती का पावन संगम जहाँ महर्षि भारद्वाज के विशाल आश्रम में श्रीराम को चित्रकूट में पर्णकुटी बनाकर निवास करने का मार्गदर्शन प्राप्त हुआ।',
       'The sacred confluence of Ganga, Yamuna, and Saraswati where Sage Bharadwaj welcomed the exiles and guided them toward Chitrakoot.',
       'गंगा-यमुना-सरस्वतीनां सङ्गमः यत्र भारद्वाजमुनिः श्रीरामं चित्रकूटमार्गम् उपदिष्टवान्।',
     ),
     historyAndScriptures: [
       T(
-        'प्रयागराज को समस्त तीर्थों का अधिपति ‘तीर्थराज’ कहा जाता है। गंगा पार कर जब श्री राम, सीता और लक्ष्मण त्रिवेणी पहुंचे, तो उन्होंने महर्षि भारद्वाज के आश्रम में जाकर मुनिवर के चरणों में प्रणाम किया।',
+        'प्रयागराज को समस्त तीर्थों का अधिपति ‘तीर्थराज’ कहा जाता है। गंगा पार कर जब श्रीराम, सीता और लक्ष्मण त्रिवेणी पहुंचे, तो उन्होंने महर्षि भारद्वाज के आश्रम में जाकर मुनिवर के चरणों में प्रणाम किया।',
         'Prayagraj is venerated in Puranas as "Tirtharaj" (King of Tirthas). Upon crossing the Ganga, the exiles visited the vast university hermitage of Sage Bharadwaj.',
         'प्रयागराजे त्रिवेणीसङ्गमे स्नात्वा भारद्वाजमुनेः सान्निध्यं प्राप्तवन्तः।',
       ),
@@ -275,18 +275,18 @@ export const SACRED_PLACES: SacredPlaceDetail[] = [
     coordinates: '25.1777° N, 80.8653° E',
     sceneId: 'scene-04',
     summary: T(
-      'मंदाकिनी नदी और कामदगिरि पर्वत की गोद में स्थित वह दिव्य तपोभूमि जहाँ लक्ष्मण जी ने पर्णकुटी बनाई, श्री राम ने साढ़े ग्यारह वर्ष बिताए और भरत जी को अपनी चरण-पादुकाएं सौंपीं।',
+      'मंदाकिनी नदी और कामदगिरि पर्वत की गोद में स्थित वह दिव्य तपोभूमि जहाँ लक्ष्मण जी ने पर्णकुटी बनाई, श्रीराम ने साढ़े ग्यारह वर्ष बिताए और भरत जी को अपनी चरण-पादुकाएं सौंपीं।',
       'The sacred forest retreat where Lakshman built the thatched leaf cottage, the holy couple spent 11.5 years, and Bharat received Ram’s sacred wooden sandals.',
       'मन्दाकिनीतटे लक्ष्मणेन निर्मिता पर्णकुटी, भरतमिलापः पादुकासमर्पणं च यत्र अभवत्।',
     ),
     historyAndScriptures: [
       T(
-        'चित्रकूट (अर्थात् नाना रंगों वाला सुरम्य पर्वत) उत्तर प्रदेश और मध्य प्रदेश की सीमा पर स्थित है। महर्षि वाल्मीकि ने श्री राम को बताया था कि यह पर्वत तपस्वियों का निवास है जहाँ मन को असीम शान्ति मिलती है।',
+        'चित्रकूट (अर्थात् नाना रंगों वाला सुरम्य पर्वत) उत्तर प्रदेश और मध्य प्रदेश की सीमा पर स्थित है। महर्षि वाल्मीकि ने श्रीराम को बताया था कि यह पर्वत तपस्वियों का निवास है जहाँ मन को असीम शान्ति मिलती है।',
         'Chitrakoot straddles the Vindhya ranges. Valmiki advised Ram to reside here due to its pristine orchards, gentle streams, and holy hermitages.',
         'चित्रकूटपर्वते मुनिभिः सह श्रीरामः शान्त्या न्यवसत्।',
       ),
       T(
-        'यहाँ भरत जी अयोध्या की सेना और प्रजा सहित पहुंचे। भावविभोर मिलन के उपरांत श्री राम ने भरत को अपनी चरण-पादुकाएं दीं, जिन्हें नंदीग्राम के सिंहासन पर रखकर भरत ने 14 वर्ष राज्य चलाया।',
+        'यहाँ भरत जी अयोध्या की सेना और प्रजा सहित पहुंचे। भावविभोर मिलन के उपरांत श्रीराम ने भरत को अपनी चरण-पादुकाएं दीं, जिन्हें नंदीग्राम के सिंहासन पर रखकर भरत ने 14 वर्ष राज्य चलाया।',
         'Here the emotional Bharat-Milap occurred. Shri Ram bestowed his holy wooden sandals upon Bharat, who ruled the kingdom as an ascetic trustee from Nandigram.',
         'भरताय पादुके समर्प्य श्रीरामः धर्मपालनं दृढीकृतवान्।',
       ),
@@ -298,7 +298,7 @@ export const SACRED_PLACES: SacredPlaceDetail[] = [
         '“कामदगिरि सम तीर्थ न आना। जहां राम सीता सुखु माना॥”',
       ),
       translation: T(
-        'चित्रकूट के रामघाट पर संतों की भीड़ में संत तुलसीदास चंदन घिसते हैं और स्वयं भगवान् श्री राम तिलक लगवाते हैं।',
+        'चित्रकूट के रामघाट पर संतों की भीड़ में संत तुलसीदास चंदन घिसते हैं और स्वयं भगवान् श्रीराम तिलक लगवाते हैं।',
         'On the sacred Ramghat of Chitrakoot, saints gather in bliss as Sant Tulsidas prepares sandalwood paste and Shri Ram blesses his brow.',
         'चित्रकूटे श्रीरामस्य साक्षाद्दर्शनम् अभवत्।',
       ),
@@ -311,7 +311,7 @@ export const SACRED_PLACES: SacredPlaceDetail[] = [
       },
       {
         name: T('रामघाट (मंदाकिनी तट)', 'Ramghat on Mandakini', 'रामघाटः'),
-        description: T('जहाँ श्री राम, सीता और लक्ष्मण स्नान करते थे और तुलसीदास जी को प्रभु के दर्शन हुए।', 'The central ghat along Mandakini river where evening aarti is celebrated.', 'मन्दाकिनीरामघाटः।'),
+        description: T('जहाँ श्रीराम, सीता और लक्ष्मण स्नान करते थे और तुलसीदास जी को प्रभु के दर्शन हुए।', 'The central ghat along Mandakini river where evening aarti is celebrated.', 'मन्दाकिनीरामघाटः।'),
       },
       {
         name: T('जानकी कुण्ड एवं स्फटिक शिला', 'Janaki Kund & Sphatik Shila', 'जानकीकुण्डम् स्फटिकशिला च'),
@@ -376,7 +376,7 @@ export const SACRED_PLACES: SacredPlaceDetail[] = [
         '“मानउँ एक भगति कर नाता।”',
       ),
       translation: T(
-        'श्री राम ने शबरी से कहा— हे भामिनी! मैं केवल एक भक्ति का ही संबंध मानता हूँ। बिना भक्ति के कुल, धन और चतुराई सब जलहीन बादल के समान व्यर्थ हैं।',
+        'श्रीराम ने शबरी से कहा— हे भामिनी! मैं केवल एक भक्ति का ही संबंध मानता हूँ। बिना भक्ति के कुल, धन और चतुराई सब जलहीन बादल के समान व्यर्थ हैं।',
         'Shri Ram said: "Listen, noble Shabari! I recognize only one relationship—that of pure devotion. Without devotion, lineage and wealth are like empty, rainless clouds."',
         'भक्तिरेव परमा गतिः।',
       ),
@@ -426,18 +426,18 @@ export const SACRED_PLACES: SacredPlaceDetail[] = [
     coordinates: '9.2876° N, 79.3129° E',
     sceneId: 'scene-08',
     summary: T(
-      'दक्षिणी महासागर के तट पर स्थित वह पावन महातीर्थ जहाँ श्री राम ने पार्थिव शिव-ज्योतिर्लिंग की प्रतिष्ठा की और नल-नील के नेतृत्व में वानर सेना ने लंका तक 100 योजन रामसेतु का निर्माण किया।',
+      'दक्षिणी महासागर के तट पर स्थित वह पावन महातीर्थ जहाँ श्रीराम ने पार्थिव शिव-ज्योतिर्लिंग की प्रतिष्ठा की और नल-नील के नेतृत्व में वानर सेना ने लंका तक 100 योजन रामसेतु का निर्माण किया।',
       'The sacred ocean sanctuary where Shri Ram consecrated the Shiva Jyotirlinga and the Vanara army built the 100-yojana floating bridge across the ocean to Lanka.',
       'यत्र श्रीरामेण शिवलिङ्गं प्रतिष्ठापितं वानरसेनया च सेतुः निर्मितः।',
     ),
     historyAndScriptures: [
       T(
-        'रामेश्वरम भारत के चार धामों और द्वादश ज्योतिर्लिंगों में से एक है। युद्ध से पूर्व विजय की कामना और रावण के वधोपरांत ब्रह्महत्या दोष निवारण हेतु श्री राम ने यहाँ भगवान् शिव की आराधना की।',
+        'रामेश्वरम भारत के चार धामों और द्वादश ज्योतिर्लिंगों में से एक है। युद्ध से पूर्व विजय की कामना और रावण के वधोपरांत ब्रह्महत्या दोष निवारण हेतु श्रीराम ने यहाँ भगवान् शिव की आराधना की।',
         'Rameshwaram is one of the four Char Dhams and twelve Jyotirlingas. Here Mata Sita sculpted a sand Lingam (Ramalingam) while Hanuman brought the Vishwalingam from Kailash.',
         'सीतया बालुकामयं लिङ्गं रचितं यस्य पूजा श्रीरामेण कृता।',
       ),
       T(
-        'धनुषकोटि (भारत का अन्तिम छोर) से नल और नील ने तैरने वाले प्रस्तरों पर "श्री राम" अंकित कर समुद्र पर सेतु बांधा। नासा के उपग्रह चित्रों में आज भी यह चूना पत्थर श्रृंखला स्पष्ट दिखाई देती है।',
+        'धनुषकोटि (भारत का अन्तिम छोर) से नल और नील ने तैरने वाले प्रस्तरों पर "श्रीराम" अंकित कर समुद्र पर सेतु बांधा। नासा के उपग्रह चित्रों में आज भी यह चूना पत्थर श्रृंखला स्पष्ट दिखाई देती है।',
         'At Dhanushkodi, Nal and Neel engineered the floating bridge inscribed with "Shri Ram". Modern satellite and bathymetric surveys corroborate this 48-km underwater limestone formation.',
         'समुद्रे पाषाणैः सेतुबन्धः रचितः।',
       ),
@@ -457,7 +457,7 @@ export const SACRED_PLACES: SacredPlaceDetail[] = [
     },
     keyShrines: [
       {
-        name: T('श्री रामनाथस्वामी मन्दिर', 'Ramanathaswamy Temple', 'रामनाथमन्दिरम्'),
+        name: T('श्रीरामनाथस्वामी मन्दिर', 'Ramanathaswamy Temple', 'रामनाथमन्दिरम्'),
         description: T('विश्वप्रसिद्ध १,२१२ विशाल नक्काशीदार खंभों वाला कॉरिडोर एवं २२ पवित्र कुण्ड (तीर्थम)।', 'Famous for its magnificent 1,212-pillar third corridor and 22 sacred bathing wells.', 'द्वादशज्योतिर्लिङ्गमन्दिरम्।'),
       },
       {
@@ -470,7 +470,7 @@ export const SACRED_PLACES: SacredPlaceDetail[] = [
       },
       {
         name: T('गन्धमादन पर्वत (राम पादम)', 'Gandhamadana Parvatham (Ram Padam)', 'गन्धमादनपर्वतः'),
-        description: T('द्वीप का सर्वोच्च टीला जहाँ श्री राम के चरण-चिह्न चक्र पर अंकित हैं।', 'Highest elevation on the island enshrining Shri Ram’s footprints on a chakra.', 'रामपादचिह्नम्।'),
+        description: T('द्वीप का सर्वोच्च टीला जहाँ श्रीराम के चरण-चिह्न चक्र पर अंकित हैं।', 'Highest elevation on the island enshrining Shri Ram’s footprints on a chakra.', 'रामपादचिह्नम्।'),
       },
     ],
     ritualsAndPractices: [
@@ -718,7 +718,7 @@ export const SACRED_PLACES: SacredPlaceDetail[] = [
         '“दूतो रामस्य धीमतः।”',
       ),
       translation: T(
-        'हनुमान जी ने कहा— हे महाभागे! मैं बुद्धिमान् श्री राम का दूत वानर हूँ। हे देवि! श्री राम के नाम से अंकित यह मुद्रिका देखिए!',
+        'हनुमान जी ने कहा— हे महाभागे! मैं बुद्धिमान् श्रीराम का दूत वानर हूँ। हे देवि! श्रीराम के नाम से अंकित यह मुद्रिका देखिए!',
         'Hanuman said: "O Divine Mother! I am a humble vanara messenger of the noble Shri Ram. Behold this signet ring inscribed with the sacred name of Ram!"',
         'हनूमता श्रीरामस्य मुद्रिका सीतायै दत्ता।',
       ),

@@ -63,12 +63,12 @@ const VIRTUES: VirtueData[] = [
       'विपत्तौ धैर्यधारणम् अविचलचित्तता च',
     ),
     explanation: T(
-      'चौदह वर्ष के कठोर वनवास, कंटीले मार्गों और सीता विरह के दारुण कष्टों में भी श्री राम ने धैर्य का कभी त्याग नहीं किया और शांत चित्त से धर्म का पालन किया।',
+      'चौदह वर्ष के कठोर वनवास, कंटीले मार्गों और सीता विरह के दारुण कष्टों में भी श्रीराम ने धैर्य का कभी त्याग नहीं किया और शांत चित्त से धर्म का पालन किया।',
       'Even across fourteen years of harsh exile, forest thorns, and profound sorrow, Shri Ram remained serenely unshaken, exemplifying supreme spiritual patience.',
       'सर्वकष्टेषु अपि श्रीरामः धैर्यं न तत्याज, शान्तचित्तेन धर्मम् अपालयत्।',
     ),
     episode: T(
-      'राज्याभिषेक के स्थान पर वनवास का आदेश मिलने पर भी श्री राम के मुख-मंडल पर किंचित् भी विषाद नहीं आया, अपितु चंद्रवत् प्रशांत कांति बनी रही।',
+      'राज्याभिषेक के स्थान पर वनवास का आदेश मिलने पर भी श्रीराम के मुख-मंडल पर किंचित् भी विषाद नहीं आया, अपितु चंद्रवत् प्रशांत कांति बनी रही।',
       'When commanded into exile on the eve of his coronation, not a shadow of sorrow touched Ram’s countenance, shining with radiant equanimity.',
       'वनवासाज्ञायां सत्यामपि श्रीरामस्य मुखे प्रसन्नतैव आसीत्।',
     ),
@@ -91,12 +91,12 @@ const VIRTUES: VirtueData[] = [
       'अपराधिनः प्रति अपि द्वेषत्यागः क्षमादानं च',
     ),
     explanation: T(
-      'माता कैकेयी द्वारा दिए गए दारुण वनवास के उपरांत भी श्री राम के मन में उनके प्रति केवल अगाध आदर, क्षमा और मातृ-प्रेम रहा।',
+      'माता कैकेयी द्वारा दिए गए दारुण वनवास के उपरांत भी श्रीराम के मन में उनके प्रति केवल अगाध आदर, क्षमा और मातृ-प्रेम रहा।',
       'Despite the harsh exile caused by Kaikeyi, Ram harbored only unconditional reverence, forgiveness, and childlike affection for her.',
       'कैकेयीं प्रति अपि श्रीरामस्य हृदये मातृस्नेहः क्षमा च आसीत्।',
     ),
     episode: T(
-      'वन से लौटने के उपरांत श्री राम सबसे पहले माता कैकेयी के चरण स्पर्श करने उनके भवन में गए ताकि उनके मन में कोई ग्लानि न रहे।',
+      'वन से लौटने के उपरांत श्रीराम सबसे पहले माता कैकेयी के चरण स्पर्श करने उनके भवन में गए ताकि उनके मन में कोई ग्लानि न रहे।',
       'Upon returning from exile, Shri Ram visited Kaikeyi first to touch her feet, absolving her of all lingering sorrow or guilt.',
       'प्रत्यागमने श्रीरामः प्रथमतः कैकेयीं प्रणम्य तस्याः संतापम् अनयत्।',
     ),
@@ -152,7 +152,7 @@ const VIRTUES: VirtueData[] = [
       'लङ्काविजये अपि स्वर्णे लोभो न कृतः, विभीषणाय राज्यं दत्तम्।',
     ),
     episode: T(
-      'लक्ष्मण द्वारा लंका के सौंदर्य की प्रशंसा करने पर श्री राम ने कहा— “जननी जन्मभूमिश्च स्वर्गादपि गरीयसी” — मुझे सोने की लंका नहीं अपनी अयोध्या ही प्रिय है।',
+      'लक्ष्मण द्वारा लंका के सौंदर्य की प्रशंसा करने पर श्रीराम ने कहा— “जननी जन्मभूमिश्च स्वर्गादपि गरीयसी” — मुझे सोने की लंका नहीं अपनी अयोध्या ही प्रिय है।',
       'When Lakshman admired Lanka’s gold, Ram proclaimed: Mother and Motherland are superior even to Heaven—Lanka belongs to its people.',
       '“जननी जन्मभूमिश्च स्वर्गादपि गरीयसी।”',
     ),
@@ -175,7 +175,7 @@ const VIRTUES: VirtueData[] = [
       'कायिक-वाचिक-मानसिकी त्रिविधा शुद्धिः',
     ),
     explanation: T(
-      'श्री राम का प्रत्येक विचार, वचन और कर्म सर्वदा निष्कलंक, निर्मल और समस्त चराचर के कल्याण से ओतप्रोत रहा।',
+      'श्रीराम का प्रत्येक विचार, वचन और कर्म सर्वदा निष्कलंक, निर्मल और समस्त चराचर के कल्याण से ओतप्रोत रहा।',
       'Every thought, utterance, and deed of Shri Ram was immaculately pure and dedicated to the welfare of all beings.',
       'मनसा वाचा कर्मणा च श्रीरामस्य परमशुद्धता आसीत्।',
     ),
@@ -208,7 +208,7 @@ const VIRTUES: VirtueData[] = [
       'मुनिवृत्त्या जितेन्द्रियजीवनं यापितम्।',
     ),
     episode: T(
-      'कंद, मूल और फलों का अल्पाहार करते हुए भूमि पर शयन कर भी श्री राम सर्वदा ऊर्जावान् और तेजस्वी रहे।',
+      'कंद, मूल और फलों का अल्पाहार करते हुए भूमि पर शयन कर भी श्रीराम सर्वदा ऊर्जावान् और तेजस्वी रहे।',
       'Sleeping on forest grass and partaking of simple roots and wild fruits while radiating divine energy.',
       'भूमिगतशयनेन अपि तेजस्वी श्रीरामः।',
     ),
@@ -264,7 +264,7 @@ const VIRTUES: VirtueData[] = [
       'ऋषिप्रदत्तविद्यायाः लोकरक्षणाय प्रयोगः।',
     ),
     episode: T(
-      'धनुर्वेद के साथ-साथ राजनीति, वनस्पति शास्त्र और नक्षत्र विज्ञान के ज्ञाता मर्यादा पुरुषोत्तम श्री राम।',
+      'धनुर्वेद के साथ-साथ राजनीति, वनस्पति शास्त्र और नक्षत्र विज्ञान के ज्ञाता मर्यादा पुरुषोत्तम श्रीराम।',
       'Master of sacred weaponry, diplomatic statecraft, botano-geography, and cosmic astronomy.',
       'सर्वविद्यापारङ्गतः श्रीरामः।',
     ),
@@ -292,7 +292,7 @@ const VIRTUES: VirtueData[] = [
       'पितुः सत्यपालनार्थं सर्वसुखपरित्यागः।',
     ),
     episode: T(
-      'भरत और प्रजा के बारंबार अनुरोध के बावजूद श्री राम ने 14 वर्ष का वनवास पूर्ण करने का अपना सत्य वचन नहीं तोड़ा।',
+      'भरत और प्रजा के बारंबार अनुरोध के बावजूद श्रीराम ने 14 वर्ष का वनवास पूर्ण करने का अपना सत्य वचन नहीं तोड़ा।',
       'Despite intense pleadings from mother, ministers, and Bharat, Ram refused to break his 14-year vow.',
       'सत्यव्रतपालनाय चतुर्दशवर्षाणि यावत् वने एव स्थितः।',
     ),
@@ -595,7 +595,7 @@ export default function ValuesPage() {
                   <h2 className={`mt-2 text-3xl sm:text-4xl font-bold text-foreground ${titleFont}`}>
                     {lang === 'en'
                       ? 'The Universal Brotherhood of Shri Ram'
-                      : 'श्री राम का सर्वसमावेशी सामाजिक एकात्मता दर्शन'}
+                      : 'श्रीराम का सर्वसमावेशी सामाजिक एकात्मता दर्शन'}
                   </h2>
                   <p className={`mt-3 text-sm sm:text-base text-muted-foreground ${deva}`}>
                     {t(ui.valuesPage.socialEqualityBody)}

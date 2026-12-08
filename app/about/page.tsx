@@ -130,9 +130,9 @@ const PILLARS: PillarData[] = [
     id: 'harmony',
     icon: Heart,
     title: T('सामाजिक समरसता एवं शाश्वत मूल्य', 'Social Harmony & Eternal Values', 'सामाजिकसमरसता शाश्वतमूल्यानि च'),
-    subtitle: T('मर्यादा पुरुषोत्तम श्री राम का सर्वसमावेशी एकात्मता दर्शन', 'Universal Brotherhood & Ethical Ideals', 'एकात्मतादर्शनम्'),
+    subtitle: T('मर्यादा पुरुषोत्तम श्रीराम का सर्वसमावेशी एकात्मता दर्शन', 'Universal Brotherhood & Ethical Ideals', 'एकात्मतादर्शनम्'),
     description: T(
-      'निषादराज गुह, केवट, शबरी, जटायु, सुग्रीव और विभीषण के माध्यम से श्री राम द्वारा स्थापित बंधुत्व, करुणा और मर्यादा के शाश्वत आदर्शों को जन-जन तक पहुँचाना।',
+      'निषादराज गुह, केवट, शबरी, जटायु, सुग्रीव और विभीषण के माध्यम से श्रीराम द्वारा स्थापित बंधुत्व, करुणा और मर्यादा के शाश्वत आदर्शों को जन-जन तक पहुँचाना।',
       'Celebrating the timeless ideals of universal fraternity, social equality, self-restraint, and righteous governance embodied by Shri Ram across diverse subcontinental communities.',
       'निषादराज-केवट-शबरी-जटायु-सुग्रीवैः सह श्रीरामस्य बन्धुत्वस्य सर्वत्र प्रसारः।',
     ),
@@ -169,7 +169,7 @@ const EXPEDITION_HIGHLIGHTS: ExpeditionHighlight[] = [
     title: T('अयोध्या — जन्मभूमि एवं पावन सरयू', 'Ayodhya — Janmabhoomi & Sarayu River', 'अयोध्या — जन्मभूमिः सरयूतटम्'),
     location: T('उत्तर प्रदेश • प्रस्थान बिंदु', 'Uttar Pradesh • Starting Point', 'उत्तरप्रदेशः'),
     description: T(
-      'श्री राम का पावन जन्मस्थान जहाँ से 14-वर्षीय वन गमन का पवित्र संकल्प आरम्भ हुआ।',
+      'श्रीराम का पावन जन्मस्थान जहाँ से 14-वर्षीय वन गमन का पवित्र संकल्प आरम्भ हुआ।',
       'The sacred birthplace of Shri Ram where the 14-year Vanvas expedition began.',
       'यतः चतुर्दशवर्षीयस्य वनगमनस्य आरम्भः अभवत्।',
     ),
@@ -181,7 +181,7 @@ const EXPEDITION_HIGHLIGHTS: ExpeditionHighlight[] = [
     title: T('शृंगवेरपुर — निषादराज मिलन व गंगा पार', 'Shringverpur — Nishadraj & Ganga Crossing', 'शृङ्गवेरपुरम् — गङ्गातटम्'),
     location: T('प्रयागराज • गंगा तट', 'Prayagraj • Ganga Banks', 'प्रयागराजसमीपे'),
     description: T(
-      'निषादराज गुह से आत्मिक मिलन और केवट द्वारा प्रभु श्री राम, माता सीता और लक्ष्मण जी का गंगा पार गमन।',
+      'निषादराज गुह से आत्मिक मिलन और केवट द्वारा प्रभु श्रीराम, माता सीता और लक्ष्मण जी का गंगा पार गमन।',
       'The touching meeting with King Guha and the devotional ferry crossing across the Ganga by Kevat.',
       'निषादराजेन सह मिलनं केवटेन गङ्गातरणम् च।',
     ),
@@ -193,7 +193,7 @@ const EXPEDITION_HIGHLIGHTS: ExpeditionHighlight[] = [
     title: T('चित्रकूट — मंदाकिनी व कामदगिरि', 'Chitrakoot — Mandakini & Kamadgiri', 'चित्रकूटम् — मन्दाकिनीतटम्'),
     location: T('मध्य प्रदेश / उत्तर प्रदेश सीमा', 'MP / UP Border • Sacred Foothills', 'चित्रकूटगिरिः'),
     description: T(
-      'महर्षि वाल्मीकि के निर्देशानुसार 11 वर्ष से अधिक समय तक प्रभु श्री राम की पावन तपोस्थली और भरत मिलाप।',
+      'महर्षि वाल्मीकि के निर्देशानुसार 11 वर्ष से अधिक समय तक प्रभु श्रीराम की पावन तपोस्थली और भरत मिलाप।',
       'The serene dwelling place where Shri Ram resided for over 11 years and the historic Bharat Milap took place.',
       'एकादशवर्षाणि यावत् भगवतः श्रीरामस्य तपोभूमिः।',
     ),
@@ -438,7 +438,7 @@ export default function AboutPage() {
                     <p className={`mt-4 text-sm leading-relaxed text-muted-foreground ${deva}`}>
                       {lang === 'en'
                         ? 'RAMVERSE brings together historians, field researchers, archaeologists, filmmakers, and digital storytellers to recreate the historic 14-year Vanvas path of Shri Ram in a deeply engaging, interactive, and academically sound visual format.'
-                        : 'रामवर्स परियोजना इतिहासकारों, पुरातत्वविदों, सिनेमैटोग्राफर्स और डिजिटल शोधकर्ताओं का एक संयुक्त प्रयास है, जिसका उद्देश्य श्री राम के 14-वर्षीय पावन वन गमन मार्ग को प्रामाणिक, संवेदनशील और आधुनिक रूप में प्रस्तुत करना है।'}
+                        : 'रामवर्स परियोजना इतिहासकारों, पुरातत्वविदों, सिनेमैटोग्राफर्स और डिजिटल शोधकर्ताओं का एक संयुक्त प्रयास है, जिसका उद्देश्य श्रीराम के 14-वर्षीय पावन वन गमन मार्ग को प्रामाणिक, संवेदनशील और आधुनिक रूप में प्रस्तुत करना है।'}
                     </p>
 
                     {/* Dharmic Highlights Checklist */}

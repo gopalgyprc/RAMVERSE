@@ -149,7 +149,7 @@ const PILLARS: ResearchPillar[] = [
       'ग्रामेषु जनसमुदायेषु च अद्यापि जीवन्त्यः परम्पराः कथाः च।',
     ),
     details: T(
-      'गोंड, भील, कोल और बैगा जनजातियों के लोकगीतों में श्री राम के वन गमन का सजीव वर्णन है। प्रत्येक पड़ाव पर आज भी स्थानीय लोग उन पेड़ों, जलस्रोतों और शिलाओं को पूजते हैं जिनका उल्लेख वाल्मीकि रामायण में हुआ है।',
+      'गोंड, भील, कोल और बैगा जनजातियों के लोकगीतों में श्रीराम के वन गमन का सजीव वर्णन है। प्रत्येक पड़ाव पर आज भी स्थानीय लोग उन पेड़ों, जलस्रोतों और शिलाओं को पूजते हैं जिनका उल्लेख वाल्मीकि रामायण में हुआ है।',
       'Indigenous Bhil, Gond, Kol, and Baiga communities preserve localized ballads of Shri Ram’s footfalls. Sacred groves, ancient wells, and boulder landmarks retain exact names mentioned in Sanskrit texts.',
       'जनजातीनां लोकगीतेषु श्रीरामस्य वनवासकथा जीवति।',
     ),
@@ -218,7 +218,7 @@ const RIVERS: RiverCorroboration[] = [
 const ASTRONOMY_DATA: AstronomicalDatum[] = [
   {
     id: 'birth',
-    event: T('श्री राम का प्राकट्य (जन्म लग्न)', 'Appearance of Shri Ram (Birth Planetary Chart)', 'श्रीरामस्य जन्मलग्नम्'),
+    event: T('श्रीराम का प्राकट्य (जन्म लग्न)', 'Appearance of Shri Ram (Birth Planetary Chart)', 'श्रीरामस्य जन्मलग्नम्'),
     shlokaRef: 'बालकाण्डम् १८.८-१०',
     planetaryAlignment: T(
       'चैत्र मास, शुक्ल पक्ष, नवमी तिथि, पुनर्वसु नक्षत्र, कर्क लग्न, पांच ग्रह (सूर्य, मंगल, गुरु, शुक्र, शनि) अपने उच्च स्थान में।',

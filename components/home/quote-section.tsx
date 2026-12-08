@@ -42,7 +42,7 @@ const QUOTES: SacredQuoteItem[] = [
   {
     id: 'universal-unity',
     quote: T(
-      '“राजमहलों के स्वर्ण से लेकर वनवासियों के आलिंगन तक — श्री राम ने भारत की आत्मा को प्रेम और समरसता के अखंड सूत्र में पिरोया।”',
+      '“राजमहलों के स्वर्ण से लेकर वनवासियों के आलिंगन तक — श्रीराम ने भारत की आत्मा को प्रेम और समरसता के अखंड सूत्र में पिरोया।”',
       '“From the golden palaces of Ayodhya to the humble embraces of forest dwellers — Shri Ram united the soul of the subcontinent in unbreakable fraternity.”',
       '“राजप्रासादात् आरभ्य वनवासिनाम् आलिङ्गनं यावत् — श्रीरामेण भारतभूमिः प्रेम्णा समरसतायाः सूत्रेण बद्धा।”',
     ),

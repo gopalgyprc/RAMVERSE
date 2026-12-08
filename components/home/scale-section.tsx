@@ -53,7 +53,7 @@ export function ScaleSection() {
           <p className={`mt-3 max-w-2xl mx-auto text-xs sm:text-sm text-amber-100/75 ${deva}`}>
             {lang === 'en'
               ? '48 continuous days retracing the 10,000+ km route walked by Maryada Purushottam Shri Ram'
-              : 'मर्यादा पुरुषोत्तम प्रभु श्री राम के पदचिह्नों पर 48 दिनों में 10,000+ किमी की ऐतिहासिक शोध यात्रा'}
+              : 'मर्यादा पुरुषोत्तम प्रभु श्रीराम के पदचिह्नों पर 48 दिनों में 10,000+ किमी की ऐतिहासिक शोध यात्रा'}
           </p>
         </Reveal>
 

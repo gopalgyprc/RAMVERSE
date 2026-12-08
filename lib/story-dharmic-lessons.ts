@@ -11,7 +11,7 @@ export const DHARMIC_LESSONS: Record<number, DharmicLesson> = {
   1: {
     title: T('मर्यादा और सुशासन', 'Righteous Leadership', 'मर्यादापालनम्'),
     body: T(
-      'सच्चा नेतृत्व शक्ति या अधिकार से नहीं, अपितु करुणा, प्रजा-प्रेम और नैतिक संयम से स्थापित होता है। श्री राम ने सिद्ध किया कि प्रजा का हित ही शासक का सर्वोच्च कर्तव्य है।',
+      'सच्चा नेतृत्व शक्ति या अधिकार से नहीं, अपितु करुणा, प्रजा-प्रेम और नैतिक संयम से स्थापित होता है। श्रीराम ने सिद्ध किया कि प्रजा का हित ही शासक का सर्वोच्च कर्तव्य है।',
       'True leadership is founded not on raw authority, but on compassion, unconditional love for subjects, and absolute moral restraint. A righteous ruler lives entirely for the welfare of others.',
       'सत्यं नेतृत्वं न तु बलेन, अपि तु करुणया प्रजाप्रेम्णा नैतिकसंयमेन च सिद्ध्यति। प्रजाकल्याणमेव शासकस्य परमः धर्मः।',
     ),
@@ -27,7 +27,7 @@ export const DHARMIC_LESSONS: Record<number, DharmicLesson> = {
   3: {
     title: T('सत्य और त्याग का संकल्प', 'Truth Above Luxury', 'सत्यनिष्ठा त्यागः च'),
     body: T(
-      'जब सांसारिक सुख और सत्य की रक्षा में चयन करना हो, तो धर्मात्मा पुरुष क्षणार्ध में राज्य का त्याग कर देते हैं। श्री राम के लिए पिता का वचन संपूर्ण साम्राज्य से श्रेष्ठ था।',
+      'जब सांसारिक सुख और सत्य की रक्षा में चयन करना हो, तो धर्मात्मा पुरुष क्षणार्ध में राज्य का त्याग कर देते हैं। श्रीराम के लिए पिता का वचन संपूर्ण साम्राज्य से श्रेष्ठ था।',
       'When faced with a choice between personal comfort and preserving a promise of truth, the noble soul renounces wealth without a trace of regret or bitterness.',
       'यदा सुखस्य सत्यस्य च मध्ये चयनं भवति, तदा धर्मिष्ठाः राज्यमपि त्यजन्ति। पितुर्वचनपालनं साम्राज्यादपि श्रेष्ठम्।',
     ),
@@ -43,7 +43,7 @@ export const DHARMIC_LESSONS: Record<number, DharmicLesson> = {
   5: {
     title: T('अखंड सहधर्मिता', 'Sacred Companionship', 'अखण्डसहधर्मिता'),
     body: T(
-      'सच्चा प्रेम और वैवाहिक निष्ठा केवल सुख में नहीं, अपितु काँटों भरे पथ पर भी साथ चलने में प्रकट होती है। माता सीता ने सिद्ध किया कि प्रेम समर्पण और साहस का संगम है।',
+      'सच्चा प्रेम और वैवाहिक निष्ठा केवल सुख में नहीं, अपितु काँटों भरे पथ पर भी साथ चलने में प्रकट होता है। माता सीता ने सिद्ध किया कि प्रेम समर्पण और साहस का संगम है।',
       'True companionship reveals its divine depth not in luxury, but when walking hand-in-hand through the thorns of adversity with unwavering grace.',
       'सत्यं प्रेम न केवलं सुखे, अपि तु कण्टकमार्गेऽपि सहगमने प्रकाशते। सीतायाः त्यागः पातिव्रत्यस्य पराकाष्ठा।',
     ),
@@ -51,7 +51,7 @@ export const DHARMIC_LESSONS: Record<number, DharmicLesson> = {
   6: {
     title: T('क्रोध पर विवेक की विजय', 'Wisdom over Wrath', 'विवेकविजयः'),
     body: T(
-      'क्रोध और प्रतिशोध से कभी समस्या का समाधान नहीं होता। जब लक्ष्मण के रोष को श्री राम ने मर्यादा से शांत किया, तो वही ऊर्जा 14 वर्षों के अखंड सेवाव्रत में बदल गई।',
+      'क्रोध और प्रतिशोध से कभी समस्या का समाधान नहीं होता। जब लक्ष्मण के रोष को श्रीराम ने मर्यादा से शांत किया, तो वही ऊर्जा 14 वर्षों के अखंड सेवाव्रत में बदल गई।',
       'Righteous warrior fury, when restrained and guided by spiritual wisdom, transforms into an indomitable shield of tireless and selfless service.',
       'क्रोधेन न किमपि सिद्ध्यति। यदा क्रोधः विवेकेन नियम्यते, तदा सः सेवायाः रक्षणस्य च महाशक्तिः भवति।',
     ),
@@ -75,7 +75,7 @@ export const DHARMIC_LESSONS: Record<number, DharmicLesson> = {
   9: {
     title: T('सामाजिक समरसता', 'Universal Brotherhood', 'सामाजिकसमरसता'),
     body: T(
-      'धर्म और परमात्मा की दृष्टि में जाति, कुल या सामाजिक पद का कोई भेद नहीं। श्री राम और निषादराज गुह का आलिंगन भारत की शाश्वत एकात्मता का प्रतीक है।',
+      'धर्म और परमात्मा की दृष्टि में जाति, कुल या सामाजिक पद का कोई भेद नहीं। श्रीराम और निषादराज गुह का आलिंगन भारत की शाश्वत एकात्मता का प्रतीक है।',
       'In the realm of Dharma and divine love, all artificial barriers of caste and status dissolve before the purity of a loving heart.',
       'धर्मदृष्टौ जातिकुलभेदाः न सन्ति। रामगुहयोः आलिङ्गनं सर्वमानवसमरसतायाः पावनं प्रतीकम्।',
     ),
@@ -115,7 +115,7 @@ export const DHARMIC_LESSONS: Record<number, DharmicLesson> = {
   14: {
     title: T('अन्याय के विरुद्ध अभयदान', 'Protecting the Peaceful', 'अभयदानम्'),
     body: T(
-      'दण्डकारण्य में ऋषियों की अस्थियों का ढेर देखकर श्री राम ने असहायों की रक्षा और राक्षसों के संहार की प्रतिज्ञा ली। निर्बलों की रक्षा ही बलवान का धर्म है।',
+      'दण्डकारण्य में ऋषियों की अस्थियों का ढेर देखकर श्रीराम ने असहायों की रक्षा और राक्षसों के संहार की प्रतिज्ञा ली। निर्बलों की रक्षा ही बलवान का धर्म है।',
       'Witnessing the suffering of peaceful sages in Dandakaranya, Ram took an unyielding vow to eradicate terror. The ultimate purpose of strength is to defend the vulnerable.',
       'मुनीनां रक्षणाय श्रीरामः अभयं प्रादात्। दीनानां रक्षणमेव समर्थस्य परमः धर्मः।',
     ),
