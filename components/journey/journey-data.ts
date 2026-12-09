@@ -7,11 +7,11 @@ export const JOURNEY_SCENES: JourneySceneData[] = [
   {
     id: 'scene-01',
     num: '01',
-    sanskritHeader: T('अयोध्या धाम • महाप्रस्थानम्', 'Ayodhya Dham • The Departure', 'अयोध्याधाम • महाप्रस्थानम्'),
+    sanskritHeader: T('अयोध्या धाम • प्रस्थानम्', 'Ayodhya Dham • The Departure', 'अयोध्याधाम • प्रस्थानम्'),
     title: T(
-      'अयोध्या से महाप्रस्थान — धर्म हेतु राजसुख त्याग',
+      'अयोध्या से प्रस्थान — धर्म हेतु राजसुख त्याग',
       'The Great Departure from Ayodhya — Renouncing Empire for Dharma',
-      'अयोध्यायाः महाप्रस्थानम् — धर्मार्थं राजसुखत्यागः',
+      'अयोध्यायाः प्रस्थानम् — धर्मार्थं राजसुखत्यागः',
     ),
     subtitle: T(
       'पिता के सत्य की रक्षा हेतु वल्कल वस्त्र धारण कर सरयू और तमसा के तट पर प्रथम रात्रि विश्राम',

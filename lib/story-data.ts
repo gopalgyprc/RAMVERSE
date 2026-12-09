@@ -295,11 +295,11 @@ export const storySteps: StoryStep[] = [
     id: 7,
     slug: 'ayodhya-departure',
     stepNumber: '07',
-    kicker: T('अध्याय 07 • महाप्रस्थान', 'Chapter 07 • The Great Departure', 'अध्यायः ०७ • महाप्रस्थानम्'),
+    kicker: T('अध्याय 07 • प्रस्थान', 'Chapter 07 • The Great Departure', 'अध्यायः ०७ • प्रस्थानम्'),
     title: T(
-      'अयोध्या से महाप्रस्थान एवं प्रजा का हाहाकार',
+      'अयोध्या से प्रस्थान एवं प्रजा का हाहाकार',
       'Departure from Ayodhya & The Wailing Citizens',
-      'अयोध्यायाः महाप्रस्थानं प्रजाक्रन्दनं च',
+      'अयोध्यायाः प्रस्थानं प्रजाक्रन्दनं च',
     ),
     subtitle: T(
       'राजसी वस्त्रों का त्याग, वल्कल धारण और तमसा तट की ओर रथ का गमन',

@@ -13,7 +13,7 @@ export const CHAPTER_SHORT_TITLES: { hi: string; en: string; sa: string }[] = [
   { hi: 'कौशल्या संवाद', en: 'Mata Kaushalya', sa: 'कौशल्यासंवादः' },
   { hi: 'सीता संकल्प', en: 'Sita’s Resolve', sa: 'सीतासङ्कल्पः' },
   { hi: 'लक्ष्मण निष्ठा', en: 'Lakshman Vow', sa: 'लक्ष्मणनिष्ठा' },
-  { hi: 'महाप्रस्थान', en: 'The Departure', sa: 'महाप्रस्थानम्' },
+  { hi: 'प्रस्थान', en: 'The Departure', sa: 'प्रस्थानम्' },
   { hi: 'तमसा व सुमन्त्र', en: 'Tamasa & Sumantra', sa: 'तमसातटः' },
   { hi: 'निषादराज गुह', en: 'Nishadraj Guha', sa: 'निषादराजमिलनम्' },
   { hi: 'केवट गंगा पार', en: 'Kewat Crossing', sa: 'केवटभक्तिः' },

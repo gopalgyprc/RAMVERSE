@@ -11,7 +11,7 @@ import { CharacterBadge } from './character-badge'
 const T = (hi: string, en: string, sa: string): LangText => ({ hi, en, sa })
 
 const HERO_DATA = {
-  kicker: T('पावन वन गमन • महाप्रस्थान', 'Sacred Vanvas • The Great Odyssey', 'पावनवनगमनम् • महाप्रस्थानम्'),
+  kicker: T('पावन वन गमन • प्रस्थान', 'Sacred Vanvas • The Great Odyssey', 'पावनवनगमनम् • प्रस्थानम्'),
   titleHi: 'श्रीराम वन गमन',
   titleEn: 'The Journey Begins',
   titleSa: 'श्रीरामस्य पावनवनगमनम्',

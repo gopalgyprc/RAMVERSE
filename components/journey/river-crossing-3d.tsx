@@ -107,7 +107,7 @@ export function RiverCrossing3D() {
               <p className="text-[10px] sm:text-[11px] font-mono text-cyan-300/80 mt-0.5">
                 {lang === 'en'
                   ? 'Sacred Ganga Waters • Shringverpur Ghat • 14-Year Exile Odyssey'
-                  : 'पवित्र गंगा प्रवाह • शृंगवेरपुर तट • राम वनगमन महाप्रस्थान'}
+                  : 'पवित्र गंगा प्रवाह • शृंगवेरपुर तट • राम वनगमन प्रस्थान'}
               </p>
             </div>
           </div>
