@@ -17,6 +17,7 @@ const LINKS = [
   { key: 'values', href: '/values', label: ui.nav.values },
   { key: 'research', href: '/research', label: ui.nav.research },
   { key: 'about', href: '/about', label: ui.nav.about },
+  { key: 'map', href: '/map', label: ui.nav.map },
 ] as const
 
 export function SiteNav() {
@@ -41,9 +42,9 @@ export function SiteNav() {
           : 'border-b border-transparent bg-gradient-to-b from-background/80 to-transparent'
       }`}
     >
-      <nav className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3.5 lg:px-8">
+      <nav className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3.5 max-[359px]:gap-2 max-[359px]:px-3 lg:px-8">
         <Link href="/" className="group flex flex-col leading-none">
-          <span className="font-serif text-xl font-semibold tracking-brand text-primary">
+          <span className="font-serif text-xl font-semibold tracking-brand text-primary max-[359px]:text-base">
             RAMVERSE
           </span>
           <span className={`mt-0.5 text-[10px] text-muted-foreground ${deva}`}>
@@ -74,7 +75,7 @@ export function SiteNav() {
         </ul>
 
         {/* Right Switchers */}
-        <div className="flex items-center gap-2.5">
+        <div className="flex items-center gap-2.5 max-[359px]:gap-1">
           <div className="hidden sm:block">
             <ModeSwitcher />
           </div>
