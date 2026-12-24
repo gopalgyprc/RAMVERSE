@@ -6,7 +6,7 @@
 ---
 
 ## 2. Technology Stack & Key Libraries
-- **Framework**: Next.js 16.3 (Turbopack, App Router)
+- **Framework**: Next.js 16.5.3 (Turbopack, App Router)
 - **UI & State**: React 19, TypeScript
 - **Styling**: Tailwind CSS, CSS 3D (`perspective: 1400px`, `transform-style: preserve-3d`), Custom HSL Design Tokens
 - **Motion & 3D Interaction**: Framer Motion, MotionValues (`useSpring`, `useTransform`, `useMotionValue`)
