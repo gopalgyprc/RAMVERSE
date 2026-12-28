@@ -1,0 +1,31 @@
+RAMVERSE | Offline Presentation Edition
+
+Copy this USB folder to the pen drive. Open index.html in a recent Chrome or
+Edge browser. The presentation runs directly from the file, even offline.
+For a projector or TV, connect the laptop via HDMI and mirror its screen.
+
+The first visit starts the tour in Hindi. Use the language menu to switch
+to English or Sanskrit. The gold route loops after Lanka.
+
+Controls
+  Space          Pause or resume the tour
+  Left / Right   Previous or next destination or guide
+  Enter          Open the current destination guide
+  Esc            Return from a guide or leave fullscreen
+  Home           Restart at Ayodhya
+  F              Toggle fullscreen
+  B              Show the resume code
+
+Click the gold popup, the current destination name or a guide arrow to
+open a guide. Return to map keeps the stop paused. Press Space to continue.
+Use the magnifying glasses to zoom, drag to pan and use the target button
+to recenter. Zoom enlarges the regional satellite imagery.
+
+To continue on another computer, press B and write down the code, such as
+EN-03. Open index.html on the other computer, press B, enter that code and
+confirm. The code restores the language and stop. Browser storage may also
+remember the last stop on the same computer.
+
+All nine guides, pilgrimage listings and artwork are included. Links to
+external references require internet. Keep LICENSES.txt with the package.
+Confirm rights to the RAMVERSE artwork before public redistribution.

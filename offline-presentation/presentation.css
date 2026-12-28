@@ -1,0 +1,72 @@
+:root { --font-poppins: Poppins, Devanagari, sans-serif; }
+body { margin: 0; background: #140f0b; color: #f1e9d8; }
+button, select, summary { cursor: pointer; }
+button:disabled { cursor: default; }
+.presentation { padding: 0 4vw 32px; }
+.presentation header {
+  max-width: 1240px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 0;
+}
+.presentation header strong {
+  margin-right: auto;
+  font-size: clamp(14px, 2vw, 21px);
+  color: #edc678;
+  letter-spacing: .22em;
+}
+.presentation select, dialog input {
+  background: #211a12;
+  border: 1px solid #8b704a99;
+  border-radius: 9px;
+  padding: 8px;
+}
+.presentation h1 { color: #edc678; font-size: clamp(24px, 3vw, 40px); font-weight: 700; }
+.sacred-map-experience h1 { margin: 5px 0 22px; text-align: center; text-wrap: balance; }
+.sacred-map-stage { touch-action: none; cursor: grab; user-select: none; background: #030610; }
+.sacred-map-stage:active { cursor: grabbing; }
+.world { position: absolute; inset: 0; container-type: inline-size; }
+.world img { pointer-events: none; }
+.world .sacred-map-credit { display: none; }
+.world .sacred-map-marker { scale: calc(1 / var(--zoom)); }
+.zoom { position: absolute; right: 10px; top: 10px; display: grid; gap: 6px; z-index: 4; }
+.zoom button { background: #141a16ee; padding: 8px; min-height: 36px; }
+.sacred-map-current a:hover { color: #edc678; }
+.sacred-map-current a { text-decoration: underline; text-decoration-color: #edc67877; text-underline-offset: 4px; }
+.guide main { padding-top: 16px; }
+.guide .online { text-align: center; font-size: 13px; color: #d6c19d; }
+.guide a[href^="https:"] { overflow-wrap: anywhere; }
+.guide a[href^="https:"]:hover { color: #edc678; }
+.fullscreen { position: fixed; inset: 0; background: #140f0b; overflow: auto; padding: 0 2vw 16px; }
+.fullscreen header, .fullscreen .sacred-map-experience { max-width: none; }
+.fullscreen .sacred-map-experience h1 { display: none; }
+.fullscreen .sacred-map-stage { height: max(320px, calc(100dvh - 187px)); }
+@container (min-width: 680px) {
+  .fullscreen .sacred-map-popupLink { width: 300px; }
+}
+dialog {
+  margin: auto;
+  padding: 26px;
+  width: min(92vw, 430px);
+  border: 1px solid #8b704a;
+  border-radius: 18px;
+  background: #191611;
+  color: #f1e9d8;
+}
+dialog::backdrop { background: #000a; }
+dialog form { display: grid; gap: 14px; }
+.source-address { overflow-wrap: anywhere; margin: 14px 0; color: #edc678; }
+dialog label { font-size: 20px; font-weight: 600; color: #edc678; }
+dialog input { font-size: 24px; letter-spacing: .15em; }
+dialog [role="alert"] { color: #ffc5a9; }
+@media (max-width: 620px) {
+  .presentation header { gap: 5px; }
+  .presentation header strong { letter-spacing: .1em; }
+  .presentation header button { padding: 6px; min-height: 34px; }
+  .presentation select { font-size: 12px; padding: 6px; }
+  .sacred-map-experience h1 { margin: 6px 0 14px; }
+  .fullscreen .sacred-map-stage { height: max(260px, calc(100dvh - 245px)); }
+  .zoom { gap: 4px; }
+}
