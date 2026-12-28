@@ -26,6 +26,8 @@ EN-03. Open index.html on the other computer, press B, enter that code and
 confirm. The code restores the language and stop. Browser storage may also
 remember the last stop on the same computer.
 
+Click a pilgrimage card inside a guide to read its local description.
+Ramanathaswamy Temple and Seetha Amman Kovil include photographs.
 All nine guides, pilgrimage listings and artwork are included. Links to
 external references require internet. Keep LICENSES.txt with the package.
 Confirm rights to the RAMVERSE artwork before public redistribution.

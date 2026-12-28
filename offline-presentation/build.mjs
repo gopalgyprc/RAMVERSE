@@ -3,6 +3,7 @@ import { join } from 'node:path'
 import { build } from 'esbuild'
 import { compile } from '@tailwindcss/node'
 import { Scanner } from '@tailwindcss/oxide'
+import { places, photos } from './places.js'
 
 const root = join(import.meta.dirname, '..')
 const output = join(import.meta.dirname, 'USB')
@@ -21,6 +22,14 @@ for (const [, name] of data.matchAll(/"image": "([^"]+)"/g)) {
   images[name] = asset('public' + name, 'image/jpeg')
 }
 if (Object.keys(images).length !== 25) throw Error('Review the offline image inventory')
+const names = [...data.matchAll(/"attractions": \[([\s\S]*?)\],\s*"image"/g)]
+  .flatMap(([, list]) => [...list.matchAll(/"en": "([^"]+)"/g)].map(match => match[1]))
+if (JSON.stringify(names) !== JSON.stringify(Object.values(places).flat().map(row => row[0]))) {
+  throw Error('Update the offline guides to match the website listings')
+}
+for (const key of Object.keys(photos)) {
+  images[key] = asset('offline-presentation/photos/' + key + '.jpg', 'image/jpeg')
+}
 
 const css = read('app/globals.css').replace(/^@import .*$/gm, '')
 const compiler = await compile('@import "tailwindcss" source(none);\n' + css, { base: root, onDependency() {} })
@@ -41,6 +50,7 @@ const bundle = await build({
   alias: { 'next/image': adapter, 'next/link': adapter, '@/components/language-provider': adapter, '@': root },
 })
 const notices = [
+  ...Object.values(photos).map(([author, file]) => file + ' — ' + author + ' · Wikimedia Commons · https://commons.wikimedia.org/wiki/File:' + file + ' · https://creativecommons.org/licenses/by-sa/4.0/ · Original JPEG, displayed at reduced size.'),
   'Satellite imagery from NASA’s Global Imagery Browse Services (GIBS), part of the Earth Science Data and Information System (ESDIS). Blue Marble Next Generation, Web Mercator level 5. https://nasa-gibs.github.io/gibs-api-docs/',
   'Journey illustrations and destination text from RAMVERSE. Confirm rights to distribute the artwork before public distribution.',
   ...['react', 'react-dom', 'scheduler', 'lucide-react', 'tailwindcss'].map(name => name + '\n' + read('node_modules/' + name + '/LICENSE')),

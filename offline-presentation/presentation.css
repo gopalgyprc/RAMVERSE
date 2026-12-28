@@ -57,7 +57,12 @@ dialog {
 }
 dialog::backdrop { background: #000a; }
 dialog form { display: grid; gap: 14px; }
-.source-address { overflow-wrap: anywhere; margin: 14px 0; color: #edc678; }
+.source-address { display: block; overflow-wrap: anywhere; margin: 14px 0; color: #edc678; font-size: 13px; }
+dialog:has(.place-copy) { width: min(92vw, 650px); max-height: 90dvh; overflow: auto; }
+dialog strong { color: #edc678; font-size: 21px; }
+.place-copy { margin: 12px 0; line-height: 1.6; }
+dialog figure img { width: 100%; max-height: 42dvh; object-fit: contain; }
+dialog figcaption { margin: 6px 0 14px; font-size: 12px; color: #d6c19d; }
 dialog label { font-size: 20px; font-weight: 600; color: #edc678; }
 dialog input { font-size: 24px; letter-spacing: .15em; }
 dialog [role="alert"] { color: #ffc5a9; }

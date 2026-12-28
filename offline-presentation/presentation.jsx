@@ -6,6 +6,7 @@ import { MapPlaceDetail } from '../components/map/map-place-detail'
 import { initialPlayer, reducePlayer } from '../lib/sacred-map-player'
 import { MAP_STOPS, MOVE_MS, READ_MS, mapCopy, mapStopIndex, locationLabel } from '../lib/sacred-map-data'
 import { Language, useLang } from './browser'
+import { places, photos } from './places'
 
 const count = MAP_STOPS.length
 const languages = { hi: 'हिन्दी', en: 'English', sa: 'संस्कृतम्' }
@@ -19,7 +20,7 @@ const text = {
   code: { en: 'Resume code', hi: 'यात्रा संकेत', sa: 'यात्रासङ्केतः' },
   hint: { en: 'Enter this code on another computer to return to this stop and language.', hi: 'दूसरे कंप्यूटर पर इसी पड़ाव और भाषा के लिए यह संकेत दर्ज करें।', sa: 'अन्यस्मिन् सङ्गणके एतत् स्थलम् एतां भाषां च प्राप्तुम् इमं सङ्केतं लिखतु।' },
   invalid: { en: 'Use a code such as EN-03.', hi: 'EN-03 जैसा संकेत दर्ज करें।', sa: 'EN-03 इत्यादिकं सङ्केतं लिखतु।' },
-  close: { en: 'Close', hi: 'बंद करें', sa: 'पिधाय' },
+  close: { en: 'Close', hi: 'बंद करें', sa: 'पिधत्ताम्' },
 }
 const storageKey = 'ramverse-offline-position'
 function savedPosition() {
@@ -185,9 +186,11 @@ function Presentation() {
   }
   function showReference(event) {
     const link = event.target.closest('a[href^="https:"]')
-    if (!link || navigator.onLine) return
+    if (!link) return
+    const guide = places[stop.slug]?.find(row => row[0] === stop.attractions.find(site => t(site.name) === link.innerText.trim())?.name.en)
+    if (!guide && navigator.onLine) return
     event.preventDefault()
-    setSource({ name: link.innerText, url: link.href })
+    setSource({ name: link.innerText, url: link.href, guide })
     reference.current.showModal()
   }
   function restore(event) {
@@ -263,8 +266,13 @@ function Presentation() {
       </main>}
       <dialog ref={reference}>
         <strong>{source?.name}</strong>
+        {source?.guide && <p className="place-copy">{source.guide[{ en: 1, hi: 2, sa: 3 }[lang]]}</p>}
+        {source?.guide?.[4] && <figure>
+          <img src={offlineImages[source.guide[4]]} alt={source.name} />
+          <figcaption>{photos[source.guide[4]][0]} · Wikimedia Commons · CC BY-SA 4.0</figcaption>
+        </figure>}
         <p>{t(text.online)}</p>
-        <p className="source-address">{source?.url}</p>
+        <a className="source-address" href={source?.url} target="_blank" rel="noopener noreferrer">{source?.url}</a>
         <button className="sacred-map-control" onClick={() => reference.current.close()}>{t(text.close)}</button>
       </dialog>
       <dialog ref={dialog} onClose={() => document.activeElement?.blur()}>
