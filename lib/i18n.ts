@@ -23,6 +23,7 @@ export const ui = {
     values: T('मूल्य', 'Values', 'मूल्यानि'),
     research: T('शोध', 'Research', 'अनुसन्धानम्'),
     about: T('परिचय', 'About', 'परिचयः'),
+    map: T('मानचित्र', 'Map', 'मानचित्रम्'),
   },
   hero: {
     kicker: T('यात्रा एवं कथा', 'The Journey & The Epic', 'यात्रा कथा च'),

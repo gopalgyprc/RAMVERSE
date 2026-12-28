@@ -52,7 +52,7 @@ export const SACRED_PLACES: SacredPlaceDetail[] = [
     phaseSlug: 'northern',
     phaseNumber: '01',
     image: '/images/ayodhya.png',
-    gallery: ['/images/ayodhya.png', '/images/story/ayodhya-palace.jpg', '/images/story-kewat.png'],
+    gallery: ['/images/ayodhya.png', '/images/story/ayodhya-palace.jpg', '/images/story/kaikeyi-boon.jpg'],
     coordinates: '26.7922° N, 82.1998° E',
     sceneId: 'scene-01',
     summary: T(
@@ -129,7 +129,7 @@ export const SACRED_PLACES: SacredPlaceDetail[] = [
     phaseSlug: 'northern',
     phaseNumber: '01',
     image: '/images/boat-river.png',
-    gallery: ['/images/boat-river.png', '/images/story-kewat.png', '/images/ayodhya.png'],
+    gallery: ['/images/boat-river.png', '/images/shringverpur-ganga-crossing.jpg', '/images/ayodhya.png'],
     coordinates: '25.5861° N, 81.6425° E',
     sceneId: 'scene-02',
     summary: T(
