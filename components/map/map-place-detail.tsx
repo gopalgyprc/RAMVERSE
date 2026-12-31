@@ -1,5 +1,5 @@
 'use client'
-import Image from 'next/image'
+import { StopPhoto } from './stop-photo'
 import Link from 'next/link'
 import { ArrowLeft, ArrowRight, ExternalLink, Landmark } from 'lucide-react'
 import { useLang } from '@/components/language-provider'
@@ -14,20 +14,18 @@ export function MapPlaceDetail({ index }: { index: number }) {
     <main className={`min-h-screen bg-background pb-20 pt-24 text-foreground ${font}`}>
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <Link href={`/map?stop=${stop.slug}`} className="mb-5 inline-flex items-center gap-2 text-sm font-semibold text-primary"><ArrowLeft size={17}/>{t(mapCopy.back)}</Link>
-        <div className="relative min-h-[280px] overflow-hidden rounded-2xl border border-primary/25 sm:min-h-[380px]">
-          <Image src={stop.image} alt="" fill priority className="object-cover" sizes="(max-width: 1200px) 100vw, 1152px"/>
-          <div className="absolute inset-0 bg-gradient-to-t from-black via-black/70 to-black/15"/>
-          <div className="relative flex min-h-[280px] flex-col justify-end p-6 sm:min-h-[380px] sm:p-9">
+        <div className="relative min-h-70 overflow-hidden rounded-2xl border border-primary/25 sm:min-h-95">
+          <StopPhoto key={stop.slug} stop={stop} detail/>
+          <div className="absolute inset-0 bg-linear-to-t from-black via-black/70 to-black/15"/>
+          <div className="relative flex min-h-70 flex-col justify-end p-6 sm:min-h-95 sm:p-9">
             <p className="text-sm text-amber-200">{index + 1} / {MAP_STOPS.length} · {t(stop.region)}</p>
             <h1 className="mt-2 text-3xl font-bold text-white sm:text-5xl">{t(stop.name)}</h1>
             <p className="mt-2 text-sm text-amber-100">{t(locationLabel(stop))}</p>
           </div>
         </div>
-        <p className="mt-2 text-xs text-muted-foreground">{lang === 'en' ? 'Illustrative RAMVERSE artwork' : lang === 'sa' ? 'सांकेतिकं रामवर्सचित्रम्' : 'RAMVERSE का सांकेतिक चित्र'}</p>
         <section className="mt-9">
           <h2 className="text-2xl font-bold text-primary">{t(mapCopy.story)}</h2>
           <p className="mt-3 max-w-3xl leading-relaxed text-foreground">{t(stop.summary)}</p>
-          <p className="mt-3 text-sm text-muted-foreground">{t(mapCopy.disclaimer)}</p>
         </section>
         <section className="mt-9">
           <h2 className="text-2xl font-bold text-primary">{t(mapCopy.sacred)}</h2>

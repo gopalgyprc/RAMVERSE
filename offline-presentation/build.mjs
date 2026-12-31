@@ -18,14 +18,17 @@ for (let row = 12; row <= 15; row++) {
   }
 }
 const data = read('lib/sacred-map-data.ts')
-for (const [, name] of data.matchAll(/"image": "([^"]+)"/g)) {
-  images[name] = asset('public' + name, 'image/jpeg')
+const stops = JSON.parse(data.split('MAP_STOPS: MapStop[] = ')[1].split('export const READ_MS')[0])
+for (const { image: name } of stops) {
+  if (!name) continue
+  const type = name.endsWith('.jpg') ? 'jpeg' : name.split('.').pop()
+  images[name] = asset('public' + name, 'image/' + type)
 }
-if (Object.keys(images).length !== 25) throw Error('Review the offline image inventory')
-const names = [...data.matchAll(/"attractions": \[([\s\S]*?)\],\s*"image"/g)]
-  .flatMap(([, list]) => [...list.matchAll(/"en": "([^"]+)"/g)].map(match => match[1]))
-if (JSON.stringify(names) !== JSON.stringify(Object.values(places).flat().map(row => row[0]))) {
-  throw Error('Update the offline guides to match the website listings')
+for (const stop of stops) {
+  const names = stop.attractions.map(site => site.name.en)
+  if (places[stop.slug]?.some(([name]) => !names.includes(name))) {
+    throw Error('Update the offline guides for ' + stop.slug)
+  }
 }
 for (const key of Object.keys(photos)) {
   images[key] = asset('offline-presentation/photos/' + key + '.jpg', 'image/jpeg')
@@ -34,7 +37,7 @@ for (const key of Object.keys(photos)) {
 const css = read('app/globals.css').replace(/^@import .*$/gm, '')
 const compiler = await compile('@import "tailwindcss" source(none);\n' + css, { base: root, onDependency() {} })
 const scanner = new Scanner({})
-const classes = scanner.scanFiles(['components/map/map-place-detail.tsx', 'offline-presentation/presentation.jsx']
+const classes = scanner.scanFiles(['components/map/map-place-detail.tsx', 'components/map/stop-photo.tsx', 'offline-presentation/presentation.jsx']
   .map(name => ({ content: read(name), extension: 'tsx' })))
 const fonts = ['Regular', 'Medium', 'SemiBold', 'Bold'].map((name, i) =>
   '@font-face{font-family:Poppins;font-weight:' + (400 + i * 100) + ';src:url(' +

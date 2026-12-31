@@ -8,6 +8,7 @@ import { useLang } from '@/components/language-provider'
 import { MAP_STOPS, MAP_TILE_URL, MAP_ATTRIBUTION, OVERVIEW_BOUNDS, READ_MS, MOVE_MS, mapCopy, mapStopIndex, mapStopHref, locationLabel } from '@/lib/sacred-map-data'
 import { initialPlayer, reducePlayer, type Player, type Action } from '@/lib/sacred-map-player'
 import { FlatMap } from './flat-map'
+import { StopPhoto } from './stop-photo'
 import { revealLeg, windingLeg } from './winding-trail'
 
 type LngLat = [number, number]
@@ -51,13 +52,20 @@ export function SacredMap({ initialSlug }: { initialSlug?: string }) {
   const titleFont = lang === 'en' ? 'font-serif' : 'font-deva'
   const bodyFont = lang === 'en' ? 'font-sans' : 'font-deva'
 
-  // URL-driven return links take precedence; browser Back is also supported.
+  useEffect(() => {
+    const src = MAP_STOPS[(player.index + 1) % COUNT].image.trim()
+    if (!src) return
+    const next = new Image()
+    next.fetchPriority = 'low'
+    next.src = src
+  }, [player.index])
+
   useEffect(() => {
     try {
       const saved = sessionStorage.getItem(RETURN_KEY)
       sessionStorage.removeItem(RETURN_KEY)
       const i = mapStopIndex(saved ?? undefined)
-      if (!initialSlug && i >= 0) {
+      if (i >= 0) {
         dispatch({ type: 'pause' })
         dispatch({ type: 'select', index: i })
       }
@@ -245,7 +253,7 @@ export function SacredMap({ initialSlug }: { initialSlug?: string }) {
           rect.right > bounds.left + left && rect.left < bounds.left + left + width &&
           rect.bottom > bounds.top + top && rect.top < bounds.top + top + height
         ).length
-        return overflow + covered * bounds.width
+        return overflow * bounds.width + covered
       }
       const right = x + gap
       const left = x - gap - width
@@ -277,10 +285,10 @@ export function SacredMap({ initialSlug }: { initialSlug?: string }) {
       onClick={() => remember(stop.slug)}
       className="sacred-map-popupLink"
     >
-      <span className="sacred-map-popupNumber">{String(player.index + 1).padStart(2, '0')} / {COUNT} · {t(stop.region)}</span>
+      <StopPhoto key={stop.slug} stop={stop}/>
       <span className={'sacred-map-popupTitle ' + titleFont}>{t(stop.name)}</span>
+      <span className="sacred-map-popupNumber">{String(player.index + 1).padStart(2, '0')} / {COUNT} · {t(stop.region)}</span>
       <span className={'sacred-map-popupText ' + bodyFont}>{t(stop.summary)}</span>
-      <span className="sacred-map-qualifier">{t(locationLabel(stop))}</span>
       <span className="sacred-map-explore">{t(mapCopy.explore)} <ArrowRight size={15} aria-hidden /></span>
     </Link>
   )
