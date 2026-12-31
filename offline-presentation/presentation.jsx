@@ -2,7 +2,10 @@ import { useEffect, useLayoutEffect, useReducer, useRef, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { ArrowLeft, ArrowRight, Maximize, Minimize, Pause, Play, RotateCcw, ZoomIn, ZoomOut, LocateFixed, Bookmark } from 'lucide-react'
 import { FlatMap } from '../components/map/flat-map'
+import { BoundaryCredits } from '../components/map/boundary-credits'
+import { combineBoundaries } from '../lib/administrative-boundaries'
 import { MapPlaceDetail } from '../components/map/map-place-detail'
+import { StopIllustration } from '../components/map/stop-illustration'
 import { initialPlayer, reducePlayer } from '../lib/sacred-map-player'
 import { MAP_STOPS, MOVE_MS, READ_MS, mapCopy, mapStopIndex, locationLabel } from '../lib/sacred-map-data'
 import { Language, useLang } from './browser'
@@ -76,6 +79,7 @@ function Popup({ index, view }) {
     return () => observer.disconnect()
   }, [index, view, t])
   return <a ref={ref} className="sacred-map-popupLink" href={'#place/' + stop.slug} aria-label={t(stop.name) + ' — ' + t(mapCopy.explore)}>
+    <StopIllustration key={stop.slug} stop={stop} />
     <span className="sacred-map-popupNumber">{String(index + 1).padStart(2, '0')} / {count} · {t(stop.region)}</span>
     <span className="sacred-map-popupTitle">{t(stop.name)}</span>
     <span className="sacred-map-popupText">{t(stop.summary)}</span>
@@ -85,6 +89,7 @@ function Popup({ index, view }) {
 }
 
 const homeView = { zoom: 1, x: 0, y: 0 }
+const boundaries = combineBoundaries(offlineAdministrativeBoundaries)
 function Stage({ player, select, view, setView }) {
   const { t } = useLang()
   const drag = useRef(null)
@@ -102,7 +107,7 @@ function Stage({ player, select, view, setView }) {
   }
   return <div className="sacred-map-stage" onPointerDown={begin} onPointerMove={pan} onLostPointerCapture={() => { drag.current = null }}>
     <div className="world" style={{ transform: 'translate(' + view.x + 'px,' + view.y + 'px) scale(' + view.zoom + ')', '--zoom': view.zoom }}>
-      <FlatMap player={player} select={select} />
+      <FlatMap player={player} select={select} boundaries={boundaries} zoom={view.zoom} />
     </div>
     <span className="sacred-map-credit">NASA EOSDIS GIBS / Blue Marble</span>
     <div className="zoom">
@@ -254,6 +259,7 @@ function Presentation() {
         </div>
         <div className="sacred-map-progress" aria-hidden="true">{MAP_STOPS.map((s, i) => <span key={s.slug} className={i <= player.index ? 'sacred-map-filled' : ''} />)}</div>
         <p className="sacred-map-disclaimer">{t(mapCopy.disclaimer)}</p>
+        <BoundaryCredits />
         <details className="sacred-map-destinations">
           <summary>{t(mapCopy.all)} ({count})</summary>
           <ol>{MAP_STOPS.map((s, i) => <li key={s.slug}>
