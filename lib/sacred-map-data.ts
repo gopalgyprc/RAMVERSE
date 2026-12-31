@@ -109,7 +109,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/ayodhya.webp"
   },
   {
     "slug": "tamsa-ghat",
@@ -207,7 +207,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/tamsa-ghat.webp"
   },
   {
     "slug": "shringverpur",
@@ -291,7 +291,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/shringaverpur.webp"
   },
   {
     "slug": "prayagraj",
@@ -388,7 +388,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/prayagraj.webp"
   },
   {
     "slug": "chitrakoot",
@@ -485,7 +485,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/chitrakoot.webp"
   },
   {
     "slug": "ramtek",
@@ -582,7 +582,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/ramtek.webp"
   },
   {
     "slug": "raveri",
@@ -679,7 +679,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/raveri.webp"
   },
   {
     "slug": "lonar",
@@ -776,7 +776,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/lonar.webp"
   },
   {
     "slug": "panchavati",
@@ -873,7 +873,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/panchavati.webp"
   },
   {
     "slug": "mumbai",
@@ -957,7 +957,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/mumbai.webp"
   },
   {
     "slug": "barshi",
@@ -1041,7 +1041,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/barshi.webp"
   },
   {
     "slug": "tuljapur",
@@ -1140,7 +1140,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/tuljapur.webp"
   },
   {
     "slug": "sureban",
@@ -1237,7 +1237,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/sureban.webp"
   },
   {
     "slug": "ayomukhi-gufa",
@@ -1334,7 +1334,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/ayomukhi.webp"
   },
   {
     "slug": "kishkindha",
@@ -1431,7 +1431,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/kishkindha.webp"
   },
   {
     "slug": "chitradurga",
@@ -1530,7 +1530,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/chitradurga.webp"
   },
   {
     "slug": "banavara",
@@ -1627,7 +1627,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/banavara.webp"
   },
   {
     "slug": "ramanathapura",
@@ -1724,7 +1724,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/ramanathapura.webp"
   },
   {
     "slug": "chunchanakatte",
@@ -1822,7 +1822,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/chunchanakatte.webp"
   },
   {
     "slug": "tiruchirappalli",
@@ -1919,7 +1919,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/tiruchirappalli.webp"
   },
   {
     "slug": "kodiyakkarai",
@@ -2016,7 +2016,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/kodiyakkarai.webp"
   },
   {
     "slug": "uppur",
@@ -2114,7 +2114,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/uppur.webp"
   },
   {
     "slug": "devipattinam",
@@ -2212,7 +2212,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/devipattinam.webp"
   },
   {
     "slug": "thiruppullani",
@@ -2309,7 +2309,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/thiruppullani.webp"
   },
   {
     "slug": "sethukarai",
@@ -2407,7 +2407,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/sethukarai.webp"
   },
   {
     "slug": "rameshwaram",
@@ -2504,7 +2504,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/rameswaram.webp"
   },
   {
     "slug": "dhanushkodi",
@@ -2601,7 +2601,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/dhanushkodi.webp"
   },
   {
     "slug": "talaimannar",
@@ -2699,7 +2699,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/talaimannar.webp"
   },
   {
     "slug": "mannar",
@@ -2796,7 +2796,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/thiruketheeswaram.webp"
   },
   {
     "slug": "chilaw",
@@ -2893,7 +2893,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/munneswaram.webp"
   },
   {
     "slug": "manavari",
@@ -2977,7 +2977,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/manavari.webp"
   },
   {
     "slug": "trincomalee",
@@ -3074,7 +3074,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/koneswaram.webp"
   },
   {
     "slug": "divurumpola",
@@ -3172,7 +3172,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/divurumpola.webp"
   },
   {
     "slug": "dunuwila",
@@ -3271,7 +3271,7 @@ export const MAP_STOPS: MapStop[] = [
         }
       }
     ],
-    "image": ""
+    "image": "/images/map/destination-illustrations/dunuwila.webp"
   }
 ]
 export const READ_MS = 8000

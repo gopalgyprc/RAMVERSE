@@ -219,9 +219,14 @@
 .sacred-map-experience.maplibregl-pseudo-fullscreen .sacred-map-stage {
   height: max(360px, calc(100dvh - 110px));
 }
+.sacred-map-popupIllustration {
+  flex: none;
+  margin: 0;
+  text-align: center;
+}
+.sacred-map-detailIllustration { margin: 0; }
 .sacred-map-photo {
   position: relative;
-  flex: none;
   width: 100%;
   aspect-ratio: 16 / 9;
   display: grid;
@@ -230,6 +235,12 @@
   border-radius: 7px;
   background: #262b24;
 }
+.sacred-map-photo picture { position: absolute; inset: 0; }
+.sacred-map-photo img { object-fit: cover; object-position: center; }
+.sacred-map-detailIllustration .sacred-map-photo { border-radius: 0; }
+.sacred-map-detailIllustration img { object-fit: contain; }
+.sacred-map-illustrationCaption { color: #d6c19d; font-size: 11px; line-height: 1.35; padding-top: 4px; }
+.sacred-map-detailIllustration .sacred-map-illustrationCaption { padding: 7px 14px; }
 .sacred-map-popupText {
   display: -webkit-box;
   -webkit-box-orient: vertical;

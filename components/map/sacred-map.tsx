@@ -9,10 +9,11 @@ import { useLang } from '@/components/language-provider'
 import { MAP_STOPS, MAP_TILE_URL, MAP_ATTRIBUTION, OVERVIEW_BOUNDS, READ_MS, MOVE_MS, mapCopy, mapStopIndex, mapStopHref, locationLabel } from '@/lib/sacred-map-data'
 import { initialPlayer, reducePlayer, type Player, type Action } from '@/lib/sacred-map-player'
 import { loadAdministrativeBoundaries, type AdministrativeData } from '@/lib/administrative-boundaries'
+import { popupImageSources } from '@/lib/sacred-map-image'
 import { BoundaryCredits } from './boundary-credits'
 import { addAdministrativeLayers, updateAdministrativeMarkerClearance } from './interactive-boundaries'
 import { FlatMap } from './flat-map'
-import { StopPhoto } from './stop-photo'
+import { StopIllustration } from './stop-illustration'
 import { revealLeg, windingLeg } from './winding-trail'
 
 type LngLat = [number, number]
@@ -86,12 +87,15 @@ export function SacredMap() {
   }, [usable, boundaryData, lastMarker])
 
   useEffect(() => {
-    const src = MAP_STOPS[(player.index + 1) % COUNT].image.trim()
-    if (!src) return
-    const next = new Image()
-    next.fetchPriority = 'low'
-    next.src = src
-  }, [player.index])
+    const nextStop = MAP_STOPS[(player.index + 1) % COUNT]
+    for (const [destination, priority] of [[stop, 'high'], [nextStop, 'low']] as const) {
+      const image = new Image()
+      const { sizes, srcSet } = popupImageSources(destination.slug)
+      image.fetchPriority = priority
+      image.sizes = sizes
+      image.srcset = srcSet
+    }
+  }, [player.index, stop])
 
   useEffect(() => {
     let disposed = false
@@ -301,7 +305,7 @@ export function SacredMap() {
       onClick={() => dispatch({ type: 'pause' })}
       className="sacred-map-popupLink"
     >
-      <StopPhoto key={stop.slug} stop={stop}/>
+      <StopIllustration key={stop.slug} stop={stop} responsive />
       <span className={'sacred-map-popupTitle ' + titleFont}>{t(stop.name)}</span>
       <span className="sacred-map-popupNumber">{String(player.index + 1).padStart(2, '0')} / {COUNT} · {t(stop.region)}</span>
       <span className={'sacred-map-popupText ' + bodyFont}>{t(stop.summary)}</span>

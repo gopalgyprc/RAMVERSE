@@ -1,5 +1,5 @@
 'use client'
-import { StopPhoto } from './stop-photo'
+import { StopIllustration } from './stop-illustration'
 import Link from 'next/link'
 import { ArrowLeft, ArrowRight, ExternalLink, Landmark } from 'lucide-react'
 import { useLang } from '@/components/language-provider'
@@ -14,10 +14,9 @@ export function MapPlaceDetail({ index }: { index: number }) {
     <main className={`min-h-screen bg-background pb-20 pt-24 text-foreground ${font}`}>
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <Link href={`/map?stop=${stop.slug}`} className="mb-5 inline-flex items-center gap-2 text-sm font-semibold text-primary"><ArrowLeft size={17}/>{t(mapCopy.back)}</Link>
-        <div className="relative min-h-70 overflow-hidden rounded-2xl border border-primary/25 sm:min-h-95">
-          <StopPhoto key={stop.slug} stop={stop} detail/>
-          <div className="absolute inset-0 bg-linear-to-t from-black via-black/70 to-black/15"/>
-          <div className="relative flex min-h-70 flex-col justify-end p-6 sm:min-h-95 sm:p-9">
+        <div className="relative overflow-hidden rounded-2xl border border-primary/25 bg-[#141a16]">
+          <StopIllustration key={stop.slug} stop={stop} detail />
+          <div className="flex flex-col justify-end p-4 sm:absolute sm:inset-x-0 sm:top-0 sm:aspect-video sm:bg-linear-to-t sm:from-black/90 sm:via-black/35 sm:to-transparent sm:p-9">
             <p className="text-sm text-amber-200">{index + 1} / {MAP_STOPS.length} · {t(stop.region)}</p>
             <h1 className="mt-2 text-3xl font-bold text-white sm:text-5xl">{t(stop.name)}</h1>
             <p className="mt-2 text-sm text-amber-100">{t(locationLabel(stop))}</p>

@@ -5,6 +5,7 @@ import { FlatMap } from '../components/map/flat-map'
 import { BoundaryCredits } from '../components/map/boundary-credits'
 import { combineBoundaries } from '../lib/administrative-boundaries'
 import { MapPlaceDetail } from '../components/map/map-place-detail'
+import { StopIllustration } from '../components/map/stop-illustration'
 import { initialPlayer, reducePlayer } from '../lib/sacred-map-player'
 import { MAP_STOPS, MOVE_MS, READ_MS, mapCopy, mapStopIndex, locationLabel } from '../lib/sacred-map-data'
 import { Language, useLang } from './browser'
@@ -78,6 +79,7 @@ function Popup({ index, view }) {
     return () => observer.disconnect()
   }, [index, view, t])
   return <a ref={ref} className="sacred-map-popupLink" href={'#place/' + stop.slug} aria-label={t(stop.name) + ' — ' + t(mapCopy.explore)}>
+    <StopIllustration key={stop.slug} stop={stop} />
     <span className="sacred-map-popupNumber">{String(index + 1).padStart(2, '0')} / {count} · {t(stop.region)}</span>
     <span className="sacred-map-popupTitle">{t(stop.name)}</span>
     <span className="sacred-map-popupText">{t(stop.summary)}</span>
