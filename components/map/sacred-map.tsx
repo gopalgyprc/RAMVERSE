@@ -1,12 +1,16 @@
 'use client'
 
-import { useEffect, useReducer, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useReducer, useRef, useState } from 'react'
 import Link from 'next/link'
+import { useSearchParams } from 'next/navigation'
 import { ArrowLeft, ArrowRight, Pause, Play, RotateCcw } from 'lucide-react'
 import type { Map as LibreMap, Marker, GeoJSONSource, StyleSpecification } from 'maplibre-gl'
 import { useLang } from '@/components/language-provider'
 import { MAP_STOPS, MAP_TILE_URL, MAP_ATTRIBUTION, OVERVIEW_BOUNDS, READ_MS, MOVE_MS, mapCopy, mapStopIndex, mapStopHref, locationLabel } from '@/lib/sacred-map-data'
 import { initialPlayer, reducePlayer, type Player, type Action } from '@/lib/sacred-map-player'
+import { loadAdministrativeBoundaries, type AdministrativeData } from '@/lib/administrative-boundaries'
+import { BoundaryCredits } from './boundary-credits'
+import { addAdministrativeLayers, updateAdministrativeMarkerClearance } from './interactive-boundaries'
 import { FlatMap } from './flat-map'
 import { StopPhoto } from './stop-photo'
 import { revealLeg, windingLeg } from './winding-trail'
@@ -14,7 +18,6 @@ import { revealLeg, windingLeg } from './winding-trail'
 type LngLat = [number, number]
 const COUNT = MAP_STOPS.length
 const legs = MAP_STOPS.map((stop, i) => i === 0 ? [stop.center] : windingLeg(MAP_STOPS[i - 1].center, stop.center, i))
-const RETURN_KEY = 'ramverse-map-return'
 const reducer = (state: Player, action: Action) => reducePlayer(state, action, COUNT)
 const lineData = (coordinates: LngLat[]) => ({
   type: 'FeatureCollection' as const,
@@ -36,10 +39,12 @@ const basemap: StyleSpecification = {
     { id: 'trail-core', type: 'line', source: 'trail', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#ffd34d', 'line-width': 3.5 } },
   ],
 }
-export function SacredMap({ initialSlug }: { initialSlug?: string }) {
+export function SacredMap() {
   const { t, lang } = useLang()
-  const [player, dispatch] = useReducer(reducer, mapStopIndex(initialSlug), initialPlayer)
+  const searchParams = useSearchParams()
+  const [player, dispatch] = useReducer(reducer, mapStopIndex(searchParams.get('stop') ?? undefined), initialPlayer)
   const [renderer, setRenderer] = useState<'loading' | 'interactive' | 'flat'>('loading')
+  const [boundaryData, setBoundaryData] = useState<AdministrativeData>()
   const ready = renderer !== 'loading'
   const usable = renderer === 'interactive'
   const flat = renderer === 'flat'
@@ -51,6 +56,34 @@ export function SacredMap({ initialSlug }: { initialSlug?: string }) {
   const stop = MAP_STOPS[player.index]
   const titleFont = lang === 'en' ? 'font-serif' : 'font-deva'
   const bodyFont = lang === 'en' ? 'font-sans' : 'font-deva'
+  const lastMarker = player.phase === 'travel' ? player.index - 1 : player.index
+
+  useLayoutEffect(() => {
+    if (!ready) return
+    const url = new URL(window.location.href)
+    if (url.searchParams.get('stop') === stop.slug) return
+    url.searchParams.set('stop', stop.slug)
+    window.history.replaceState(null, '', url)
+  }, [ready, stop.slug])
+
+  useEffect(() => {
+    if (!ready) return
+    let active = true
+    void loadAdministrativeBoundaries().then(data => {
+      if (active) setBoundaryData(data)
+    }).catch(error => console.warn('Administrative boundary overlay unavailable', error))
+    return () => { active = false }
+  }, [ready])
+
+  useEffect(() => {
+    if (usable && map.current && boundaryData) addAdministrativeLayers(map.current, boundaryData)
+  }, [usable, boundaryData])
+
+  useEffect(() => {
+    if (usable && map.current && boundaryData) {
+      updateAdministrativeMarkerClearance(map.current, lastMarker)
+    }
+  }, [usable, boundaryData, lastMarker])
 
   useEffect(() => {
     const src = MAP_STOPS[(player.index + 1) % COUNT].image.trim()
@@ -59,18 +92,6 @@ export function SacredMap({ initialSlug }: { initialSlug?: string }) {
     next.fetchPriority = 'low'
     next.src = src
   }, [player.index])
-
-  useEffect(() => {
-    try {
-      const saved = sessionStorage.getItem(RETURN_KEY)
-      sessionStorage.removeItem(RETURN_KEY)
-      const i = mapStopIndex(saved ?? undefined)
-      if (i >= 0) {
-        dispatch({ type: 'pause' })
-        dispatch({ type: 'select', index: i })
-      }
-    } catch { /* browser storage may be disabled */ }
-  }, [initialSlug])
 
   useEffect(() => {
     let disposed = false
@@ -211,8 +232,7 @@ export function SacredMap({ initialSlug }: { initialSlug?: string }) {
     const ml = api.current
     const current = map.current
     const markers: Marker[] = []
-    const last = player.phase === 'travel' ? player.index - 1 : player.index
-    for (let i = 0; i <= last; i++) {
+    for (let i = 0; i <= lastMarker; i++) {
       const destination = MAP_STOPS[i]
       const element = document.createElement('button')
       element.type = 'button'
@@ -226,7 +246,7 @@ export function SacredMap({ initialSlug }: { initialSlug?: string }) {
       markers.push(marker)
     }
     return () => markers.forEach(marker => marker.remove())
-  }, [usable, player.phase, player.index, t])
+  }, [usable, lastMarker, player.index, t])
 
   // Keep the card next to the active marker, on the side with fewer earlier stops.
   useEffect(() => {
@@ -273,16 +293,12 @@ export function SacredMap({ initialSlug }: { initialSlug?: string }) {
     }
   }, [ready, usable, player.phase, player.index, t])
 
-  function remember(slug: string) {
-    dispatch({ type: 'pause' })
-    try { sessionStorage.setItem(RETURN_KEY, slug) } catch { /* URL return still works */ }
-  }
   const details = (
     <Link
       ref={popup}
       href={mapStopHref(stop.slug)}
       aria-label={t(stop.name) + ' — ' + t(mapCopy.explore)}
-      onClick={() => remember(stop.slug)}
+      onClick={() => dispatch({ type: 'pause' })}
       className="sacred-map-popupLink"
     >
       <StopPhoto key={stop.slug} stop={stop}/>
@@ -297,7 +313,7 @@ export function SacredMap({ initialSlug }: { initialSlug?: string }) {
       <div className="sacred-map-stage">
         <div ref={canvas} className="sacred-map-mapCanvas" hidden={flat} aria-label={t(mapCopy.subtitle)} />
         {flat && <>
-          <FlatMap player={player} select={index => dispatch({ type: 'select', index })} />
+          <FlatMap player={player} select={index => dispatch({ type: 'select', index })} boundaries={boundaryData} />
           <span className="sacred-map-flatLabel" role="status">{t(mapCopy.fallback)}</span>
         </>}
         {!ready && <div className="sacred-map-stageMessage" role="status">{t(mapCopy.loading)}</div>}
@@ -320,13 +336,14 @@ export function SacredMap({ initialSlug }: { initialSlug?: string }) {
       </div>
       <div className="sacred-map-progress" aria-hidden="true">{MAP_STOPS.map((s, i) => <span key={s.slug} className={i <= player.index ? 'sacred-map-filled' : ''}/>)}</div>
       <p className="sacred-map-disclaimer">{t(mapCopy.disclaimer)}</p>
+      {boundaryData && <BoundaryCredits />}
       <details className="sacred-map-destinations">
         <summary>{t(mapCopy.all)} ({COUNT})</summary>
         <ol>{MAP_STOPS.map((destination, i) => <li key={destination.slug}>
           <button disabled={!ready} className="sacred-map-stopButton" aria-current={i === player.index ? 'step' : undefined} onClick={() => dispatch({ type: 'select', index: i })}>
             <span>{String(i + 1).padStart(2, '0')}</span><span>{t(destination.name)}</span>
           </button>
-          <Link href={mapStopHref(destination.slug)} onClick={() => remember(destination.slug)} className="sacred-map-detailsLink" aria-label={t(destination.name) + ' — ' + t(mapCopy.explore)}><ArrowRight size={16}/></Link>
+          <Link href={mapStopHref(destination.slug)} onClick={() => dispatch({ type: 'pause' })} className="sacred-map-detailsLink" aria-label={t(destination.name) + ' — ' + t(mapCopy.explore)}><ArrowRight size={16}/></Link>
         </li>)}</ol>
       </details>
     </section>

@@ -1,6 +1,12 @@
 export type MapText = { en: string; hi: string; sa: string }
 export type MapSource = { label: string; url: string }
-export type MapAttraction = { name: MapText; url: string }
+export type MapAttraction = {
+  name: MapText; url: string;
+  verification?: {
+    linkType: 'published_detail' | 'published_guide_section' | 'mapped_place';
+    sourceUrl: string; checkedOn: string; visitScope?: 'regional_excursion';
+  };
+}
 export type MapStop = {
   slug: string; name: MapText; region: MapText; center: [number, number];
   zoom: number; kind: 'city' | 'tradition' | 'region'; summary: MapText;
@@ -43,7 +49,12 @@ export const MAP_STOPS: MapStop[] = [
           "hi": "कनक भवन",
           "sa": "कनकभवनम्"
         },
-        "url": "https://ayodhya.nic.in/tourist-place/kanak-bhawan/"
+        "url": "https://ayodhya.nic.in/tourist-place/kanak-bhawan/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://ayodhya.nic.in/tourist-place/kanak-bhawan/",
+          "checkedOn": "2026-12-31"
+        }
       },
       {
         "name": {
@@ -51,15 +62,51 @@ export const MAP_STOPS: MapStop[] = [
           "hi": "हनुमान गढ़ी",
           "sa": "हनुमान्गढी"
         },
-        "url": "https://ayodhya.nic.in/tourist-place/hanuman-garhi/"
+        "url": "https://ayodhya.nic.in/tourist-place/hanuman-garhi/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://ayodhya.nic.in/tourist-place/hanuman-garhi/",
+          "checkedOn": "2026-12-31"
+        }
       },
       {
         "name": {
-          "en": "Ram Janmabhoomi",
-          "hi": "राम जन्मभूमि",
-          "sa": "रामजन्मभूमिः"
+          "en": "Shri Ram Janmabhoomi Mandir",
+          "hi": "श्री राम जन्मभूमि मंदिर",
+          "sa": "श्रीरामजन्मभूमिमन्दिरम्"
         },
-        "url": "https://ayodhya.nic.in/gallery/sri-ram-janm-bhumi-mandir/"
+        "url": "https://www.pib.gov.in/FeaturesDeatils.aspx?ModuleId=2&NoteId=156167&lang=2&reg=48",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.pib.gov.in/FeaturesDeatils.aspx?ModuleId=2&NoteId=156167&lang=2&reg=48",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Nageshwar Nath Temple",
+          "hi": "नागेश्वरनाथ मंदिर",
+          "sa": "नागेश्वरनाथमन्दिरम्"
+        },
+        "url": "https://ayodhya.nic.in/tourist-place/nageshwar-nath-temple/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://ayodhya.nic.in/tourist-place/nageshwar-nath-temple/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Ram Ki Paidi",
+          "hi": "राम की पैड़ी",
+          "sa": "रामस्य सोपानघट्टः"
+        },
+        "url": "https://ayodhya.nic.in/tourist-place/ram-ki-paidi/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://ayodhya.nic.in/tourist-place/ram-ki-paidi/",
+          "checkedOn": "2026-12-31"
+        }
       }
     ],
     "image": ""
@@ -92,7 +139,74 @@ export const MAP_STOPS: MapStop[] = [
       "label": "ayodhya-dham.in",
       "url": "https://www.ayodhya-dham.in/home/attractionDetail?id=24"
     },
-    "attractions": [],
+    "attractions": [
+      {
+        "name": {
+          "en": "Ram Janki Mandir, Gaura Ghat",
+          "hi": "राम जानकी मंदिर, गौरा घाट",
+          "sa": "रामजानकीमन्दिरम्, गौराघट्टः"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Ram%20Janki%20Mandir%20%28%20Gauraghat%29%2C%20J5XP%2B78H%2C%20Bikapur%2C%20Uttar%20Pradesh%20224204%2C%20India&query_place_id=ChIJZTMCVQALmjkRCJVMXafPpOA",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Ram%20Janki%20Mandir%20%28%20Gauraghat%29%2C%20J5XP%2B78H%2C%20Bikapur%2C%20Uttar%20Pradesh%20224204%2C%20India&query_place_id=ChIJZTMCVQALmjkRCJVMXafPpOA",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Hanuman Mandir, Gaura Ghat",
+          "hi": "हनुमान मंदिर, गौरा घाट",
+          "sa": "हनुमन्मन्दिरम्, गौराघट्टः"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Hanuman%20Mandir%2C%20J5WV%2BJCP%2C%20Unnamed%20Road%2C%20Gaura%20Ghat%2C%20Uttar%20Pradesh%20224204%2C%20India&query_place_id=ChIJk3gb20ULmjkRXZ4iAE_LXCU",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Hanuman%20Mandir%2C%20J5WV%2BJCP%2C%20Unnamed%20Road%2C%20Gaura%20Ghat%2C%20Uttar%20Pradesh%20224204%2C%20India&query_place_id=ChIJk3gb20ULmjkRXZ4iAE_LXCU",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Bharat Kund, Nandigram",
+          "hi": "भरत कुंड, नंदीग्राम",
+          "sa": "भरतकुण्डम्, नन्दिग्रामः"
+        },
+        "url": "https://www.ayodhya-dham.in/home/attractionDetail?id=23",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.ayodhya-dham.in/home/attractionDetail?id=23",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Surya Kund, Darshan Nagar",
+          "hi": "सूर्य कुंड, दर्शन नगर",
+          "sa": "सूर्यकुण्डम्, दर्शननगरम्"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Surya%20Kund%2C%20Harlalka%20Rd%2C%20Darshan%20Nagar%2C%20Ayodhya%2C%20Shanawa%2C%20Uttar%20Pradesh%20224135%2C%20India&query_place_id=ChIJw8isuB4ImjkR6EqHAAgKffU",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Surya%20Kund%2C%20Harlalka%20Rd%2C%20Darshan%20Nagar%2C%20Ayodhya%2C%20Shanawa%2C%20Uttar%20Pradesh%20224135%2C%20India&query_place_id=ChIJw8isuB4ImjkR6EqHAAgKffU",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Guptar Ghat, Ayodhya (regional excursion)",
+          "hi": "गुप्तार घाट, अयोध्या (क्षेत्रीय भ्रमण)",
+          "sa": "गुप्तारघट्टः, अयोध्या (प्रादेशिकभ्रमणम्)"
+        },
+        "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/ayodhya/guptar-ghat",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.incredibleindia.gov.in/en/uttar-pradesh/ayodhya/guptar-ghat",
+          "checkedOn": "2026-12-31",
+          "visitScope": "regional_excursion"
+        }
+      }
+    ],
     "image": ""
   },
   {
@@ -126,11 +240,55 @@ export const MAP_STOPS: MapStop[] = [
     "attractions": [
       {
         "name": {
-          "en": "Shringaverpur sacred riverfront",
-          "hi": "शृंगवेरपुर का पावन गंगा तट",
-          "sa": "शृङ्गवेरपुरस्य गङ्गातटः"
+          "en": "Shringi Rishi Ashram, Shringverpur Dham",
+          "hi": "शृंगी ऋषि आश्रम, शृंगवेरपुर धाम",
+          "sa": "शृङ्गिऋष्याश्रमः, शृङ्गवेरपुरम्"
         },
-        "url": "https://www.incredibleindia.gov.in/en/uttar-pradesh/prayagraj/shringverpur"
+        "url": "https://www.google.com/maps/search/?api=1&query=Shringverpur%20Dham%2C%20Shri%20Shringi%20Rishi%20Ashram%2C%20Shringverpur%2C%20Uttar%20Pradesh%20229411%2C%20India&query_place_id=ChIJs3RGWOHRmjkRBKME70nEE_U",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.incredibleindia.gov.in/en/uttar-pradesh/prayagraj/shringverpur",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Nishadraj Memorial Park and statue",
+          "hi": "निषादराज स्मृति उद्यान और प्रतिमा",
+          "sa": "निषादराजस्मृत्युद्यानं प्रतिमा च"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Nishadraj%20Ramji%20Statue%2C%20Park%2C%20Buripur%20Ramnager%2C%20Kachhar%2C%20Buripur%20Ramnager%20Kachhar%2C%20Uttar%20Pradesh%20229411%2C%20India&query_place_id=ChIJWbFk7YPRmjkRC_bANY6PGsc",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://cdn.s3waas.gov.in/s3cd00692c3bfe59267d5ecfac5310286c/uploads/2026/03/17727753489235.pdf#page=17",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Shri Ram Ghat, Shringverpur",
+          "hi": "श्रीराम घाट, शृंगवेरपुर",
+          "sa": "श्रीरामघट्टः, शृङ्गवेरपुरम्"
+        },
+        "url": "https://www.voiceofvillage.com/temples/uttar-pradesh/prayagraj/shri-ram-ghat-shringverpur-56547",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.voiceofvillage.com/temples/uttar-pradesh/prayagraj/shri-ram-ghat-shringverpur-56547",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Shringverpur archaeological water tanks",
+          "hi": "शृंगवेरपुर पुरातात्त्विक जलाशय",
+          "sa": "शृङ्गवेरपुरस्य पुरातत्त्वजलाशयाः"
+        },
+        "url": "https://cdn.s3waas.gov.in/s3cd00692c3bfe59267d5ecfac5310286c/uploads/2026/03/17727753489235.pdf#page=18",
+        "verification": {
+          "linkType": "published_guide_section",
+          "sourceUrl": "https://cdn.s3waas.gov.in/s3cd00692c3bfe59267d5ecfac5310286c/uploads/2026/03/17727753489235.pdf#page=18",
+          "checkedOn": "2026-12-31"
+        }
       }
     ],
     "image": ""
@@ -170,23 +328,64 @@ export const MAP_STOPS: MapStop[] = [
           "hi": "त्रिवेणी संगम",
           "sa": "त्रिवेणीसङ्गमः"
         },
-        "url": "https://www.google.com/maps/search/?api=1&query=Triveni%20Sangam%2C%20Prayagraj%2C%20India"
+        "url": "https://www.google.com/maps/search/?api=1&query=Shri%20Ganga%20Yamuna%20Saraswati%20Sangam%2C%20Prayagraj%2C%20CVGP%2B9VF%2C%20Sangam%20Marg%2C%20Near%20Sangam%20Ghat%2C%20Daraganj%2C%20Prayagraj%2C%20Uttar%20Pradesh%20211006%2C%20India&query_place_id=ChIJaeNiTrJKhTkRZ4ieEGu4JpY",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.incredibleindia.gov.in/en/uttar-pradesh/prayagraj",
+          "checkedOn": "2026-12-31"
+        }
       },
       {
         "name": {
-          "en": "Bharadwaj Ashram (Colonelganj)",
-          "hi": "भारद्वाज आश्रम (कर्नलगंज)",
-          "sa": "भरद्वाजाश्रमः (कर्नलगञ्ज्)"
+          "en": "Maharishi Bharadwaj Ashram, Colonelganj",
+          "hi": "महर्षि भरद्वाज आश्रम, कर्नलगंज",
+          "sa": "महर्षिभरद्वाजाश्रमः, कर्नलगञ्जः"
         },
-        "url": "https://www.google.com/maps/search/?api=1&query=Bharadwaj%20Ashram%20(Colonelganj)%2C%20Prayagraj%2C%20India"
+        "url": "https://www.mandirmaps.com/in/uttar-pradesh/prayagraj/p-76304277-188/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.mandirmaps.com/in/uttar-pradesh/prayagraj/p-76304277-188/",
+          "checkedOn": "2026-12-31"
+        }
       },
       {
         "name": {
-          "en": "Sankat Mochan Hanuman Temple (Daraganj)",
-          "hi": "संकटमोचन हनुमान मंदिर (दारागंज)",
-          "sa": "सङ्कटमोचनहनुमन्मन्दिरम् (दारागञ्ज्)"
+          "en": "Bade Hanuman Temple, Sangam",
+          "hi": "बड़े हनुमान मंदिर, संगम",
+          "sa": "बृहद्धनुमन्मन्दिरम्, सङ्गमः"
         },
-        "url": "https://www.google.com/maps/search/?api=1&query=Sankat%20Mochan%20Hanuman%20Temple%20(Daraganj)%2C%20Prayagraj%2C%20India"
+        "url": "https://cdn.s3waas.gov.in/s3cd00692c3bfe59267d5ecfac5310286c/uploads/2023/12/2023120575.pdf#page=2",
+        "verification": {
+          "linkType": "published_guide_section",
+          "sourceUrl": "https://cdn.s3waas.gov.in/s3cd00692c3bfe59267d5ecfac5310286c/uploads/2023/12/2023120575.pdf#page=2",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Anand Bhawan",
+          "hi": "आनंद भवन",
+          "sa": "आनन्दभवनम्"
+        },
+        "url": "https://prayagraj.nic.in/tourist-place/anand-bhawan/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://prayagraj.nic.in/tourist-place/anand-bhawan/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Khusro Bagh",
+          "hi": "खुसरो बाग",
+          "sa": "खुसरोद्यानम्"
+        },
+        "url": "https://prayagraj.nic.in/tourist-place/khusro-bagh/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://prayagraj.nic.in/tourist-place/khusro-bagh/",
+          "checkedOn": "2026-12-31"
+        }
       }
     ],
     "image": ""
@@ -222,19 +421,29 @@ export const MAP_STOPS: MapStop[] = [
     "attractions": [
       {
         "name": {
-          "en": "Kamadgiri",
-          "hi": "कामदगिरि",
-          "sa": "कामदगिरिः"
+          "en": "Kamadgiri / Kamtanath Temple",
+          "hi": "कामदगिरि / कामतानाथ मंदिर",
+          "sa": "कामदगिरिः / कामतानाथमन्दिरम्"
         },
-        "url": "https://www.google.com/maps/search/?api=1&query=Kamadgiri%2C%20Chitrakoot%2C%20India"
+        "url": "https://chitrakoot.nic.in/tourist-place/kamtanath/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://chitrakoot.nic.in/tourist-place/kamtanath/",
+          "checkedOn": "2026-12-31"
+        }
       },
       {
         "name": {
-          "en": "Ramghat",
-          "hi": "रामघाट",
-          "sa": "रामघट्टः"
+          "en": "Ram Ghat, Chitrakoot",
+          "hi": "रामघाट, चित्रकूट",
+          "sa": "रामघट्टः, चित्रकूटम्"
         },
-        "url": "https://www.google.com/maps/search/?api=1&query=Ramghat%2C%20Chitrakoot%2C%20India"
+        "url": "https://chitrakoot.nic.in/places-of-interest/#:~:text=RAM%20GHAT",
+        "verification": {
+          "linkType": "published_guide_section",
+          "sourceUrl": "https://chitrakoot.nic.in/places-of-interest/",
+          "checkedOn": "2026-12-31"
+        }
       },
       {
         "name": {
@@ -242,23 +451,38 @@ export const MAP_STOPS: MapStop[] = [
           "hi": "भरत मिलाप मंदिर",
           "sa": "भरतमिलापमन्दिरम्"
         },
-        "url": "https://chitrakoot.nic.in/chitrakoot_tourism-2/"
+        "url": "https://chitrakoot.nic.in/places-of-interest/#:~:text=BHARAT%20MILAP%20TEMPLE",
+        "verification": {
+          "linkType": "published_guide_section",
+          "sourceUrl": "https://chitrakoot.nic.in/places-of-interest/",
+          "checkedOn": "2026-12-31"
+        }
       },
       {
         "name": {
           "en": "Sati Anasuya Ashram",
-          "hi": "सती अनसूया आश्रम",
-          "sa": "सती अनसूया आश्रमः"
+          "hi": "सती अनुसूया आश्रम",
+          "sa": "सतीअनसूयाश्रमः"
         },
-        "url": "https://chitrakoot.nic.in/tourist-place/sati-anasuya/"
+        "url": "https://chitrakoot.nic.in/tourist-place/sati-anasuya/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://chitrakoot.nic.in/tourist-place/sati-anasuya/",
+          "checkedOn": "2026-12-31"
+        }
       },
       {
         "name": {
-          "en": "Gupt Godavari",
-          "hi": "गुप्त गोदावरी",
-          "sa": "गुप्तगोदावरी"
+          "en": "Gupt Godavari Caves",
+          "hi": "गुप्त गोदावरी गुफाएँ",
+          "sa": "गुप्तगोदावरीगुहाः"
         },
-        "url": "https://chitrakoot.nic.in/tourist-place/gupt-godavari/"
+        "url": "https://chitrakoot.nic.in/tourist-place/gupt-godavari/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://chitrakoot.nic.in/tourist-place/gupt-godavari/",
+          "checkedOn": "2026-12-31"
+        }
       }
     ],
     "image": ""
@@ -291,7 +515,73 @@ export const MAP_STOPS: MapStop[] = [
       "label": "shriramstambh.com",
       "url": "https://www.shriramstambh.com/stambh-122/shrirammandir"
     },
-    "attractions": [],
+    "attractions": [
+      {
+        "name": {
+          "en": "Shri Ram Temple and Fort, Ramtek",
+          "hi": "श्रीराम मंदिर और दुर्ग, रामटेक",
+          "sa": "श्रीराममन्दिरं दुर्गश्च, रामटेकः"
+        },
+        "url": "https://maharashtratourism.gov.in/temple/ramtek-khindsi/#:~:text=Ramtek%20Fort%20Temple",
+        "verification": {
+          "linkType": "published_guide_section",
+          "sourceUrl": "https://maharashtratourism.gov.in/temple/ramtek-khindsi/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Khindsi Lake",
+          "hi": "खिंडसी झील",
+          "sa": "खिण्डसीसरः"
+        },
+        "url": "https://nagpur.gov.in/tourist-place/khindsi-lake/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://nagpur.gov.in/tourist-place/khindsi-lake/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Karpur Baoli",
+          "hi": "कर्पूर बावड़ी",
+          "sa": "कर्पूरवापी"
+        },
+        "url": "https://www.incredibleindia.gov.in/en/maharashtra/nagpur/karpur-baoli-ramtek",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.incredibleindia.gov.in/en/maharashtra/nagpur/karpur-baoli-ramtek",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Nagardhan Fort",
+          "hi": "नगरधन किला",
+          "sa": "नगरधनदुर्गम्"
+        },
+        "url": "https://maharashtratourism.gov.in/fort/nagardhan/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://maharashtratourism.gov.in/fort/nagardhan/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Sindoor Baoli",
+          "hi": "सिंदूर बावड़ी",
+          "sa": "सिन्दूरवापी"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Sindoor%20Baoli%20-%20Stepwell%2C%2098XM%2B5X2%2C%20opposite%20to%20Dattatraya%27s%20Temple%2C%20Ramtek%2C%20Maharashtra%20441106%2C%20India&query_place_id=ChIJc6Xn3Z_T1DsRtV3kuxxsHPw",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Sindoor%20Baoli%20-%20Stepwell%2C%2098XM%2B5X2%2C%20opposite%20to%20Dattatraya%27s%20Temple%2C%20Ramtek%2C%20Maharashtra%20441106%2C%20India&query_place_id=ChIJc6Xn3Z_T1DsRtV3kuxxsHPw",
+          "checkedOn": "2026-12-31"
+        }
+      }
+    ],
     "image": ""
   },
   {
@@ -322,7 +612,73 @@ export const MAP_STOPS: MapStop[] = [
       "label": "google.com",
       "url": "https://www.google.com/maps/place/Sita+Mata+Temple,+Raveri/@20.3936394,78.5254401,17z/data=!3m1!4b1!4m6!3m5!1s0x3bd39908dbb55a09:0x53e9165fa76efcb5!8m2!3d20.3936394!4d78.5254401!16s%2Fg%2F11byp62yk4"
     },
-    "attractions": [],
+    "attractions": [
+      {
+        "name": {
+          "en": "Sita Mata Temple, Raveri",
+          "hi": "सीता माता मंदिर, रावेरी",
+          "sa": "सीतामातृमन्दिरम्, रावेरी"
+        },
+        "url": "https://pilgrimdata.in/temple/sitamata-temple-raveri-ta-ralegaon-dist-yavatmal/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://pilgrimdata.in/temple/sitamata-temple-raveri-ta-ralegaon-dist-yavatmal/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Hanuman Mandir, Raveri",
+          "hi": "हनुमान मंदिर, रावेरी",
+          "sa": "हनुमन्मन्दिरम्, रावेरी"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Hanuman%20Mandir%20Raveri%2C%209GVF%2BGX7%2C%20Raver%2C%20Maharashtra%20445402%2C%20India&query_place_id=ChIJS_UGGCqZ0zsRT0IIUeUBzys",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://gunjan282.wordpress.com/2021/01/02/raveri-fortress-sita-mata-temple/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Raveri Fort (local ruins)",
+          "hi": "रावेरी किला (स्थानीय अवशेष)",
+          "sa": "रावेरीदुर्गः (स्थानीयावशेषाः)"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Raveri%20Fort%2C%209GVF%2BPQJ%2C%20Raver%2C%20Maharashtra%20445402%2C%20India&query_place_id=ChIJLWdUFtKZ0zsRQPShIpPMFfQ",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://gunjan282.wordpress.com/2021/01/02/raveri-fortress-sita-mata-temple/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Datta Mandir, Raveri",
+          "hi": "दत्त मंदिर, रावेरी",
+          "sa": "दत्तमन्दिरम्, रावेरी"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Datta%20Mandir%20raveri%2C%209GVF%2B6GH%2C%20Raver%2C%20Maharashtra%20445402%2C%20India&query_place_id=ChIJP-buLQCZ0zsREoLEEMolLfo",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Datta%20Mandir%20raveri%2C%209GVF%2B6GH%2C%20Raver%2C%20Maharashtra%20445402%2C%20India&query_place_id=ChIJP-buLQCZ0zsREoLEEMolLfo",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Ram Mandir, Ralegaon",
+          "hi": "राम मंदिर, रालेगांव",
+          "sa": "राममन्दिरम्, रालेग्रामः"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Ram%20Mandir%2C%20CGF9%2BVX9%2C%20Ralegaon%2C%20Maharashtra%20445402%2C%20India&query_place_id=ChIJ1Vp1GICZ0zsRi-SpuQv-jkE",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Ram%20Mandir%2C%20CGF9%2BVX9%2C%20Ralegaon%2C%20Maharashtra%20445402%2C%20India&query_place_id=ChIJ1Vp1GICZ0zsRi-SpuQv-jkE",
+          "checkedOn": "2026-12-31"
+        }
+      }
+    ],
     "image": ""
   },
   {
@@ -353,7 +709,73 @@ export const MAP_STOPS: MapStop[] = [
       "label": "trip.com",
       "url": "https://www.trip.com/travel-guide/attraction/buldhana/ramgaya-temple-lonar-141722587/"
     },
-    "attractions": [],
+    "attractions": [
+      {
+        "name": {
+          "en": "Lonar Crater Lake",
+          "hi": "लोणार क्रेटर झील",
+          "sa": "लोणारविवरसरः"
+        },
+        "url": "https://maharashtratourism.gov.in/nature/lonar-crater/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://maharashtratourism.gov.in/nature/lonar-crater/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Daitya Sudan Temple",
+          "hi": "दैत्य सूदन मंदिर",
+          "sa": "दैत्यसूदनमन्दिरम्"
+        },
+        "url": "https://indiacinehub.gov.in/location/lonar-crater-lake#:~:text=Daitya%20Sudan",
+        "verification": {
+          "linkType": "published_guide_section",
+          "sourceUrl": "https://indiacinehub.gov.in/location/lonar-crater-lake",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Dhar Tirth (Gomukh Temple)",
+          "hi": "धार तीर्थ (गोमुख मंदिर)",
+          "sa": "धारतीर्थम् (गोमुखमन्दिरम्)"
+        },
+        "url": "https://heritageuniversityofkerala.com/JournalPDF/Volume9/49.pdf#page=1",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://heritageuniversityofkerala.com/JournalPDF/Volume9/49.pdf#page=1",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Kamalja Devi Temple",
+          "hi": "कमलजा देवी मंदिर",
+          "sa": "कमलजादेवीमन्दिरम्"
+        },
+        "url": "https://pilgrimdata.in/temple/kamalja-devi-temple-lonar-tal-lonar-dist-buldana/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://pilgrimdata.in/temple/kamalja-devi-temple-lonar-tal-lonar-dist-buldana/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Motha Maruti Temple",
+          "hi": "मोठा मारुति मंदिर",
+          "sa": "मारुतिमन्दिरम् (मोठा)"
+        },
+        "url": "https://pilgrimdata.in/temple/big-maruti-temple-lonar-tal-lonar-dist-buldana/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://pilgrimdata.in/temple/big-maruti-temple-lonar-tal-lonar-dist-buldana/",
+          "checkedOn": "2026-12-31"
+        }
+      }
+    ],
     "image": ""
   },
   {
@@ -391,7 +813,12 @@ export const MAP_STOPS: MapStop[] = [
           "hi": "कालाराम मंदिर",
           "sa": "कालाराममन्दिरम्"
         },
-        "url": "https://www.google.com/maps/search/?api=1&query=Kalaram%20Mandir%2C%20Panchavati%2C%20Nashik%2C%20India"
+        "url": "https://maharashtratourism.gov.in/temple/kalaram/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://maharashtratourism.gov.in/temple/kalaram/",
+          "checkedOn": "2026-12-31"
+        }
       },
       {
         "name": {
@@ -399,7 +826,12 @@ export const MAP_STOPS: MapStop[] = [
           "hi": "सीता गुफा",
           "sa": "सीतागुहा"
         },
-        "url": "https://www.google.com/maps/search/?api=1&query=Sita%20Gufa%2C%20Panchavati%2C%20Nashik%2C%20India"
+        "url": "https://www.google.com/maps/search/?api=1&query=Sita%20Gufa%2C%20Sita%20Gufaa%20Rd%2C%20Panchavati%2C%20Nashik%2C%20Maharashtra%20422003%2C%20India&query_place_id=ChIJizKFmVPq3TsR-rsPkUiBIj4",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.incredibleindia.gov.in/en/maharashtra/nashik/panchvati",
+          "checkedOn": "2026-12-31"
+        }
       },
       {
         "name": {
@@ -407,7 +839,38 @@ export const MAP_STOPS: MapStop[] = [
           "hi": "तपोवन",
           "sa": "तपोवनम्"
         },
-        "url": "https://www.google.com/maps/search/?api=1&query=Tapovan%2C%20Panchavati%2C%20Nashik%2C%20India"
+        "url": "https://nashik.gov.in/en/tourism/places-of-interest/#:~:text=Tapovana",
+        "verification": {
+          "linkType": "published_guide_section",
+          "sourceUrl": "https://nashik.gov.in/en/tourism/places-of-interest/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Kapaleshwar Mahadev Temple",
+          "hi": "कपालेश्वर महादेव मंदिर",
+          "sa": "कपालेश्वरमहादेवमन्दिरम्"
+        },
+        "url": "https://nashik.gov.in/en/tourist-place/panchvati/#:~:text=Kapaleshwar%20temple",
+        "verification": {
+          "linkType": "published_guide_section",
+          "sourceUrl": "https://nashik.gov.in/en/tourist-place/panchvati/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Naroshankar Temple",
+          "hi": "नारोशंकर मंदिर",
+          "sa": "नारोशङ्करमन्दिरम्"
+        },
+        "url": "https://nashik.gov.in/en/tourist-place/panchvati/#:~:text=Naroshankar%20temple",
+        "verification": {
+          "linkType": "published_guide_section",
+          "sourceUrl": "https://nashik.gov.in/en/tourist-place/panchvati/",
+          "checkedOn": "2026-12-31"
+        }
       }
     ],
     "image": ""
@@ -440,7 +903,60 @@ export const MAP_STOPS: MapStop[] = [
       "label": "mapcarta.com",
       "url": "https://mapcarta.com/W38718204"
     },
-    "attractions": [],
+    "attractions": [
+      {
+        "name": {
+          "en": "Walkeshwar Temple",
+          "hi": "वालकेश्वर मंदिर",
+          "sa": "वालकेश्वरमन्दिरम्"
+        },
+        "url": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/D%20Ward/Heritage-Sites/Heritage-28.pdf#page=1",
+        "verification": {
+          "linkType": "published_guide_section",
+          "sourceUrl": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/D%20Ward/Heritage-Sites/Heritage-28.pdf#page=1",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Babulnath Temple",
+          "hi": "बाबुलनाथ मंदिर",
+          "sa": "बाबुलनाथमन्दिरम्"
+        },
+        "url": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/D%20Ward/Heritage-Sites/Heritage-33.pdf#page=1",
+        "verification": {
+          "linkType": "published_guide_section",
+          "sourceUrl": "https://portal.mcgm.gov.in/irj/go/km/docs/documents/D%20Ward/Heritage-Sites/Heritage-33.pdf#page=1",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Hanging Gardens",
+          "hi": "हैंगिंग गार्डन",
+          "sa": "हैङ्गिङ्गुद्यानम्"
+        },
+        "url": "https://www.incredibleindia.gov.in/en/maharashtra/mumbai/hanging-gardens",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.incredibleindia.gov.in/en/maharashtra/mumbai/hanging-gardens",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Kamala Nehru Park",
+          "hi": "कमला नेहरू पार्क",
+          "sa": "कमलानेहरूद्यानम्"
+        },
+        "url": "https://www.gpsmycity.com/attractions/kamala-nehru-park-23178.html",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.gpsmycity.com/attractions/kamala-nehru-park-23178.html",
+          "checkedOn": "2026-12-31"
+        }
+      }
+    ],
     "image": ""
   },
   {
@@ -471,7 +987,60 @@ export const MAP_STOPS: MapStop[] = [
       "label": "hundily.com",
       "url": "https://hundily.com/en/temples/ram-barshi"
     },
-    "attractions": [],
+    "attractions": [
+      {
+        "name": {
+          "en": "Shri Bhagwant Mandir, Barshi",
+          "hi": "श्री भगवंत मंदिर, बार्शी",
+          "sa": "श्रीभगवन्तमन्दिरम्, बार्शी"
+        },
+        "url": "https://solapur.gov.in/en/tourist-place/barshi/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://solapur.gov.in/en/tourist-place/barshi/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Uttareshwar Mahadev Temple",
+          "hi": "उत्तरेश्वर महादेव मंदिर",
+          "sa": "उत्तरेश्वरमहादेवमन्दिरम्"
+        },
+        "url": "https://pilgrimdata.in/temple/uttareshwar-mahadev-temple-barshi-city-tal-barshi-dist-solapur/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://pilgrimdata.in/temple/uttareshwar-mahadev-temple-barshi-city-tal-barshi-dist-solapur/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Bodhale Maharaj Samadhi Mandir, Dhamangaon",
+          "hi": "बोधले महाराज समाधि मंदिर, धामणगांव",
+          "sa": "बोधलेमहाराजसमाधिमन्दिरम्, धामणग्रामः"
+        },
+        "url": "https://pilgrimdata.in/temple/bodhale-maharaj-temple-dhamangaon-tal-barshi-dist-solapur/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://pilgrimdata.in/temple/bodhale-maharaj-temple-dhamangaon-tal-barshi-dist-solapur/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Laxmi-Sopan Garden, Barshi",
+          "hi": "लक्ष्मी-सोपान उद्यान, बार्शी",
+          "sa": "लक्ष्मीसोपानोद्यानम्, बार्शी"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Laxmi-Sopan%20Garden%20Barshi.%2C%20Jamgaon%20Rd%2C%20Sambhaji%20Nagar%2C%20Barshi%2C%20Maharashtra%20413401%2C%20India&query_place_id=ChIJPZrzV5xVxDsRFUjH6MMY9Lk",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Laxmi-Sopan%20Garden%20Barshi.%2C%20Jamgaon%20Rd%2C%20Sambhaji%20Nagar%2C%20Barshi%2C%20Maharashtra%20413401%2C%20India&query_place_id=ChIJPZrzV5xVxDsRFUjH6MMY9Lk",
+          "checkedOn": "2026-12-31"
+        }
+      }
+    ],
     "image": ""
   },
   {
@@ -502,7 +1071,75 @@ export const MAP_STOPS: MapStop[] = [
       "label": "en.wikipedia.org",
       "url": "https://en.wikipedia.org/wiki/Tulja_Bhavani_Temple"
     },
-    "attractions": [],
+    "attractions": [
+      {
+        "name": {
+          "en": "Tulja Bhavani Temple",
+          "hi": "तुलजा भवानी मंदिर",
+          "sa": "तुलजाभवानीमन्दिरम्"
+        },
+        "url": "https://zpdharashiv.maharashtra.gov.in/en/places-centres/tuljabhavani-mandir/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://zpdharashiv.maharashtra.gov.in/en/places-centres/tuljabhavani-mandir/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Ghatshila Temple",
+          "hi": "घाटशिला मंदिर",
+          "sa": "घाटशिलामन्दिरम्"
+        },
+        "url": "https://pilgrimdata.in/temple/ghatshil-temple-tuljapur-tal-tuljapur-dist-dharashiv/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://pilgrimdata.in/temple/ghatshil-temple-tuljapur-tal-tuljapur-dist-dharashiv/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Kallola Tirth",
+          "hi": "कल्लोल तीर्थ",
+          "sa": "कल्लोलतीर्थम्"
+        },
+        "url": "https://www.makemytrip.com/tripideas/attractions/kallola-tirth",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.makemytrip.com/tripideas/attractions/kallola-tirth",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Dharashiv Caves (regional excursion)",
+          "hi": "धाराशिव गुफाएँ (क्षेत्रीय भ्रमण)",
+          "sa": "धाराशिवगुहाः (प्रादेशिकभ्रमणम्)"
+        },
+        "url": "https://zpdharashiv.maharashtra.gov.in/en/places-centres/dharashiv-caves-dharashiv/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://zpdharashiv.maharashtra.gov.in/en/places-centres/dharashiv-caves-dharashiv/",
+          "checkedOn": "2026-12-31",
+          "visitScope": "regional_excursion"
+        }
+      },
+      {
+        "name": {
+          "en": "Naldurg Fort (regional excursion)",
+          "hi": "नलदुर्ग किला (क्षेत्रीय भ्रमण)",
+          "sa": "नलदुर्गम् (प्रादेशिकभ्रमणम्)"
+        },
+        "url": "https://osmanabad.gov.in/tourist-place/naldurg-fort-naldurg/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://osmanabad.gov.in/tourist-place/naldurg-fort-naldurg/",
+          "checkedOn": "2026-12-31",
+          "visitScope": "regional_excursion"
+        }
+      }
+    ],
     "image": ""
   },
   {
@@ -533,7 +1170,73 @@ export const MAP_STOPS: MapStop[] = [
       "label": "belagavitourism.com",
       "url": "https://www.belagavitourism.com/explore/shabari-kolla"
     },
-    "attractions": [],
+    "attractions": [
+      {
+        "name": {
+          "en": "Kabandha Ashram / Ayomukhi Gufa, Karadigudda",
+          "hi": "कबन्ध आश्रम / अयोमुखी गुफा, करडीगुड्डा",
+          "sa": "कबन्धाश्रमः / अयोमुखीगुहा, करडीगुड्डा"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Kaband%20Ashram%2FAyomukhi%20gufa%2C%20XC7C%2B64V%2C%20Unnamed%20Road%2C%20Ramdurg%2C%20Karadigudda%2C%20Karnataka%20591123%2C%20India&query_place_id=ChIJV9twc-qfuDsRlbcj-gDiJVU",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Kaband%20Ashram%2FAyomukhi%20gufa%2C%20XC7C%2B64V%2C%20Unnamed%20Road%2C%20Ramdurg%2C%20Karadigudda%2C%20Karnataka%20591123%2C%20India&query_place_id=ChIJV9twc-qfuDsRlbcj-gDiJVU",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Ramdurg Fort",
+          "hi": "रामदुर्ग किला",
+          "sa": "रामदुर्गम्"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Ramdurg%20Fort%2C%20W7XR%2B6QJ%2C%20Ramdurg%2C%20Karnataka%20591123%2C%20India&query_place_id=ChIJbyL97fahuDsR2V8XeJVNCXo",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Ramdurg%20Fort%2C%20W7XR%2B6QJ%2C%20Ramdurg%2C%20Karnataka%20591123%2C%20India&query_place_id=ChIJbyL97fahuDsR2V8XeJVNCXo",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Veerabhadreshwara Temple, Godachi",
+          "hi": "वीरभद्रेश्वर मंदिर, गोदाची",
+          "sa": "वीरभद्रेश्वरमन्दिरम्, गोदाची"
+        },
+        "url": "https://www.belagavitourism.com/explore/godachi",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.belagavitourism.com/explore/godachi",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Doddmallur Gudda / Ashokavana Shiva Statue",
+          "hi": "दोद्दमल्लूर गुड्डा / अशोकवन शिव प्रतिमा",
+          "sa": "दोद्दमल्लूरगुड्डा / अशोकवनशिवप्रतिमा"
+        },
+        "url": "https://www.belagavitourism.com/explore/doddmallur-gudda-ashokavana-shiva-statue",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.belagavitourism.com/explore/doddmallur-gudda-ashokavana-shiva-statue",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Torgal Fort",
+          "hi": "तोरगल किला",
+          "sa": "तोरगलदुर्गम्"
+        },
+        "url": "https://www.belagavitourism.com/explore/killathoragal",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.belagavitourism.com/explore/killathoragal",
+          "checkedOn": "2026-12-31"
+        }
+      }
+    ],
     "image": ""
   },
   {
@@ -564,7 +1267,73 @@ export const MAP_STOPS: MapStop[] = [
       "label": "ramyatra.com",
       "url": "https://www.ramyatra.com/Detail-Yatra/zqvg230rwjh/ayomukhi-gufa"
     },
-    "attractions": [],
+    "attractions": [
+      {
+        "name": {
+          "en": "Shabari Kolla Temple, Sureban",
+          "hi": "शबरी कोल्ला मंदिर, सुरेबान",
+          "sa": "शबरीकोल्लामन्दिरम्, सुरेबानम्"
+        },
+        "url": "https://www.belagavitourism.com/explore/shabari-kolla",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.belagavitourism.com/explore/shabari-kolla",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Ramdurg Fort",
+          "hi": "रामदुर्ग किला",
+          "sa": "रामदुर्गम्"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Ramdurg%20Fort%2C%20W7XR%2B6QJ%2C%20Ramdurg%2C%20Karnataka%20591123%2C%20India&query_place_id=ChIJbyL97fahuDsR2V8XeJVNCXo",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Ramdurg%20Fort%2C%20W7XR%2B6QJ%2C%20Ramdurg%2C%20Karnataka%20591123%2C%20India&query_place_id=ChIJbyL97fahuDsR2V8XeJVNCXo",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Veerabhadreshwara Temple, Godachi",
+          "hi": "वीरभद्रेश्वर मंदिर, गोदाची",
+          "sa": "वीरभद्रेश्वरमन्दिरम्, गोदाची"
+        },
+        "url": "https://www.belagavitourism.com/explore/godachi",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.belagavitourism.com/explore/godachi",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Doddmallur Gudda / Ashokavana Shiva Statue",
+          "hi": "दोद्दमल्लूर गुड्डा / अशोकवन शिव प्रतिमा",
+          "sa": "दोद्दमल्लूरगुड्डा / अशोकवनशिवप्रतिमा"
+        },
+        "url": "https://www.belagavitourism.com/explore/doddmallur-gudda-ashokavana-shiva-statue",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.belagavitourism.com/explore/doddmallur-gudda-ashokavana-shiva-statue",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Torgal Fort",
+          "hi": "तोरगल किला",
+          "sa": "तोरगलदुर्गम्"
+        },
+        "url": "https://www.belagavitourism.com/explore/killathoragal",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.belagavitourism.com/explore/killathoragal",
+          "checkedOn": "2026-12-31"
+        }
+      }
+    ],
     "image": ""
   },
   {
@@ -599,18 +1368,67 @@ export const MAP_STOPS: MapStop[] = [
       {
         "name": {
           "en": "Pampa Sarovar",
-          "hi": "पंपा सरोवर",
-          "sa": "पम्पासरोवरम्"
+          "hi": "पम्पा सरोवर",
+          "sa": "पम्पासरः"
         },
-        "url": "https://koppal.nic.in/en/tourist-place/pampa-sarovar/"
+        "url": "https://koppal.nic.in/en/tourist-place/pampa-sarovar/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://koppal.nic.in/en/tourist-place/pampa-sarovar/",
+          "checkedOn": "2026-12-31"
+        }
       },
       {
         "name": {
           "en": "Anjanadri Hill",
-          "hi": "अंजनाद्रि पर्वत",
-          "sa": "अञ्जनाद्रिः"
+          "hi": "अंजनाद्रि पहाड़ी",
+          "sa": "आञ्जनेयाद्रिः"
         },
-        "url": "https://karnatakatourism.org/en/attractions/anjanadri-hill/"
+        "url": "https://karnatakatourism.org/en/attractions/anjanadri-hill/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://karnatakatourism.org/en/attractions/anjanadri-hill/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Virupaksha Temple, Hampi",
+          "hi": "विरुपाक्ष मंदिर, हम्पी",
+          "sa": "विरूपाक्षमन्दिरम्, हम्पी"
+        },
+        "url": "https://karnatakatourism.org/en/attractions/virupaksha-temple/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://karnatakatourism.org/en/attractions/virupaksha-temple/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Vittala Temple and Stone Chariot",
+          "hi": "विट्ठल मंदिर और पत्थर का रथ",
+          "sa": "विठ्ठलमन्दिरं शिलारथश्च"
+        },
+        "url": "https://karnatakatourism.org/en/attractions/stone-chariot/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://karnatakatourism.org/en/attractions/stone-chariot/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Anegundi Village and Durga Temple",
+          "hi": "अनेगुंडी गांव और दुर्गा मंदिर",
+          "sa": "अनेगुण्डीग्रामः दुर्गामन्दिरं च"
+        },
+        "url": "https://www.incredibleindia.gov.in/en/karnataka/hampi/anegundi",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.incredibleindia.gov.in/en/karnataka/hampi/anegundi",
+          "checkedOn": "2026-12-31"
+        }
       }
     ],
     "image": ""
@@ -643,7 +1461,75 @@ export const MAP_STOPS: MapStop[] = [
       "label": "mapcarta.com",
       "url": "https://mapcarta.com/N4708437991"
     },
-    "attractions": [],
+    "attractions": [
+      {
+        "name": {
+          "en": "Gangamma Temple, Narasipura",
+          "hi": "गंगम्मा मंदिर, नरसीपुरा",
+          "sa": "गङ्गम्मामन्दिरम्, नरसीपुरम्"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Gangamma%20Temple%2C%20Halu%20Rameshwara%20Temple%2C%20Narasipura%2C%20Karnataka%20577527%2C%20India&query_place_id=ChIJiWPpeOuHujsR3g3HaS-A47o",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Gangamma%20Temple%2C%20Halu%20Rameshwara%20Temple%2C%20Narasipura%2C%20Karnataka%20577527%2C%20India&query_place_id=ChIJiWPpeOuHujsR3g3HaS-A47o",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Vani Vilas Sagar Dam",
+          "hi": "वाणी विलास सागर बांध",
+          "sa": "वाणीविलाससागरसेतुः"
+        },
+        "url": "https://karnatakatourism.org/en/attractions/vani-vilas-sagar-dam-mari-kanive/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://karnatakatourism.org/en/attractions/vani-vilas-sagar-dam-mari-kanive/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Marikamba Devi Temple, Mari Kanive",
+          "hi": "मारिकाम्बा देवी मंदिर, मारी कनिवे",
+          "sa": "मारिकाम्बादेवीमन्दिरम्, मारीकनिवे"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Marikanive%20Shri%20Marikamba%20Devi%20Temple%2C%20Vani%20Vilasa%20Pura%2C%20Karnataka%20577599%2C%20India&query_place_id=ChIJSQ6R48V_sDsRnYBAUeEtNjo",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://karnatakatourism.org/en/attractions/vani-vilas-sagar-dam-mari-kanive/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Chitradurga Fort (regional excursion)",
+          "hi": "चित्रदुर्ग किला (क्षेत्रीय भ्रमण)",
+          "sa": "चित्रदुर्गम् (प्रादेशिकभ्रमणम्)"
+        },
+        "url": "https://karnatakatourism.org/en/attractions/chitradurga-fort/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://karnatakatourism.org/en/attractions/chitradurga-fort/",
+          "checkedOn": "2026-12-31",
+          "visitScope": "regional_excursion"
+        }
+      },
+      {
+        "name": {
+          "en": "Chandravalli Caves (regional excursion)",
+          "hi": "चंद्रवल्ली गुफाएँ (क्षेत्रीय भ्रमण)",
+          "sa": "चन्द्रवल्लीगुहाः (प्रादेशिकभ्रमणम्)"
+        },
+        "url": "https://karnatakatourism.org/en/destinations/chandravalli/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://karnatakatourism.org/en/destinations/chandravalli/",
+          "checkedOn": "2026-12-31",
+          "visitScope": "regional_excursion"
+        }
+      }
+    ],
     "image": ""
   },
   {
@@ -677,11 +1563,68 @@ export const MAP_STOPS: MapStop[] = [
     "attractions": [
       {
         "name": {
-          "en": "Kote Anjaneya Swamy Temple",
-          "hi": "कोटे आंजनेय स्वामी मंदिर",
-          "sa": "कोटे आञ्जनेयस्वामिमन्दिरम्"
+          "en": "Kote Anjaneya Swamy Temple, Banavara",
+          "hi": "कोटे आंजनेय स्वामी मंदिर, बाणावर",
+          "sa": "कोटे आञ्जनेयस्वामिमन्दिरम्, बाणावरम्"
         },
-        "url": "https://www.google.com/maps/search/?api=1&query=Kote%20Anjaneya%20Swamy%20Temple%2C%20Banavara%2C%20Karnataka%2C%20India&query_place_id=ChIJVVVVFWm5ujsRDik4bNohC7I"
+        "url": "https://www.google.com/maps/search/?api=1&query=Kote%20Anjaneya%20Swamy%20Temple%2C%20C576%2BGQH%2C%20Hassan%2C%20Banavara%2C%20Karnataka%20573112%2C%20India&query_place_id=ChIJVVVVFWm5ujsRDik4bNohC7I",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Kote%20Anjaneya%20Swamy%20Temple%2C%20C576%2BGQH%2C%20Hassan%2C%20Banavara%2C%20Karnataka%20573112%2C%20India&query_place_id=ChIJVVVVFWm5ujsRDik4bNohC7I",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Banavar Fort",
+          "hi": "बाणावर किला",
+          "sa": "बाणावरदुर्गम्"
+        },
+        "url": "https://hassan.nic.in/en/tour-package-10/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://hassan.nic.in/en/tour-package-10/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Ishvara / Chandramouleswara Temple, Arasikere",
+          "hi": "ईश्वर / चंद्रमौलेश्वर मंदिर, अरसीकेरे",
+          "sa": "ईश्वरमन्दिरम् / चन्द्रमौलेश्वरमन्दिरम्, अरसीकेरे"
+        },
+        "url": "https://www.trawell.in/karnataka/hassan/arasikere-chandramouleswara-temple",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.trawell.in/karnataka/hassan/arasikere-chandramouleswara-temple",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Amaragiri Malekal Tirupati Temple",
+          "hi": "अमरगिरि मालेकल तिरुपति मंदिर",
+          "sa": "अमरगिरिमालेकलतिरुपतिमन्दिरम्"
+        },
+        "url": "https://www.karnataka.com/hassan/arsikere-amargiri-malekal-tirupati-temple/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.karnataka.com/hassan/arsikere-amargiri-malekal-tirupati-temple/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Jenukallu Siddeshwara Hill Temple",
+          "hi": "जेनुकल्लु सिद्धेश्वर पहाड़ी मंदिर",
+          "sa": "जेनुकल्लुसिद्धेश्वरगिरिमन्दिरम्"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Shri%20Jenukallu%20Siddeshwara%20Swamy%20Betta%2C%20near%2C%20Arasikere%2C%20Yadapur%2C%20Karnataka%20573103%2C%20India&query_place_id=ChIJX6YheQOxujsRymM--kg_Aik",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://hassan.nic.in/en/tour-package-08/",
+          "checkedOn": "2026-12-31"
+        }
       }
     ],
     "image": ""
@@ -717,11 +1660,68 @@ export const MAP_STOPS: MapStop[] = [
     "attractions": [
       {
         "name": {
-          "en": "Prasanna Subramanya Temple",
-          "hi": "प्रसन्न सुब्रमण्य मंदिर",
-          "sa": "प्रसन्नसुब्रह्मण्यमन्दिरम्"
+          "en": "Prasanna Subramanya Temple, Ramanathapura",
+          "hi": "प्रसन्न सुब्रमण्य मंदिर, रामनाथपुरा",
+          "sa": "प्रसन्नसुब्रह्मण्यमन्दिरम्, रामनाथपुरम्"
         },
-        "url": "https://www.google.com/maps/search/?api=1&query=Prasanna%20Subramanya%20Temple%2C%20Ramanathapura%2C%20Karnataka%2C%20India"
+        "url": "https://www.google.com/maps/search/?api=1&query=Prasanna%20Subramanya%20Temple%2C%20Ramanathapura%2C%20Karnataka%2C%20India&query_place_id=ChIJxY2bCFMNpTsRS5e3EkRIESc",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://hassan.nic.in/en/tour-package-09/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Sri Pattabhi Rama Temple",
+          "hi": "श्री पट्टाभि राम मंदिर",
+          "sa": "श्रीपट्टाभिराममन्दिरम्"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Sri%20Pattabhi%20Rama%20Temple%2C%20J36P%2BCGH%2C%20Temple%20Street%2C%20Ramanathapura%2C%20Ramanathapura%2C%20Karnataka%20573133%2C%20India&query_place_id=ChIJbVzyR61ypTsR-22FEnVdhlQ",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Sri%20Pattabhi%20Rama%20Temple%2C%20J36P%2BCGH%2C%20Temple%20Street%2C%20Ramanathapura%2C%20Ramanathapura%2C%20Karnataka%20573133%2C%20India&query_place_id=ChIJbVzyR61ypTsR-22FEnVdhlQ",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Agasteshwara Temple",
+          "hi": "अगस्तेश्वर मंदिर",
+          "sa": "अगस्त्येश्वरमन्दिरम्"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Agastheshwara%20Temple%2C%20J38M%2BJJF%2C%20Kotavalu%2C%20Karnataka%20573133%2C%20India&query_place_id=ChIJ____v1QNpTsRhJ9ztGyom-0",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Agastheshwara%20Temple%2C%20J38M%2BJJF%2C%20Kotavalu%2C%20Karnataka%20573133%2C%20India&query_place_id=ChIJ____v1QNpTsRhJ9ztGyom-0",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Lakshmi Narasimha Swamy Temple, Ramanathapura",
+          "hi": "लक्ष्मी नरसिंह स्वामी मंदिर, रामनाथपुरा",
+          "sa": "लक्ष्मीनृसिंहस्वामिमन्दिरम्, रामनाथपुरम्"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Shri%20Lakshmi%20Narasimha%20Swami%20Temple%2C%20J36P%2BMH6%2C%20Ramanathapura%2C%20Karnataka%20573133%2C%20India&query_place_id=ChIJIzCOOq1ypTsRtRmkRh9yBa4",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Shri%20Lakshmi%20Narasimha%20Swami%20Temple%2C%20J36P%2BMH6%2C%20Ramanathapura%2C%20Karnataka%20573133%2C%20India&query_place_id=ChIJIzCOOq1ypTsRtRmkRh9yBa4",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Rameshwara Temple, Ramanathapura",
+          "hi": "रामेश्वर मंदिर, रामनाथपुरा",
+          "sa": "रामेश्वरमन्दिरम्, रामनाथपुरम्"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Rameshwara%20Temple%2C%20Ramanathapura%2C%20Karnataka%2C%20India&query_place_id=ChIJtTSsU7JypTsRnrv0ME3FDMg",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://hassan.nic.in/en/tour-package-09/",
+          "checkedOn": "2026-12-31"
+        }
       }
     ],
     "image": ""
@@ -754,7 +1754,74 @@ export const MAP_STOPS: MapStop[] = [
       "label": "wanderlog.com",
       "url": "https://wanderlog.com/place/details/182458/chunchanakatte-falls"
     },
-    "attractions": [],
+    "attractions": [
+      {
+        "name": {
+          "en": "Kodanda Rama Temple, Chunchanakatte",
+          "hi": "कोदंड राम मंदिर, चुंचनकट्टे",
+          "sa": "कोदण्डराममन्दिरम्, चुञ्चनकट्टे"
+        },
+        "url": "https://www.trawell.in/karnataka/mysore/sri-kodanda-rama-temple-chunchanakatte",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.trawell.in/karnataka/mysore/sri-kodanda-rama-temple-chunchanakatte",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Chunchanakatte Falls",
+          "hi": "चुंचनकट्टे जलप्रपात",
+          "sa": "चुञ्चनकट्टेजलप्रपातः"
+        },
+        "url": "https://www.karnataka.com/mysore/chunchanakatte-falls/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.karnataka.com/mysore/chunchanakatte-falls/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Anjaneya Temple, Chunchanakatte",
+          "hi": "आंजनेय मंदिर, चुंचनकट्टे",
+          "sa": "आञ्जनेयमन्दिरम्, चुञ्चनकट्टे"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Anjaneya%20Temple%2C%20G74W%2B3JF%2C%20Chunchanakatte%2C%20Kuppehantha%2C%20Karnataka%20571617%2C%20India&query_place_id=ChIJ___zV7Z5pTsRhFBmFtYjAdQ",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Anjaneya%20Temple%2C%20G74W%2B3JF%2C%20Chunchanakatte%2C%20Kuppehantha%2C%20Karnataka%20571617%2C%20India&query_place_id=ChIJ___zV7Z5pTsRhFBmFtYjAdQ",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Arkeshwara Swamy Temple, Yadatore",
+          "hi": "अर्केश्वर स्वामी मंदिर, यादतोरे",
+          "sa": "अर्केश्वरस्वामिमन्दिरम्, यादतोरे"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Meenakshi%20Sametha%20Sri%20Arkeshwara%20temple%20yadatore%2C%20F98R%2BVV4%2C%20Basavarajapura%2C%20Krishnarajanagara%2C%20Karnataka%20571602%2C%20India&query_place_id=ChIJJZNjSZp_pTsRV2CjH-YVAb0",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.karnataka.com/mysore/chunchanakatte-falls/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Prasanna Subramanya Temple, Ramanathapura (regional excursion)",
+          "hi": "प्रसन्न सुब्रमण्य मंदिर, रामनाथपुरा (क्षेत्रीय भ्रमण)",
+          "sa": "प्रसन्नसुब्रह्मण्यमन्दिरम्, रामनाथपुरम् (प्रादेशिकभ्रमणम्)"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Prasanna%20Subramanya%20Temple%2C%20Ramanathapura%2C%20Karnataka%2C%20India&query_place_id=ChIJxY2bCFMNpTsRS5e3EkRIESc",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://hassan.nic.in/en/tour-package-09/",
+          "checkedOn": "2026-12-31",
+          "visitScope": "regional_excursion"
+        }
+      }
+    ],
     "image": ""
   },
   {
@@ -785,7 +1852,73 @@ export const MAP_STOPS: MapStop[] = [
       "label": "whc.unesco.org",
       "url": "https://whc.unesco.org/en/tentativelists/5894/"
     },
-    "attractions": [],
+    "attractions": [
+      {
+        "name": {
+          "en": "Sri Ranganathaswamy Temple, Srirangam",
+          "hi": "श्री रंगनाथस्वामी मंदिर, श्रीरंगम",
+          "sa": "श्रीरङ्गनाथस्वामिमन्दिरम्, श्रीरङ्गम्"
+        },
+        "url": "https://tiruchirappalli.nic.in/tourist-place/srirangam-temple/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://tiruchirappalli.nic.in/tourist-place/srirangam-temple/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Jambukeswarar Temple, Thiruvanaikaval",
+          "hi": "जम्बुकेश्वर मंदिर, तिरुवनैकावल",
+          "sa": "जम्बुकेश्वरमन्दिरम्, तिरुवनैकावल्"
+        },
+        "url": "https://tiruchirappalli.nic.in/tourist-place/jambukeswarar-temple/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://tiruchirappalli.nic.in/tourist-place/jambukeswarar-temple/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Rockfort Temple, Tiruchirappalli",
+          "hi": "रॉकफोर्ट मंदिर, तिरुचिरापल्ली",
+          "sa": "शैलदुर्गमन्दिरम्, तिरुचिरापल्ली"
+        },
+        "url": "https://tiruchirappalli.nic.in/tourist-place/rockfort-temple/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://tiruchirappalli.nic.in/tourist-place/rockfort-temple/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Samayapuram Mariamman Temple",
+          "hi": "समयपुरम मारियम्मन मंदिर",
+          "sa": "समयपुरमारियम्मन्मन्दिरम्"
+        },
+        "url": "https://tiruchirappalli.nic.in/tourist-place/samayapuram/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://tiruchirappalli.nic.in/tourist-place/samayapuram/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Kallanai (Grand Anaicut)",
+          "hi": "कल्लणै (ग्रैंड एनीकट)",
+          "sa": "कल्लणैजलसेतुः"
+        },
+        "url": "https://www.incredibleindia.gov.in/en/tamil-nadu/tiruchirappalli/grand-anaicut",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.incredibleindia.gov.in/en/tamil-nadu/tiruchirappalli/grand-anaicut",
+          "checkedOn": "2026-12-31"
+        }
+      }
+    ],
     "image": ""
   },
   {
@@ -816,7 +1949,73 @@ export const MAP_STOPS: MapStop[] = [
       "label": "bda.ai",
       "url": "https://www.bda.ai/teerth/ramar-padham-vedaraniyam-tamil-nadu"
     },
-    "attractions": [],
+    "attractions": [
+      {
+        "name": {
+          "en": "Point Calimere Wildlife and Bird Sanctuary",
+          "hi": "पॉइंट कैलिमेयर वन्यजीव एवं पक्षी अभयारण्य",
+          "sa": "पॉइण्टकैलिमेयरवन्यजीवपक्ष्यभयारण्यम्"
+        },
+        "url": "https://tnswa.tn.gov.in/ramsar-site-information.php?token=Point-Calimere-Wildlife-and-Bird-Sanctuary",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://tnswa.tn.gov.in/ramsar-site-information.php?token=Point-Calimere-Wildlife-and-Bird-Sanctuary",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Kodikkarai Lighthouse",
+          "hi": "कोडिक्करै प्रकाश स्तंभ",
+          "sa": "कोडिक्करैदीपस्तम्भः"
+        },
+        "url": "https://lighthouse.nic.in/index.php/lighthouses/chennai/kodikkarai-lighthouse",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://lighthouse.nic.in/index.php/lighthouses/chennai/kodikkarai-lighthouse",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Kodikkarai Beach",
+          "hi": "कोडिक्करै समुद्र तट",
+          "sa": "कोडिक्करैसमुद्रतटः"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Kodikkarai%20Beach%2C%207RFC%2BX9G%2C%20Kodiyakarai%2C%20Tamil%20Nadu%20614807%2C%20India&query_place_id=ChIJtZmEXgaS_zoRDMpXl-35ysA",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Kodikkarai%20Beach%2C%207RFC%2BX9G%2C%20Kodiyakarai%2C%20Tamil%20Nadu%20614807%2C%20India&query_place_id=ChIJtZmEXgaS_zoRDMpXl-35ysA",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Vedaranyeswaraswamy Temple, Vedaranyam",
+          "hi": "वेदारणेश्वर स्वामी मंदिर, वेदारण्यम",
+          "sa": "वेदारण्येश्वरस्वामिमन्दिरम्, वेदारण्यम्"
+        },
+        "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?action=contact_us&tid=14589",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://temple.dinamalar.com/en/new_en.php?id=515",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Point Calimere Lighthouse",
+          "hi": "पॉइंट कैलिमेयर प्रकाश स्तंभ",
+          "sa": "पॉइण्टकैलिमेयरदीपस्तम्भः"
+        },
+        "url": "https://dgll.gov.in/DGLL-light-house-location/about-chennai/point-calimere-lighthouse",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://dgll.gov.in/DGLL-light-house-location/about-chennai/point-calimere-lighthouse",
+          "checkedOn": "2026-12-31"
+        }
+      }
+    ],
     "image": ""
   },
   {
@@ -847,7 +2046,74 @@ export const MAP_STOPS: MapStop[] = [
       "label": "voiceofvillage.com",
       "url": "https://www.voiceofvillage.com/temples/tamil-nadu/ramanathapuram/uppoor-veilugantha-vinayagar-temple-1532977"
     },
-    "attractions": [],
+    "attractions": [
+      {
+        "name": {
+          "en": "Veyil Ugantha Vinayagar Temple, Uppur",
+          "hi": "वेयिल उगंथा विनायगर मंदिर, उप्पूर",
+          "sa": "वेयिलुगन्थविनायकमन्दिरम्, उप्पूरम्"
+        },
+        "url": "https://karmavaani.com/temples/uppoor-veilugantha-vinayagar-temple-181ws/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://karmavaani.com/temples/uppoor-veilugantha-vinayagar-temple-181ws/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Aadhirethineswarar Temple, Thiruvadanai",
+          "hi": "आधिरथिनेश्वर मंदिर, तिरुवादानै",
+          "sa": "आधिरथिनेश्वरमन्दिरम्, तिरुवादानै"
+        },
+        "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?action=temple_eo&tid=35936",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://hrce.tn.gov.in/hrcehome/index_temple.php?action=temple_eo&tid=35936",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Unthipootha Perumal Temple, Thondi",
+          "hi": "उंथिपूथा पेरुमल मंदिर, थोंडी",
+          "sa": "उन्थिपूथपेरुमल्मन्दिरम्, थोण्डी"
+        },
+        "url": "https://hrce.tn.gov.in/hrcehome/index_temple.php?action=temple_eo&tid=35715",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://hrce.tn.gov.in/hrcehome/index_temple.php?action=temple_eo&tid=35715",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Navapashanam Navagraha Temple, Devipattinam",
+          "hi": "नवपाषाण नवग्रह मंदिर, देवीपट्टिनम",
+          "sa": "नवपाषाणनवग्रहमन्दिरम्, देवीपट्टनम्"
+        },
+        "url": "https://ramanathapuram.nic.in/tourist-place/devipattinam/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://ramanathapuram.nic.in/tourist-place/devipattinam/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "St John de Britto Shrine Basilica, Oriyur (regional excursion)",
+          "hi": "सेंट जॉन डी ब्रिटो तीर्थ, ओरियूर (क्षेत्रीय भ्रमण)",
+          "sa": "सेंट् जॉन् डी ब्रिटो तीर्थम्, ओरियूरम् (प्रादेशिकभ्रमणम्)"
+        },
+        "url": "https://www.dioceseofsivagangai.org/st-john-de-britto-shrine",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.dioceseofsivagangai.org/st-john-de-britto-shrine",
+          "checkedOn": "2026-12-31",
+          "visitScope": "regional_excursion"
+        }
+      }
+    ],
     "image": ""
   },
   {
@@ -878,7 +2144,74 @@ export const MAP_STOPS: MapStop[] = [
       "label": "en.wikipedia.org",
       "url": "https://en.wikipedia.org/wiki/Navapashanam_temple"
     },
-    "attractions": [],
+    "attractions": [
+      {
+        "name": {
+          "en": "Navapashanam Navagraha Temple, Devipattinam",
+          "hi": "नवपाषाण नवग्रह मंदिर, देवीपट्टिनम",
+          "sa": "नवपाषाणनवग्रहमन्दिरम्, देवीपट्टनम्"
+        },
+        "url": "https://ramanathapuram.nic.in/tourist-place/devipattinam/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://ramanathapuram.nic.in/tourist-place/devipattinam/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Thilakeshwarar Temple, Devipattinam",
+          "hi": "तिलकेश्वर मंदिर, देवीपट्टिनम",
+          "sa": "तिलकेश्वरमन्दिरम्, देवीपट्टनम्"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Arulmigu%20Thilakeshwarar%20Temple%2C%20NH%20210%2C%20Devipattanam%2C%20Tamil%20Nadu%20623514%2C%20India&query_place_id=ChIJfz9uoJe7ATsRpAQ2WnjvxTE",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Arulmigu%20Thilakeshwarar%20Temple%2C%20NH%20210%2C%20Devipattanam%2C%20Tamil%20Nadu%20623514%2C%20India&query_place_id=ChIJfz9uoJe7ATsRpAQ2WnjvxTE",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Ramalinga Vilasam Palace Museum, Ramanathapuram",
+          "hi": "रामलिंगा विलासम महल संग्रहालय, रामनाथपुरम",
+          "sa": "रामलिङ्गविलासप्रासादसंग्रहालयः, रामनाथपुरम्"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Ramalinga%20Vilasam%20Palace%20Museum%2C%20Ramanathapuram%2C%20Tamil%20Nadu%2C%20India&query_place_id=ChIJA2pPmaiiATsRdrNEo3nx4tc",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://cdn.s3waas.gov.in/s3f9b902fc3289af4dd08de5d1de54f68f/uploads/2021/07/2021070813.pdf#page=36",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Veyil Ugantha Vinayagar Temple, Uppur",
+          "hi": "वेयिल उगंथा विनायगर मंदिर, उप्पूर",
+          "sa": "वेयिलुगन्थविनायकमन्दिरम्, उप्पूरम्"
+        },
+        "url": "https://karmavaani.com/temples/uppoor-veilugantha-vinayagar-temple-181ws/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://karmavaani.com/temples/uppoor-veilugantha-vinayagar-temple-181ws/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Mangalanathaswamy Temple, Uthirakosamangai (regional excursion)",
+          "hi": "मंगलनाथस्वामी मंदिर, उत्तिरकोसमंगै (क्षेत्रीय भ्रमण)",
+          "sa": "मङ्गलनाथस्वामिमन्दिरम्, उत्तिरकोसमङ्गै (प्रादेशिकभ्रमणम्)"
+        },
+        "url": "https://ramanathapuram.nic.in/tourist-place/thiru-uthirakosamangai/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://ramanathapuram.nic.in/tourist-place/thiru-uthirakosamangai/",
+          "checkedOn": "2026-12-31",
+          "visitScope": "regional_excursion"
+        }
+      }
+    ],
     "image": ""
   },
   {
@@ -909,7 +2242,73 @@ export const MAP_STOPS: MapStop[] = [
       "label": "voiceofvillage.com",
       "url": "https://www.voiceofvillage.com/temples/tamil-nadu/ramanathapuram/sri-adhi-jagannatha-perumal-temple-349260"
     },
-    "attractions": [],
+    "attractions": [
+      {
+        "name": {
+          "en": "Adi Jagannatha Perumal Temple, Thiruppullani",
+          "hi": "आदि जगन्नाथ पेरुमल मंदिर, तिरुप्पुल्लाणि",
+          "sa": "आदिजगन्नाथपेरुमल्मन्दिरम्, तिरुप्पुल्लाणि"
+        },
+        "url": "https://temple.dinamalar.com/en/new_en.php?id=837",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://temple.dinamalar.com/en/new_en.php?id=837",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Chakra Theertham, Thiruppullani",
+          "hi": "चक्र तीर्थ, तिरुप्पुल्लाणि",
+          "sa": "चक्रतीर्थम्, तिरुप्पुल्लाणि"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Chakra%20Theertham%2C%207RMG%2B66M%2C%20Thirupullani%2C%20Tamil%20Nadu%20623532%2C%20India&query_place_id=ChIJJw8FUwCZATsR45s6R1MQ_cI",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Chakra%20Theertham%2C%207RMG%2B66M%2C%20Thirupullani%2C%20Tamil%20Nadu%20623532%2C%20India&query_place_id=ChIJJw8FUwCZATsR45s6R1MQ_cI",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Sethu Bandhana Anjaneya Temple, Sethukarai",
+          "hi": "सेतु बंधन आंजनेय मंदिर, सेतुक्करै",
+          "sa": "सेतुबन्धनाञ्जनेयमन्दिरम्, सेतुकरै"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Sethu%20Bandhana%20Anjaneya%20Temple%2C%20Sethukarai%2C%20Tamil%20Nadu%2C%20India&query_place_id=ChIJp4uxddyRATsRUQyT7M4gwLw",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://cdn.s3waas.gov.in/s3f9b902fc3289af4dd08de5d1de54f68f/uploads/2021/07/2021070813.pdf#page=29",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Ramalinga Vilasam Palace Museum, Ramanathapuram",
+          "hi": "रामलिंगा विलासम महल संग्रहालय, रामनाथपुरम",
+          "sa": "रामलिङ्गविलासप्रासादसंग्रहालयः, रामनाथपुरम्"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Ramalinga%20Vilasam%20Palace%20Museum%2C%20Ramanathapuram%2C%20Tamil%20Nadu%2C%20India&query_place_id=ChIJA2pPmaiiATsRdrNEo3nx4tc",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://cdn.s3waas.gov.in/s3f9b902fc3289af4dd08de5d1de54f68f/uploads/2021/07/2021070813.pdf#page=36",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Mangalanathaswamy Temple, Uthirakosamangai",
+          "hi": "मंगलनाथस्वामी मंदिर, उत्तिरकोसमंगै",
+          "sa": "मङ्गलनाथस्वामिमन्दिरम्, उत्तिरकोसमङ्गै"
+        },
+        "url": "https://ramanathapuram.nic.in/tourist-place/thiru-uthirakosamangai/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://ramanathapuram.nic.in/tourist-place/thiru-uthirakosamangai/",
+          "checkedOn": "2026-12-31"
+        }
+      }
+    ],
     "image": ""
   },
   {
@@ -940,7 +2339,74 @@ export const MAP_STOPS: MapStop[] = [
       "label": "voiceofvillage.com",
       "url": "https://www.voiceofvillage.com/temples/tamil-nadu/ramanathapuram/hanuman-temple-349259"
     },
-    "attractions": [],
+    "attractions": [
+      {
+        "name": {
+          "en": "Sethukkarai Beach",
+          "hi": "सेतुक्करै समुद्र तट",
+          "sa": "सेतुकरैसमुद्रतटः"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Sethukkarai%20Beach%2C%20Sethu%20Karai%20Rd%2C%20Thirupullani%2C%20Sethu%20Karai%2C%20Tamil%20Nadu%20623532%2C%20India&query_place_id=ChIJsXQ1owKaATsRciAvoHiDBeI",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Sethukkarai%20Beach%2C%20Sethu%20Karai%20Rd%2C%20Thirupullani%2C%20Sethu%20Karai%2C%20Tamil%20Nadu%20623532%2C%20India&query_place_id=ChIJsXQ1owKaATsRciAvoHiDBeI",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Sethu Bandhana Anjaneya Temple, Sethukarai",
+          "hi": "सेतु बंधन आंजनेय मंदिर, सेतुक्करै",
+          "sa": "सेतुबन्धनाञ्जनेयमन्दिरम्, सेतुकरै"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Sethu%20Bandhana%20Anjaneya%20Temple%2C%20Sethukarai%2C%20Tamil%20Nadu%2C%20India&query_place_id=ChIJp4uxddyRATsRUQyT7M4gwLw",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://cdn.s3waas.gov.in/s3f9b902fc3289af4dd08de5d1de54f68f/uploads/2021/07/2021070813.pdf#page=29",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Adi Jagannatha Perumal Temple, Thiruppullani",
+          "hi": "आदि जगन्नाथ पेरुमल मंदिर, तिरुप्पुल्लाणि",
+          "sa": "आदिजगन्नाथपेरुमल्मन्दिरम्, तिरुप्पुल्लाणि"
+        },
+        "url": "https://temple.dinamalar.com/en/new_en.php?id=837",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://temple.dinamalar.com/en/new_en.php?id=837",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Chakra Theertham, Thiruppullani",
+          "hi": "चक्र तीर्थ, तिरुप्पुल्लाणि",
+          "sa": "चक्रतीर्थम्, तिरुप्पुल्लाणि"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Chakra%20Theertham%2C%207RMG%2B66M%2C%20Thirupullani%2C%20Tamil%20Nadu%20623532%2C%20India&query_place_id=ChIJJw8FUwCZATsR45s6R1MQ_cI",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Chakra%20Theertham%2C%207RMG%2B66M%2C%20Thirupullani%2C%20Tamil%20Nadu%20623532%2C%20India&query_place_id=ChIJJw8FUwCZATsR45s6R1MQ_cI",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Ervadi Beach (regional excursion)",
+          "hi": "एरवाड़ी समुद्र तट (क्षेत्रीय भ्रमण)",
+          "sa": "एरवाडीसमुद्रतटः (प्रादेशिकभ्रमणम्)"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Ervadi%20Beach%28%20%E0%AE%8F%E0%AE%B0%E0%AF%8D%E0%AE%B5%E0%AE%BE%E0%AE%9F%E0%AE%BF%20%E0%AE%95%E0%AE%9F%E0%AE%B1%E0%AF%8D%E0%AE%95%E0%AE%B0%E0%AF%88%29%2C%20Ervadi%2C%20Tamil%20Nadu%2C%20India&query_place_id=ChIJgQ_PnQCdATsR-wKbnR4d6Tw",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Ervadi%20Beach%28%20%E0%AE%8F%E0%AE%B0%E0%AF%8D%E0%AE%B5%E0%AE%BE%E0%AE%9F%E0%AE%BF%20%E0%AE%95%E0%AE%9F%E0%AE%B1%E0%AF%8D%E0%AE%95%E0%AE%B0%E0%AF%88%29%2C%20Ervadi%2C%20Tamil%20Nadu%2C%20India&query_place_id=ChIJgQ_PnQCdATsR-wKbnR4d6Tw",
+          "checkedOn": "2026-12-31",
+          "visitScope": "regional_excursion"
+        }
+      }
+    ],
     "image": ""
   },
   {
@@ -974,11 +2440,16 @@ export const MAP_STOPS: MapStop[] = [
     "attractions": [
       {
         "name": {
-          "en": "Ramanathaswamy Temple",
-          "hi": "रामनाथस्वामी मंदिर",
-          "sa": "रामनाथस्वामिमन्दिरम्"
+          "en": "Ramanathaswamy Temple, Rameswaram",
+          "hi": "रामनाथस्वामी मंदिर, रामेश्वरम्",
+          "sa": "रामनाथस्वामिमन्दिरम्, रामेश्वरम्"
         },
-        "url": "https://ramanathapuram.nic.in/tourist-place/ramanathaswamy-temple/"
+        "url": "https://ramanathapuram.nic.in/tourist-place/ramanathaswamy-temple/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://ramanathapuram.nic.in/tourist-place/ramanathaswamy-temple/",
+          "checkedOn": "2026-12-31"
+        }
       },
       {
         "name": {
@@ -986,23 +2457,51 @@ export const MAP_STOPS: MapStop[] = [
           "hi": "अग्नि तीर्थ",
           "sa": "अग्नितीर्थम्"
         },
-        "url": "https://ramanathapuram.nic.in/places-of-interest/"
-      },
-      {
-        "name": {
-          "en": "Dhanushkodi",
-          "hi": "धनुष्कोडि",
-          "sa": "धनुष्कोटिः"
-        },
-        "url": "https://ramanathapuram.nic.in/tourist-place/dhanushkodi/"
+        "url": "https://www.ttdcbooking.com/destinations/agni-theertham-beach",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.ttdcbooking.com/destinations/agni-theertham-beach",
+          "checkedOn": "2026-12-31"
+        }
       },
       {
         "name": {
           "en": "Kothandaramaswamy Temple",
-          "hi": "कोदण्डरामस्वामी मंदिर",
+          "hi": "कोदंडरामस्वामी मंदिर",
           "sa": "कोदण्डरामस्वामिमन्दिरम्"
         },
-        "url": "https://www.google.com/maps/search/?api=1&query=Kothandaramaswamy%20Temple%2C%20Rameswaram%2C%20India"
+        "url": "https://www.google.com/maps/search/?api=1&query=Kothandaramaswamy%20Temple%2C%20Dhanushkodi%20Road%2C%20Rameswaram%2C%20India&query_place_id=ChIJlRcyXujiATsRCn11gysx8VM",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://ramanathapuram.nic.in/tourist-place/dhanushkodi/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Dhanushkodi Historic Town and Beach",
+          "hi": "धनुष्कोडि ऐतिहासिक नगर और समुद्र तट",
+          "sa": "धनुष्कोटिप्राचीननगरं समुद्रतटश्च"
+        },
+        "url": "https://ramanathapuram.nic.in/tourist-place/dhanushkodi/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://ramanathapuram.nic.in/tourist-place/dhanushkodi/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Dr APJ Abdul Kalam Memorial",
+          "hi": "डॉ. ए.पी.जे. अब्दुल कलाम स्मारक",
+          "sa": "डा. ए.पी.जे. अब्दुलकलामस्मारकम्"
+        },
+        "url": "https://ramanathapuram.nic.in/tourist-place/dr-apj-abdul-kalams-memorial/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://ramanathapuram.nic.in/tourist-place/dr-apj-abdul-kalams-memorial/",
+          "checkedOn": "2026-12-31"
+        }
       }
     ],
     "image": ""
@@ -1038,11 +2537,55 @@ export const MAP_STOPS: MapStop[] = [
     "attractions": [
       {
         "name": {
-          "en": "Ramanathaswamy Temple",
-          "hi": "रामनाथस्वामी मंदिर",
-          "sa": "रामनाथस्वामिमन्दिरम्"
+          "en": "Dhanushkodi Historic Town and Beach",
+          "hi": "धनुष्कोडि ऐतिहासिक नगर और समुद्र तट",
+          "sa": "धनुष्कोटिप्राचीननगरं समुद्रतटश्च"
         },
-        "url": "https://ramanathapuram.nic.in/tourist-place/ramanathaswamy-temple/"
+        "url": "https://ramanathapuram.nic.in/tourist-place/dhanushkodi/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://ramanathapuram.nic.in/tourist-place/dhanushkodi/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Arichal Munai",
+          "hi": "अरिचल मुनै",
+          "sa": "अरिचलमुनै"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Arichal%20Munai%20%28Last%20Road%20of%20India%29%20-%20Rameswaram%2C%205C2X%2B5JJ%2C%20Dhanushkodi%20Beach%20Rd%2C%20Rameswaram%2C%20Tamil%20Nadu%20623526%2C%20India&query_place_id=ChIJo741OAAD_joRmbVF8Gdb0s4",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Arichal%20Munai%20%28Last%20Road%20of%20India%29%20-%20Rameswaram%2C%205C2X%2B5JJ%2C%20Dhanushkodi%20Beach%20Rd%2C%20Rameswaram%2C%20Tamil%20Nadu%20623526%2C%20India&query_place_id=ChIJo741OAAD_joRmbVF8Gdb0s4",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Kothandaramaswamy Temple",
+          "hi": "कोदंडरामस्वामी मंदिर",
+          "sa": "कोदण्डरामस्वामिमन्दिरम्"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Kothandaramaswamy%20Temple%2C%20Dhanushkodi%20Road%2C%20Rameswaram%2C%20India&query_place_id=ChIJlRcyXujiATsRCn11gysx8VM",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://ramanathapuram.nic.in/tourist-place/dhanushkodi/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Ramanathaswamy Temple, Rameswaram",
+          "hi": "रामनाथस्वामी मंदिर, रामेश्वरम्",
+          "sa": "रामनाथस्वामिमन्दिरम्, रामेश्वरम्"
+        },
+        "url": "https://ramanathapuram.nic.in/tourist-place/ramanathaswamy-temple/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://ramanathapuram.nic.in/tourist-place/ramanathaswamy-temple/",
+          "checkedOn": "2026-12-31"
+        }
       },
       {
         "name": {
@@ -1050,15 +2593,12 @@ export const MAP_STOPS: MapStop[] = [
           "hi": "अग्नि तीर्थ",
           "sa": "अग्नितीर्थम्"
         },
-        "url": "https://ramanathapuram.nic.in/places-of-interest/"
-      },
-      {
-        "name": {
-          "en": "Dhanushkodi",
-          "hi": "धनुष्कोडि",
-          "sa": "धनुष्कोटिः"
-        },
-        "url": "https://ramanathapuram.nic.in/tourist-place/dhanushkodi/"
+        "url": "https://www.ttdcbooking.com/destinations/agni-theertham-beach",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.ttdcbooking.com/destinations/agni-theertham-beach",
+          "checkedOn": "2026-12-31"
+        }
       }
     ],
     "image": ""
@@ -1091,7 +2631,74 @@ export const MAP_STOPS: MapStop[] = [
       "label": "mapcarta.com",
       "url": "https://mapcarta.com/N10976238973"
     },
-    "attractions": [],
+    "attractions": [
+      {
+        "name": {
+          "en": "Talaimannar Lighthouse",
+          "hi": "तलाईमन्नार प्रकाश स्तंभ",
+          "sa": "तलाईमन्नारदीपस्तम्भः"
+        },
+        "url": "https://tourismnorth.lk/destinations/show/talaimannar-light-house",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://tourismnorth.lk/destinations/show/talaimannar-light-house",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Talaimannar Old Ferry Pier",
+          "hi": "तलाईमन्नार पुराना नौका घाट",
+          "sa": "तलाईमन्नारपुरातननौकाघट्टः"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Talaimannar%20old%20pier%2C%204P5J%2BW36%2C%20A14%2C%20Talaimannar%20Pier%2C%20Sri%20Lanka&query_place_id=ChIJc-4XojcL_joRbM7y1LniAHs",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.epicsrilankaholidays.com/things-to-do/mannar/talaimannar.html",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Talaimannar Pier Beach",
+          "hi": "तलाईमन्नार समुद्र तट",
+          "sa": "तलाईमन्नारसमुद्रतटः"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Talaimannar%20Pier%20Beach%2C%204P4P%2BCHW%2C%20Talaimannar%20pier%2C%20Beach%20Rd%2C%20Talaimannar%2C%20Sri%20Lanka&query_place_id=ChIJ92gKzjQL_joRoUbJoqP2Mqk",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.epicsrilankaholidays.com/things-to-do/mannar/talaimannar.html",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Rama Setu coastal viewpoint (shore only)",
+          "hi": "राम सेतु तटीय दृश्य स्थल (केवल तट)",
+          "sa": "रामसेतुतटदर्शनस्थलम् (केवलं तटात्)"
+        },
+        "url": "https://mapcarta.com/N10976238973",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://tourismnorth.lk/destinations/show/ram-s-bridge",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Mannar Dutch Fort (regional excursion)",
+          "hi": "मन्नार डच किला (क्षेत्रीय भ्रमण)",
+          "sa": "मन्नारडच्दुर्गम् (प्रादेशिकभ्रमणम्)"
+        },
+        "url": "https://tourismnorth.lk/destinations/show/forts-in-mannar",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://tourismnorth.lk/destinations/show/forts-in-mannar",
+          "checkedOn": "2026-12-31",
+          "visitScope": "regional_excursion"
+        }
+      }
+    ],
     "image": ""
   },
   {
@@ -1122,7 +2729,73 @@ export const MAP_STOPS: MapStop[] = [
       "label": "mapcarta.com",
       "url": "https://mapcarta.com/34492814"
     },
-    "attractions": [],
+    "attractions": [
+      {
+        "name": {
+          "en": "Thiruketheeswaram Temple",
+          "hi": "तिरुकेतीश्वरम मंदिर",
+          "sa": "तिरुकेतीश्वरमन्दिरम्"
+        },
+        "url": "https://tourismnorth.lk/destinations/show/thirukketheeswaram-temple",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://tourismnorth.lk/destinations/show/thirukketheeswaram-temple",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Mannar Dutch Fort",
+          "hi": "मन्नार डच किला",
+          "sa": "मन्नारडच्दुर्गम्"
+        },
+        "url": "https://tourismnorth.lk/destinations/show/forts-in-mannar",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://tourismnorth.lk/destinations/show/forts-in-mannar",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Baobab Tree, Pallimunai",
+          "hi": "बाओबाब वृक्ष, पल्लिमुनै",
+          "sa": "बाओबाबवृक्षः, पल्लिमुनै"
+        },
+        "url": "https://tourismnorth.lk/destinations/show/baobab-tree",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://tourismnorth.lk/destinations/show/baobab-tree",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Vankalai Bird Sanctuary",
+          "hi": "वनकलै पक्षी अभयारण्य",
+          "sa": "वनकलैपक्ष्यभयारण्यम्"
+        },
+        "url": "https://tourismnorth.lk/destinations/show/vankalai-birds-sanctuary",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://tourismnorth.lk/destinations/show/vankalai-birds-sanctuary",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Doric Fort at Arippu",
+          "hi": "डोरिक किला, अरिप्पु",
+          "sa": "डोरिकदुर्गम्, अरिप्पु"
+        },
+        "url": "https://tourismnorth.lk/destinations/show/doric-fort-at-arippu",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://tourismnorth.lk/destinations/show/doric-fort-at-arippu",
+          "checkedOn": "2026-12-31"
+        }
+      }
+    ],
     "image": ""
   },
   {
@@ -1153,7 +2826,73 @@ export const MAP_STOPS: MapStop[] = [
       "label": "mapcarta.com",
       "url": "https://mapcarta.com/W320244460"
     },
-    "attractions": [],
+    "attractions": [
+      {
+        "name": {
+          "en": "Munneswaram Temple",
+          "hi": "मुन्नेश्वरम मंदिर",
+          "sa": "मुन्नेश्वरमन्दिरम्"
+        },
+        "url": "https://www.munneswaram.com/temple/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.munneswaram.com/temple/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Manavari Shivan Kovil",
+          "hi": "मनावरी शिवन कोविल",
+          "sa": "मनावरीशिवमन्दिरम्"
+        },
+        "url": "https://www.srilankatravelguides.com/destinations/manavari-temple-chilaw",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.srilankatravelguides.com/destinations/manavari-temple-chilaw",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Chilaw Beach Park",
+          "hi": "चिलाव समुद्र तट उद्यान",
+          "sa": "चिलावसमुद्रतटोद्याने"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Chilaw%20Beach%20Park%2C%20Chilaw%2C%20Sri%20Lanka&query_place_id=ChIJiTKLeNXL4joRK6VY2ryScQU",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.lovesrilanka.org/explore-chilaw-in-a-day/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Anawilundawa Wetland Sanctuary",
+          "hi": "अनाविलुंडावा आर्द्रभूमि अभयारण्य",
+          "sa": "अनाविलुण्डावार्द्रभूम्यभयारण्यम्"
+        },
+        "url": "https://www.lovesrilanka.org/anawilundawa-wetland-sanctuary/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.lovesrilanka.org/anawilundawa-wetland-sanctuary/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Sri Vijayarama Viharaya, Chilaw",
+          "hi": "श्री विजयाराम विहार, चिलाव",
+          "sa": "श्रीविजयारामविहारः, चिलावम्"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Sri%20Vijayarama%20Viharaya%20%E0%B7%80%E0%B7%92%E0%B6%A2%E0%B6%BA%E0%B7%8F%E0%B6%BB%E0%B7%8F%E0%B6%B8%20%E0%B7%80%E0%B7%92%E0%B7%84%E0%B7%8F%E0%B6%BB%E0%B6%BA%20%E0%B7%84%E0%B6%BD%E0%B7%8F%E0%B7%80%E0%B6%AD%2C%20HQGW%2B7JW%2C%20Colombo%20-%20Puttalam%20Rd%2C%20Chilaw%2061000%2C%20Sri%20Lanka&query_place_id=ChIJ22qo0WLJ4joRHiy1JkYy0KY",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Sri%20Vijayarama%20Viharaya%20%E0%B7%80%E0%B7%92%E0%B6%A2%E0%B6%BA%E0%B7%8F%E0%B6%BB%E0%B7%8F%E0%B6%B8%20%E0%B7%80%E0%B7%92%E0%B7%84%E0%B7%8F%E0%B6%BB%E0%B6%BA%20%E0%B7%84%E0%B6%BD%E0%B7%8F%E0%B7%80%E0%B6%AD%2C%20HQGW%2B7JW%2C%20Colombo%20-%20Puttalam%20Rd%2C%20Chilaw%2061000%2C%20Sri%20Lanka&query_place_id=ChIJ22qo0WLJ4joRHiy1JkYy0KY",
+          "checkedOn": "2026-12-31"
+        }
+      }
+    ],
     "image": ""
   },
   {
@@ -1184,7 +2923,60 @@ export const MAP_STOPS: MapStop[] = [
       "label": "sri-lanka.worldplaces.me",
       "url": "https://sri-lanka.worldplaces.me/review/100313087-manavari-sivan-kovil.html"
     },
-    "attractions": [],
+    "attractions": [
+      {
+        "name": {
+          "en": "Munneswaram Temple",
+          "hi": "मुन्नेश्वरम मंदिर",
+          "sa": "मुन्नेश्वरमन्दिरम्"
+        },
+        "url": "https://www.munneswaram.com/temple/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.munneswaram.com/temple/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Chilaw Beach Park",
+          "hi": "चिलाव समुद्र तट उद्यान",
+          "sa": "चिलावसमुद्रतटोद्याने"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Chilaw%20Beach%20Park%2C%20Chilaw%2C%20Sri%20Lanka&query_place_id=ChIJiTKLeNXL4joRK6VY2ryScQU",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.lovesrilanka.org/explore-chilaw-in-a-day/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Anawilundawa Wetland Sanctuary",
+          "hi": "अनाविलुंडावा आर्द्रभूमि अभयारण्य",
+          "sa": "अनाविलुण्डावार्द्रभूम्यभयारण्यम्"
+        },
+        "url": "https://www.lovesrilanka.org/anawilundawa-wetland-sanctuary/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.lovesrilanka.org/anawilundawa-wetland-sanctuary/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Sri Vijayarama Viharaya, Chilaw",
+          "hi": "श्री विजयाराम विहार, चिलाव",
+          "sa": "श्रीविजयारामविहारः, चिलावम्"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Sri%20Vijayarama%20Viharaya%20%E0%B7%80%E0%B7%92%E0%B6%A2%E0%B6%BA%E0%B7%8F%E0%B6%BB%E0%B7%8F%E0%B6%B8%20%E0%B7%80%E0%B7%92%E0%B7%84%E0%B7%8F%E0%B6%BB%E0%B6%BA%20%E0%B7%84%E0%B6%BD%E0%B7%8F%E0%B7%80%E0%B6%AD%2C%20HQGW%2B7JW%2C%20Colombo%20-%20Puttalam%20Rd%2C%20Chilaw%2061000%2C%20Sri%20Lanka&query_place_id=ChIJ22qo0WLJ4joRHiy1JkYy0KY",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Sri%20Vijayarama%20Viharaya%20%E0%B7%80%E0%B7%92%E0%B6%A2%E0%B6%BA%E0%B7%8F%E0%B6%BB%E0%B7%8F%E0%B6%B8%20%E0%B7%80%E0%B7%92%E0%B7%84%E0%B7%8F%E0%B6%BB%E0%B6%BA%20%E0%B7%84%E0%B6%BD%E0%B7%8F%E0%B7%80%E0%B6%AD%2C%20HQGW%2B7JW%2C%20Colombo%20-%20Puttalam%20Rd%2C%20Chilaw%2061000%2C%20Sri%20Lanka&query_place_id=ChIJ22qo0WLJ4joRHiy1JkYy0KY",
+          "checkedOn": "2026-12-31"
+        }
+      }
+    ],
     "image": ""
   },
   {
@@ -1215,7 +3007,73 @@ export const MAP_STOPS: MapStop[] = [
       "label": "mapcarta.com",
       "url": "https://mapcarta.com/W495792678"
     },
-    "attractions": [],
+    "attractions": [
+      {
+        "name": {
+          "en": "Thiru Koneswaram Temple",
+          "hi": "तिरु कोनेश्वरम मंदिर",
+          "sa": "तिरुकोनेश्वरमन्दिरम्"
+        },
+        "url": "https://koneswaram.com/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://koneswaram.com/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Fort Frederick",
+          "hi": "फोर्ट फ्रेडरिक",
+          "sa": "फ्रेडरिकदुर्गम्"
+        },
+        "url": "https://connectlanka.com/attractions/fort-frederick/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://connectlanka.com/attractions/fort-frederick/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Kanniya Hot Springs",
+          "hi": "कन्निया गर्म जलस्रोत",
+          "sa": "कन्नियाउष्णजलस्रोतांसि"
+        },
+        "url": "https://www.trawell.in/sri-lanka/trincomalee/kanniya-hot-water-springs",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.trawell.in/sri-lanka/trincomalee/kanniya-hot-water-springs",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Maritime and Naval History Museum, Trincomalee",
+          "hi": "समुद्री एवं नौसैनिक इतिहास संग्रहालय, त्रिंकोमाली",
+          "sa": "समुद्रनौसेतिहाससंग्रहालयः, त्रिंकोमाली"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Maritime%20And%20Naval%20History%20Museum%2C%20Lavender%20Ln%2C%20Trincomalee%2C%20Sri%20Lanka&query_place_id=ChIJjV6P7bC8-zoRCTaicUxY1G4",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Maritime%20And%20Naval%20History%20Museum%2C%20Lavender%20Ln%2C%20Trincomalee%2C%20Sri%20Lanka&query_place_id=ChIJjV6P7bC8-zoRCTaicUxY1G4",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Pigeon Island National Park",
+          "hi": "पिजन द्वीप राष्ट्रीय उद्यान",
+          "sa": "पिजनद्वीपराष्ट्रियोद्यानम्"
+        },
+        "url": "https://www.mwfc.gov.lk/wp-content/uploads/2023/07/E-Book-.-Publication-English-Volume-2-1.pdf#page=89",
+        "verification": {
+          "linkType": "published_guide_section",
+          "sourceUrl": "https://www.mwfc.gov.lk/wp-content/uploads/2023/07/E-Book-.-Publication-English-Volume-2-1.pdf#page=89",
+          "checkedOn": "2026-12-31"
+        }
+      }
+    ],
     "image": ""
   },
   {
@@ -1246,7 +3104,74 @@ export const MAP_STOPS: MapStop[] = [
       "label": "mapcarta.com",
       "url": "https://mapcarta.com/N1821136023"
     },
-    "attractions": [],
+    "attractions": [
+      {
+        "name": {
+          "en": "Divurumpola Raja Maha Viharaya",
+          "hi": "दिवुरुम्पोला राजा महा विहार",
+          "sa": "दिवुरुम्पोलाराजमहाविहारः"
+        },
+        "url": "https://www.lakpura.com/pages/divurumpola-temple",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.lakpura.com/pages/divurumpola-temple",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Seetha Amman Kovil, Seetha Eliya",
+          "hi": "सीता अम्मन मंदिर, सीता एलिया",
+          "sa": "सीतामातृमन्दिरम्, सीताएलिया"
+        },
+        "url": "https://tourism.cp.gov.lk/en/seetha-amman-kovil",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://tourism.cp.gov.lk/en/seetha-amman-kovil",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Hakgala Botanic Gardens",
+          "hi": "हकगला वनस्पति उद्यान",
+          "sa": "हकगलावनस्पत्युद्यानम्"
+        },
+        "url": "https://en.botanicgardens.gov.lk/service/botanic-gardens-hakgala/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://en.botanicgardens.gov.lk/service/botanic-gardens-hakgala/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Dhowa Rock Temple, Bandarawela",
+          "hi": "धोवा शैल मंदिर, बंदारवेला",
+          "sa": "धोवाशैलमन्दिरम्, बन्दारवेला"
+        },
+        "url": "https://touringsrilanka.com/attraction/dhowa-rock-temple/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://touringsrilanka.com/attraction/dhowa-rock-temple/",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Gregory Lake, Nuwara Eliya (regional excursion)",
+          "hi": "ग्रेगरी झील, नुवारा एलिया (क्षेत्रीय भ्रमण)",
+          "sa": "ग्रेगरीसरः, नुवाराएलिया (प्रादेशिकभ्रमणम्)"
+        },
+        "url": "https://www.srilanka.travel/attractions/gregory-lake",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://www.srilanka.travel/attractions/gregory-lake",
+          "checkedOn": "2026-12-31",
+          "visitScope": "regional_excursion"
+        }
+      }
+    ],
     "image": ""
   },
   {
@@ -1280,11 +3205,70 @@ export const MAP_STOPS: MapStop[] = [
     "attractions": [
       {
         "name": {
+          "en": "Dunuwila Lake (local guide required)",
+          "hi": "दुनुविला झील (स्थानीय मार्गदर्शक आवश्यक)",
+          "sa": "दुनुविलासरः (स्थानीयमार्गदर्शकः आवश्यकः)"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Dunuvila%20Wewa%2C%20JW8F%2B992%2C%20Wawe%2C%20Sri%20Lanka&query_place_id=ChIJy7c53OWt5DoR7Vlj8uBaIqw",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.lakpura.com/pages/dunuwila",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
           "en": "Wasgamuwa National Park",
           "hi": "वसगमुवा राष्ट्रीय उद्यान",
-          "sa": "वसगमुवा राष्ट्रियोद्यानम्"
+          "sa": "वसगमुवाराष्ट्रियोद्यानम्"
         },
-        "url": "https://www.google.com/maps/search/?api=1&query=Wasgamuwa%20National%20Park%2C%20Sri%20Lanka"
+        "url": "https://lk.chm-cbd.net/en/protected-areas/wasgamuwa-national-park",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://lk.chm-cbd.net/en/protected-areas/wasgamuwa-national-park",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Wasgamuwa National Park Visitor Centre and Museum",
+          "hi": "वसगमुवा राष्ट्रीय उद्यान आगंतुक केंद्र और संग्रहालय",
+          "sa": "वसगमुवाराष्ट्रियोद्यानस्य आगन्तुककेन्द्रं संग्रहालयश्च"
+        },
+        "url": "https://www.google.com/maps/search/?api=1&query=Wasgamuwa%20National%20Park%20Visitor%20center%20%26%20museum%2C%20B484%2C%20Sri%20Lanka&query_place_id=ChIJgz_Zzaut5DoRipjmrNrOHe0",
+        "verification": {
+          "linkType": "mapped_place",
+          "sourceUrl": "https://www.google.com/maps/search/?api=1&query=Wasgamuwa%20National%20Park%20Visitor%20center%20%26%20museum%2C%20B484%2C%20Sri%20Lanka&query_place_id=ChIJgz_Zzaut5DoRipjmrNrOHe0",
+          "checkedOn": "2026-12-31"
+        }
+      },
+      {
+        "name": {
+          "en": "Buduruwayaya Archaeological Site, Bakamuna (regional excursion)",
+          "hi": "बुदुरुवयाया पुरातात्त्विक स्थल, बकामुना (क्षेत्रीय भ्रमण)",
+          "sa": "बुदुरुवयायापुरातत्त्वस्थलम्, बकामुना (प्रादेशिकभ्रमणम्)"
+        },
+        "url": "https://amazinglanka.com/wp/Buduruwayaya/",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://amazinglanka.com/wp/Buduruwayaya/",
+          "checkedOn": "2026-12-31",
+          "visitScope": "regional_excursion"
+        }
+      },
+      {
+        "name": {
+          "en": "Mahiyangana Raja Maha Viharaya (regional excursion)",
+          "hi": "महियंगना राजा महा विहार (क्षेत्रीय भ्रमण)",
+          "sa": "महियङ्गनाराजमहाविहारः (प्रादेशिकभ्रमणम्)"
+        },
+        "url": "https://mahiyanganarajamahaviharaya.com/about?id=1&lang=en",
+        "verification": {
+          "linkType": "published_detail",
+          "sourceUrl": "https://mahiyanganarajamahaviharaya.com/about?id=1&lang=en",
+          "checkedOn": "2026-12-31",
+          "visitScope": "regional_excursion"
+        }
       }
     ],
     "image": ""

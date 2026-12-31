@@ -184,6 +184,7 @@
 .sacred-map-buttons{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
 .sacred-map-control,.sacred-map-primary{border:1px solid #c4a56f70;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:42px;padding:9px 13px;cursor:pointer;white-space:normal}
 .sacred-map-control{color:#f1d18f;background:#24271e}
+.sacred-map-boundaryCredits a{text-decoration:underline;text-underline-offset:3px}
 .sacred-map-primary{background:#edc678;color:#20180e;font-weight:700}
 .sacred-map-control:disabled,.sacred-map-primary:disabled,.sacred-map-stopButton:disabled{opacity:.42;cursor:not-allowed}
 .sacred-map-progress{display:flex;gap:5px;background:#141a16;border:1px solid #8b704a66;border-top:0;border-radius:0 0 18px 18px;padding:0 20px 18px}
